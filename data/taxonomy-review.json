@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:45:56.136Z",
+  "generatedAt": "2026-11-29T02:50:25.839Z",
   "total": 4183,
   "summary": {
     "needsReview": 2823,
@@ -95,16 +95,16 @@
       "count": 73
     },
     {
+      "term": "code",
+      "count": 67
+    },
+    {
       "term": "local",
       "count": 67
     },
     {
       "term": "manage",
       "count": 67
-    },
-    {
-      "term": "code",
-      "count": 66
     },
     {
       "term": "live",
@@ -128,7 +128,7 @@
     },
     {
       "term": "person",
-      "count": 53
+      "count": 54
     },
     {
       "term": "create",
@@ -159,15 +159,11 @@
       "count": 40
     },
     {
-      "term": "every",
-      "count": 39
-    },
-    {
       "term": "real",
       "count": 39
     },
     {
-      "term": "evidence",
+      "term": "every",
       "count": 38
     },
     {
@@ -179,6 +175,14 @@
       "count": 37
     },
     {
+      "term": "evidence",
+      "count": 37
+    },
+    {
+      "term": "find",
+      "count": 37
+    },
+    {
       "term": "vehicle",
       "count": 37
     },
@@ -187,15 +191,7 @@
       "count": 36
     },
     {
-      "term": "find",
-      "count": 36
-    },
-    {
       "term": "local-first",
-      "count": 36
-    },
-    {
-      "term": "work",
       "count": 36
     },
     {
@@ -211,12 +207,16 @@
       "count": 35
     },
     {
+      "term": "work",
+      "count": 35
+    },
+    {
       "term": "cnpj",
       "count": 34
     },
     {
       "term": "plus",
-      "count": 34
+      "count": 33
     },
     {
       "term": "list",
@@ -2895,7 +2895,7 @@
       "name": "com.klarefi/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Complete regulated intake work and retrieve cited case files without deciding the case."
+      "description": "AI intake agent that prepares complete, cited files. A person decides."
     },
     {
       "slug": "com-kudosity-mcp",
@@ -3119,7 +3119,7 @@
       "name": "com.mcpqueen/registry",
       "confidence": 0.35,
       "topics": [],
-      "description": "The evidence layer for MCP: live operational grades plus Trust Receipts for every registry server."
+      "description": "Find and compare MCP servers by task: live health probes, operational grades, Trust Receipts."
     },
     {
       "slug": "com-meetergo-mcp-server",
@@ -10672,7 +10672,7 @@
       "name": "io.github.Wolfe-Jam/mcp-better",
       "confidence": 0.35,
       "topics": [],
-      "description": "Rust MCP textbook for 2026-07-28: annotated tools, MCP conformance suite in CI. AAIF contribution."
+      "description": "A working MCP server in Rust, written as a textbook for MCP 2026-07-28."
     },
     {
       "slug": "io-github-xbp-europe-sagemath-mcp",
@@ -13220,7 +13220,7 @@
       "name": "io.github.g-digital-by-Garrigues/gocertius",
       "confidence": 0.45,
       "topics": [],
-      "description": "MCP server for GoCertius: certified evidence, dossiers, notifications and chats via AI agents."
+      "description": "GoCertius MCP: evidence, simple and two-factor advanced e-signature, dossiers, notifications, chats."
     },
     {
       "slug": "io-github-gabrielmahia-afya-mcp",
@@ -15222,7 +15222,7 @@
       "name": "io.github.NANDI-Services/nandi-proxmox-mcp",
       "confidence": 0.45,
       "topics": [],
-      "description": "MCP server for Proxmox VE management (VM, LXC, nodes)"
+      "description": "MCP server for Proxmox VE management (VM, LXC, nodes). Code Mode: 3 tools cover 140+ operations."
     },
     {
       "slug": "io-github-nekzus-npm-sentinel-mcp",
