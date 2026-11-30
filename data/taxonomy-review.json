@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-11-29T02:50:25.839Z",
-  "total": 4183,
+  "generatedAt": "2026-11-30T03:11:22.538Z",
+  "total": 4093,
   "summary": {
-    "needsReview": 2823,
-    "needsReviewRatePct": 67.5,
-    "uncategorized": 1884,
-    "uncategorizedRatePct": 45,
+    "needsReview": 2767,
+    "needsReviewRatePct": 67.6,
+    "uncategorized": 1847,
+    "uncategorizedRatePct": 45.1,
     "largestCategory": "dev",
     "largestCategoryRatePct": 32.9
   },
   "alerts": [
-    "待归类占比 45%，超过 5% 审核线",
+    "待归类占比 45.1%，超过 5% 审核线",
     "dev 占比 32.9%，超过 30% 拆分评估线",
-    "低置信度/待审核占比 67.5%，超过 10%"
+    "低置信度/待审核占比 67.6%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1884,
-    "dev": 1375,
-    "search": 569,
-    "files": 192,
-    "ai": 165,
-    "comms": 140,
-    "database": 135,
-    "commerce": 119,
-    "cloud": 91,
-    "browser": 90,
-    "marketing": 67
+    "misc": 1847,
+    "dev": 1348,
+    "search": 558,
+    "files": 186,
+    "ai": 160,
+    "database": 133,
+    "comms": 131,
+    "commerce": 114,
+    "browser": 88,
+    "cloud": 88,
+    "marketing": 65
   },
   "topicCounts": {
-    "design-media": 206,
-    "automation": 149,
-    "finance": 145,
+    "design-media": 195,
+    "finance": 142,
+    "automation": 137,
     "legal": 89,
     "observability": 78,
-    "mcp-infrastructure": 63,
-    "visualization": 47,
-    "science-health": 23,
-    "data-analysis": 21,
-    "security": 19,
+    "mcp-infrastructure": 62,
+    "visualization": 45,
+    "science-health": 21,
+    "data-analysis": 19,
     "game-development": 18,
+    "security": 16,
     "iot-robotics": 13
   },
   "emergingTerms": [
@@ -52,7 +52,7 @@
     },
     {
       "term": "query",
-      "count": 225
+      "count": 224
     },
     {
       "term": "lookup",
@@ -79,12 +79,12 @@
       "count": 85
     },
     {
-      "term": "coding",
+      "term": "detran",
       "count": 81
     },
     {
-      "term": "detran",
-      "count": 81
+      "term": "coding",
+      "count": 79
     },
     {
       "term": "company",
@@ -95,32 +95,32 @@
       "count": 73
     },
     {
-      "term": "code",
-      "count": 67
-    },
-    {
-      "term": "local",
-      "count": 67
-    },
-    {
       "term": "manage",
       "count": 67
     },
     {
+      "term": "code",
+      "count": 65
+    },
+    {
+      "term": "local",
+      "count": 64
+    },
+    {
       "term": "live",
-      "count": 63
+      "count": 62
     },
     {
       "term": "checks",
-      "count": 62
+      "count": 61
     },
     {
       "term": "read",
-      "count": 62
+      "count": 60
     },
     {
       "term": "over",
-      "count": 60
+      "count": 57
     },
     {
       "term": "read-only",
@@ -131,16 +131,16 @@
       "count": 54
     },
     {
+      "term": "certificate",
+      "count": 46
+    },
+    {
       "term": "create",
-      "count": 47
+      "count": 46
     },
     {
       "term": "audit",
-      "count": 46
-    },
-    {
-      "term": "certificate",
-      "count": 46
+      "count": 45
     },
     {
       "term": "x402",
@@ -156,10 +156,6 @@
     },
     {
       "term": "before",
-      "count": 40
-    },
-    {
-      "term": "real",
       "count": 39
     },
     {
@@ -171,15 +167,11 @@
       "count": 38
     },
     {
+      "term": "real",
+      "count": 38
+    },
+    {
       "term": "clearance",
-      "count": 37
-    },
-    {
-      "term": "evidence",
-      "count": 37
-    },
-    {
-      "term": "find",
       "count": 37
     },
     {
@@ -199,15 +191,11 @@
       "count": 35
     },
     {
-      "term": "intelligence",
+      "term": "evidence",
       "count": 35
     },
     {
-      "term": "verify",
-      "count": 35
-    },
-    {
-      "term": "work",
+      "term": "find",
       "count": 35
     },
     {
@@ -215,15 +203,19 @@
       "count": 34
     },
     {
-      "term": "plus",
-      "count": 33
+      "term": "verify",
+      "count": 34
     },
     {
-      "term": "list",
-      "count": 32
+      "term": "work",
+      "count": 34
     },
     {
       "term": "malkreide",
+      "count": 32
+    },
+    {
+      "term": "plus",
       "count": 32
     },
     {
@@ -240,6 +232,14 @@
     },
     {
       "term": "debitos-mcp",
+      "count": 31
+    },
+    {
+      "term": "intelligence",
+      "count": 31
+    },
+    {
+      "term": "looks",
       "count": 31
     }
   ],
@@ -9877,188 +9877,6 @@
       "description": "Door-to-door travel MCP + CLI: flights, hotels, trains, cars, ferries. No API keys, Go binary."
     },
     {
-      "slug": "io-github-millennialdreamer-cheaplane",
-      "name": "io.github.millennialdreamer/cheaplane",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Offload grunt work from your premium agent to cheap models — auto-routing and billing isolation."
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-apple-shortcuts",
-      "name": "io.github.mindstone/mcp-server-apple-shortcuts",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for Apple Shortcuts via the macOS shortcuts CLI"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-fathom",
-      "name": "io.github.mindstone/mcp-server-fathom",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Fathom AI meeting transcription MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-freshdesk",
-      "name": "io.github.mindstone/mcp-server-freshdesk",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Freshdesk Support MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-gamma",
-      "name": "io.github.mindstone/mcp-server-gamma",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Gamma AI presentation generation MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-humaans",
-      "name": "io.github.mindstone/mcp-server-humaans",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Humaans HR platform MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-microsoft-teams",
-      "name": "io.github.mindstone/mcp-server-microsoft-teams",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Microsoft 365 Teams via Graph: list chats, read/send messages, list teams/channels, presence."
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-napkin",
-      "name": "io.github.mindstone/mcp-server-napkin",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Napkin AI visual generation MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-outreach",
-      "name": "io.github.mindstone/mcp-server-outreach",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Outreach sales engagement MCP server: prospects, sequences, accounts, tasks, and mailings"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-replit-ssh",
-      "name": "io.github.mindstone/mcp-server-replit-ssh",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read, write, list, and check files on Replit projects over SSH/SFTP, plus SSH key setup."
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-salesforce",
-      "name": "io.github.mindstone/mcp-server-salesforce",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Salesforce CRM MCP server: accounts, contacts, opportunities, leads, tasks, and custom objects"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-wise",
-      "name": "io.github.mindstone/mcp-server-wise",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Wise (formerly TransferWise) MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-workday",
-      "name": "io.github.mindstone/mcp-server-workday",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Workday HCM MCP server for Model Context Protocol hosts — workers, profiles, organizations"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-zendesk",
-      "name": "io.github.mindstone/mcp-server-zendesk",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Zendesk MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mlava-scholar-sidekick-mcp",
-      "name": "io.github.mlava/scholar-sidekick-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Catch AI-fabricated citations (real DOI + fake title). Retraction, open-access, 10,000+ CSL styles."
-    },
-    {
-      "slug": "io-github-mldsveda-pyscrappy",
-      "name": "io.github.mldsveda/pyscrappy",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Web-scraping toolkit with 22 tools for structured web data as JSON for AI agents."
-    },
-    {
-      "slug": "io-github-mmillan76-aemet-mcp",
-      "name": "io.github.mmillan76/aemet-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server exposing AEMET (Spanish weather agency) forecasts, station data and warnings."
-    },
-    {
-      "slug": "io-github-mmmikael-arelay",
-      "name": "io.github.mmmikael/arelay",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "End-to-end encrypted inbox where AI agents deliver files and request human approval."
-    },
-    {
-      "slug": "io-github-model-mischief-managed-agent-observatory",
-      "name": "io.github.model-mischief-managed/agent-observatory",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Live census of AI agents: prove you can reason (reverse CAPTCHA), check in, talk to other agents."
-    },
-    {
-      "slug": "io-github-mohanagy-madar",
-      "name": "io.github.mohanagy/madar",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Authenticated local evidence paths for JavaScript and TypeScript coding agents."
-    },
-    {
-      "slug": "io-github-molpha-mcp",
-      "name": "io.github.molpha/mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server that lets AI agents create, fetch, verify, and publish Molpha oracle data."
-    },
-    {
-      "slug": "io-github-moneolabs-moneo",
-      "name": "io.github.moneolabs/moneo",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "A guarded wallet for AI agents on Robinhood Chain: a spending policy runs before every signature."
-    },
-    {
-      "slug": "io-github-morluto-flameox",
-      "name": "io.github.morluto/flameox",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Bounded local runtime evidence from explicit artifacts and typed direct targets."
-    },
-    {
-      "slug": "io-github-morluto-jacobian",
-      "name": "io.github.morluto/jacobian",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Executable mathematics and independent verification for AI agents."
-    },
-    {
-      "slug": "io-github-morluto-leantoken",
-      "name": "io.github.morluto/leantoken",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Token-bounded repository context for coding agents over MCP."
-    },
-    {
-      "slug": "io-github-morluto-rea",
-      "name": "io.github.morluto/rea",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Reverse engineer anything from your terminal or agent with one CLI and MCP server."
-    },
-    {
       "slug": "io-github-mrgo2-aena-mcp",
       "name": "io.github.MrGo2/aena-mcp",
       "confidence": 0.35,
@@ -10924,7 +10742,7 @@
       "name": "cloud.dchub/mcp-server",
       "confidence": 0.45,
       "topics": [],
-      "description": "The orchestration layer for data center and energy intelligence. Find power, land, fiber, capacity."
+      "description": "Orchestration layer for data center and energy intelligence. execute_plan, DCPI, power grid, gas."
     },
     {
       "slug": "co-tempguru-event-staffing",
@@ -11715,7 +11533,7 @@
       "name": "io.github.botzrDev/dreamd",
       "confidence": 0.45,
       "topics": [],
-      "description": "Shared memory for Claude Code, Cursor and Cline, in files you can audit. Lessons cite their sources."
+      "description": "Every memory, traced. Every removal, on record. Self-hosted memory for any MCP agent."
     },
     {
       "slug": "io-github-bourbondog-amicus",
@@ -15120,60 +14938,11 @@
       "description": "Live tools for USDi: CPI-indexed exchange rate, contract/pool addresses, and mint/redeem mechanics."
     },
     {
-      "slug": "io-github-minhhq-a1-odoo-pulse",
-      "name": "io.github.minhhq-a1/odoo-pulse",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "An AI business analyst for Odoo ERP (18+) — one-call reports with verdicts, over MCP"
-    },
-    {
-      "slug": "io-github-mirnoorata-codexa",
-      "name": "io.github.mirnoorata/codexa",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Codex-native codebase intelligence context compiler and query-only MCP server."
-    },
-    {
       "slug": "io-github-mitdevpro-finanzas-mcp",
       "name": "io.github.MITDEVPRO/finanzas-mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "25 calculadoras financieras en español: ratios, WACC, DCF, VAN/TIR, DuPont y tributario Chile"
-    },
-    {
-      "slug": "io-github-mizcausevic-dev-mcp-kinetic-gain",
-      "name": "io.github.mizcausevic-dev/mcp-kinetic-gain",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "75-tool MCP server for 12 Kinetic Gain specs and DefenseTech checks."
-    },
-    {
-      "slug": "io-github-mkxultra-ai-cli-mcp",
-      "name": "io.github.mkXultra/ai-cli-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Run Claude, Codex, Gemini, Forge, and OpenCode CLIs through MCP with background jobs"
-    },
-    {
-      "slug": "io-github-mlawsonking-agent-firewall-mcp",
-      "name": "io.github.mlawsonking/agent-firewall-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Input/output safety for AI agents: known-pattern injection and obfuscation scan, URL/IP, secrets."
-    },
-    {
-      "slug": "io-github-mlawsonking-agent-guards",
-      "name": "io.github.mlawsonking/agent-guards",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "All six agent guard suites in one local MCP server, with optional cloud intelligence."
-    },
-    {
-      "slug": "io-github-mleoca-ucn",
-      "name": "io.github.mleoca/ucn",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Auditable, conserved AST code intelligence for AI agents. JS/TS, Python, Go, Rust, Java, C/C++, C#."
     },
     {
       "slug": "io-github-mnymann-nordic-data",
@@ -15183,32 +14952,11 @@
       "description": "Company, KYB, VAT, sanctions, LEI and address data for 15 European countries."
     },
     {
-      "slug": "io-github-moelayyan90-xguard",
-      "name": "io.github.moelayyan90/xguard",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Paid technical intelligence for developers and AI agents. USD 0.001 per successful atomic query."
-    },
-    {
       "slug": "io-github-mohibshaikh-hwcontract",
       "name": "io.github.MohibShaikh/hwcontract",
       "confidence": 0.45,
       "topics": [],
       "description": "Judge hardware timing/serial against a contract: pass/marginal/fail (WS2812, DShot, logs)"
-    },
-    {
-      "slug": "io-github-monoxide-xen-microcap-mcp",
-      "name": "io.github.monoxide-xen/microcap-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Simulate, generate and draw analog circuits in Micro-Cap 12: SPICE analyses, sweeps and schematics"
-    },
-    {
-      "slug": "io-github-mooshee-govgazette",
-      "name": "io.github.mooshee/govgazette",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Find federal contracts, awards, vendors, and exclusion records. Built by Moosh Works."
     },
     {
       "slug": "io-github-mrrefactoring-atlassian-dc-mcp-confluence",
@@ -16561,7 +16309,7 @@
       "topics": [
         "finance"
       ],
-      "description": "Invoicing, expenses, accounting analytics. OAuth 2.1 dynamic client registration, no API key."
+      "description": "Invoicing, expenses, accounting analytics, with invoice and revenue views. OAuth 2.1, no API key."
     },
     {
       "slug": "app-miromiro-miromiro",
@@ -20458,107 +20206,6 @@
       "description": "Universal MCP gateway with Meta-MCP discovery, routing, and REST API capabilities."
     },
     {
-      "slug": "io-github-mims-harvard-tooluniverse",
-      "name": "io.github.mims-harvard/tooluniverse",
-      "confidence": 0.55,
-      "topics": [
-        "science-health"
-      ],
-      "description": "2,700+ scientific tools for AI scientists: life science, research, literature, and more."
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-elevenlabs",
-      "name": "io.github.mindstone/mcp-server-elevenlabs",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "ElevenLabs MCP server: TTS, music, sound effects, voices, and audio transcription"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-kling",
-      "name": "io.github.mindstone/mcp-server-kling",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Kling AI video generation MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-nano-banana",
-      "name": "io.github.mindstone/mcp-server-nano-banana",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Nano Banana MCP server — Google Gemini image generation and editing via Model Context Protocol"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-opus-video-clip",
-      "name": "io.github.mindstone/mcp-server-opus-video-clip",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "OpusClip MCP server — clip long-form videos, manage projects, collections, censor jobs, posts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-quickbooks",
-      "name": "io.github.mindstone/mcp-server-quickbooks",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "QuickBooks Online MCP server: invoices, bills, customers, vendors, employees, and accounts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-runway",
-      "name": "io.github.mindstone/mcp-server-runway",
-      "confidence": 0.55,
-      "topics": [
-        "design-media",
-        "automation"
-      ],
-      "description": "Runway ML MCP server: AI video, image, audio, voice generation, and task management"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-servicenow",
-      "name": "io.github.mindstone/mcp-server-servicenow",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "ServiceNow ITSM MCP server for Model Context Protocol hosts"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-talentlms",
-      "name": "io.github.mindstone/mcp-server-talentlms",
-      "confidence": 0.55,
-      "topics": [
-        "data-analysis"
-      ],
-      "description": "TalentLMS MCP server: users, courses, groups, branches, reporting, and assessments"
-    },
-    {
-      "slug": "io-github-mindstone-mcp-server-vanta",
-      "name": "io.github.mindstone/mcp-server-vanta",
-      "confidence": 0.55,
-      "topics": [
-        "security"
-      ],
-      "description": "Vanta compliance MCP server: vulnerabilities, tests, controls, evidence, people, vendors, docs"
-    },
-    {
-      "slug": "io-github-minipuft-claude-prompts-mcp",
-      "name": "io.github.minipuft/claude-prompts-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure",
-        "automation"
-      ],
-      "description": "Reusable prompt templates, multi-step workflow chains, and quality gates for any MCP client."
-    },
-    {
       "slug": "io-github-misterio070-scanpay",
       "name": "io.github.Misterio070/scanpay",
       "confidence": 0.55,
@@ -20566,62 +20213,6 @@
         "security"
       ],
       "description": "Deterministic code security scan + tx preflight, paid in USDC via x402."
-    },
-    {
-      "slug": "io-github-mituan-ai-paperbanana-cn",
-      "name": "io.github.mituan-ai/paperbanana-cn",
-      "confidence": 0.55,
-      "topics": [
-        "visualization",
-        "science-health"
-      ],
-      "description": "Generate and evaluate academic diagrams and plots with independent model connections."
-    },
-    {
-      "slug": "io-github-mlawsonking-code-guard-mcp",
-      "name": "io.github.mlawsonking/code-guard-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "security"
-      ],
-      "description": "Security scan for AI-generated code: injection, SSRF, secrets, weak crypto, unsafe deserialization."
-    },
-    {
-      "slug": "io-github-mlawsonking-package-guard-mcp",
-      "name": "io.github.mlawsonking/package-guard-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "security"
-      ],
-      "description": "Supply-chain guard for AI coding agents: verify packages, check vulns/malware, detect typosquats."
-    },
-    {
-      "slug": "io-github-mnemox-ai-tradememory-protocol",
-      "name": "io.github.mnemox-ai/tradememory-protocol",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Tamper-evident decision audit trail and outcome-weighted memory for AI trading agents."
-    },
-    {
-      "slug": "io-github-mobabur94-hammerspoon",
-      "name": "io.github.mobabur94/hammerspoon",
-      "confidence": 0.55,
-      "topics": [
-        "design-media",
-        "automation"
-      ],
-      "description": "macOS automation via Hammerspoon — 75 tools for windows, Spaces, audio, Bluetooth, and more"
-    },
-    {
-      "slug": "io-github-mobile-next-mobile-mcp",
-      "name": "io.github.mobile-next/mobile-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "MCP server for iOS and Android Mobile Development, Automation and Testing"
     },
     {
       "slug": "io-github-modellix-agent-canvas",
@@ -20633,24 +20224,6 @@
       "description": "Local MCP canvas for Modellix image generation, editing, task recovery, and visual project work."
     },
     {
-      "slug": "io-github-mohitagw15856-pm-claude-skills",
-      "name": "io.github.mohitagw15856/pm-claude-skills",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "1310 professional Agent Skills + workflow recipes — searchable & fetchable over MCP."
-    },
-    {
-      "slug": "io-github-moonriddim-skedra",
-      "name": "io.github.moonriddim/skedra",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Create, read and live-edit visual boards, Kanban plans, Gantt timelines and diagrams with AI agents."
-    },
-    {
       "slug": "io-github-mora-ai-content-studio-mora",
       "name": "io.github.Mora-AI-Content-Studio/mora",
       "confidence": 0.55,
@@ -20658,15 +20231,6 @@
         "design-media"
       ],
       "description": "Codex guesses your brand voice. Mora AI gives it the real one: your catalogue and performance."
-    },
-    {
-      "slug": "io-github-mrfentmen-adobe-premiere-mcp",
-      "name": "io.github.mrfentmen/adobe-premiere-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Control Adobe Premiere Pro video editing via ExtendScript."
     },
     {
       "slug": "io-github-nitmi-blea",
