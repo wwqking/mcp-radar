@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "entries": {
     "modelcontextprotocol-server-filesystem": {
       "source": "curated",
@@ -7104,7 +7104,9 @@
     "com-feode-feode-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "com-ffmpeg-micro-mcp-server": {
       "source": "registry",
@@ -26430,12 +26432,16 @@
     "io-github-pact-community-organization-chainweb": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-pact-community-organization-pact": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-pagelens-ai-pagelensai-mcp-server": {
       "source": "registry",
@@ -33944,7 +33950,9 @@
     "io-github-anp2dev-anp2-mcp-server": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-anp2protocol-anp2-mcp-server": {
       "source": "registry",
@@ -34246,23 +34254,17 @@
     "io-github-apifymcpfactory-droid-eu-vat-validator": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-16",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-apifymcpfactory-droid-llms-txt-checker": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-16",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-apifymcpfactory-droid-tech-stack-detector": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-16",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-apihubio-mcp-server": {
       "source": "registry",
@@ -34839,7 +34841,9 @@
     "io-github-ashev87-propstack-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-ashfordeou-grasp": {
       "source": "registry",
@@ -37947,9 +37951,7 @@
     "io-github-choiyounggi-korea-data-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-08",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-chopmob-cloud-algovoi-mcp-server": {
       "source": "registry",
@@ -49558,9 +49560,7 @@
     "io-github-hyperdrift-io-deputy-workforce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-05",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-hyperdrift-io-nextrole": {
       "source": "registry",
@@ -55289,7 +55289,9 @@
     "io-github-localstack-localstack-mcp-server": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-lofder-dsers-mcp-product": {
       "source": "registry",
@@ -56251,303 +56253,217 @@
     "io-github-malkreide-amtsblatt-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-bag-epl-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-bag-health-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-bakom-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-eth-library-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-fedlex-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-01",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-global-education-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-hn-tech-signal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-i14y-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-lindas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-lobbywatch-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-30",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-meteoswiss-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-30",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-news-monitor-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-openlex-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-parlament-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-register-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-sbb-opendata-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-seco-labor-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-srgssr-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-academic-libraries-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-courts-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-cultural-heritage-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-culture-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-democracy-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-efv-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-electricity-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-energy-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-01",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-environment-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-29",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-food-safety-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-geodata-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-08",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-holidays-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-11",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-housing-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-ip-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-procurement-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-road-mobility-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-snb-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-statistics-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swiss-transport-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-swisstopo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-termdat-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-wsl-envidat-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-zh-education-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-malkreide-zurich-opendata-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mambaventures-nzxplorer-mcp": {
       "source": "registry",
@@ -56564,9 +56480,7 @@
     "io-github-maminihds-attester-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-09",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-management-cmyk-odoo-mcp-connector": {
       "source": "registry",
@@ -56581,9 +56495,7 @@
     "io-github-manavaga-web3-signals": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-17",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-manchittlab-thecrawler": {
       "source": "registry",
@@ -56593,9 +56505,7 @@
     "io-github-manganate006-openlmnp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mangrove-one-mangrove-trader": {
       "source": "registry",
@@ -56637,9 +56547,7 @@
     "io-github-mansurjisan-ndbc-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mansurjisan-nhc-mcp": {
       "source": "registry",
@@ -56659,9 +56567,7 @@
     "io-github-mansurjisan-rtofs-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mansurjisan-schism-mcp": {
       "source": "registry",
@@ -56681,16 +56587,12 @@
     "io-github-mansurjisan-vdatum-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mansurjisan-winds-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mansurjisan-ww3-mcp": {
       "source": "registry",
@@ -56720,9 +56622,7 @@
     "io-github-mapbox-mcp-devkit-server": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-30",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mapbox-mcp-docs-server": {
       "source": "registry",
@@ -56763,9 +56663,7 @@
     "io-github-marcelinero-auditoria-skills": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-29",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marcelo-ochoa-mikrotik": {
       "source": "registry",
@@ -56802,37 +56700,27 @@
     "io-github-marcorusc-maboss": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-03",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marcorusc-neko": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-03",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marcorusc-physicell": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-03",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marcosnovo-lexvibe": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-30",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marekrost-mcp-server-spreadsheet": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-11",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marerem-longmem": {
       "source": "registry",
@@ -56893,9 +56781,7 @@
     "io-github-marketeyeslive-market-eyes-live": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-09",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marketscore-marketscore-direct-mcp": {
       "source": "registry",
@@ -57032,9 +56918,7 @@
     "io-github-markusvankempen-slack-wxo-mcp-gateway": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-18",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-markusvankempen-wxo-agent-mcp": {
       "source": "registry",
@@ -57206,9 +57090,7 @@
     "io-github-masondelan-selvedge": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-massanaroger-extracto-mcp": {
       "source": "registry",
@@ -57238,191 +57120,137 @@
     "io-github-matematicsolutions-at-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-au-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-be-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-boutique-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-br-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-ca-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-ch-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-cl-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-co-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-cz-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-de-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-dk-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-es-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-fi-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-fr-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-gb-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-hr-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-hu-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-ie-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-il-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-it-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-jp-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-kio-orzeczenia-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-legalize-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-lt-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-lu-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-mcp-eu-compliance": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-mcp-eu-sparql": {
       "source": "registry",
@@ -57434,16 +57262,12 @@
     "io-github-matematicsolutions-mcp-eureka": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-mcp-isap": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-mcp-krs": {
       "source": "registry",
@@ -57455,9 +57279,7 @@
     "io-github-matematicsolutions-mcp-nsa": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-mcp-saos": {
       "source": "registry",
@@ -57469,72 +57291,52 @@
     "io-github-matematicsolutions-mt-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-my-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-nl-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-pk-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-ro-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-se-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-sg-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-sk-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-tr-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-us-eli-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matetools-mcp-server": {
       "source": "registry",
@@ -57559,9 +57361,7 @@
     "io-github-matiasmaquieira96-risk-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-28",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matiosera3-ops-defi-mcp": {
       "source": "registry",
@@ -57581,9 +57381,7 @@
     "io-github-matrodrigs-shotcut-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mattgierhart-espresso-mcp": {
       "source": "registry",
@@ -57603,9 +57401,7 @@
     "io-github-matthewdtowles-iwantmymtg-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mattheworiordan-remi": {
       "source": "registry",
@@ -57637,9 +57433,7 @@
     "io-github-max124vip-dev-tools-for-agents": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-09",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-maxaeo-maxaeo-ai-visibility-mcp": {
       "source": "registry",
@@ -57651,9 +57445,7 @@
     "io-github-maxanatsko-mcp-engine": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-14",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-maxbaluev-accint": {
       "source": "registry",
@@ -57685,9 +57477,7 @@
     "io-github-maxkle1nz-m1nd": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-04",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-maxtechera-hushdrop": {
       "source": "registry",
@@ -57716,23 +57506,17 @@
     "io-github-mayankmahavar1mg-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-10",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mayim-mayim-ln-church-agent-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-05",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mayor-modder-cities2-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mayorandrew-openapi-dynamic": {
       "source": "registry",
@@ -57794,9 +57578,7 @@
     "io-github-mclaut-ariadne": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mclose-dns-mcp": {
       "source": "registry",
@@ -58097,7 +57879,7 @@
     "io-github-mcp-dir-kiwify-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-librelink-mcp": {
       "source": "registry",
@@ -58545,7 +58327,7 @@
     "io-github-mdefrance-autocarver": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mdfifty50-boop-a2a-bridge": {
       "source": "registry",
@@ -58779,27 +58561,27 @@
     "io-github-memoweft-memoweft": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-memside-memside": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-menantonio83-hue-tnt-house-risk-data-api": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-menot-you-n-memory": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-meob-euclid-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mepsopti-sprout-mcp": {
       "source": "registry",
@@ -58891,7 +58673,7 @@
     "io-github-meyusufdemirci-app-store-operator": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mfbahc-colter": {
       "source": "registry",
@@ -58903,7 +58685,7 @@
     "io-github-mfdaves-okf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mfukushim-map-traveler-mcp": {
       "source": "registry",
@@ -58938,12 +58720,12 @@
     "io-github-mhajder-ghostfolio-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mhajder-librenms-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mhajder-zabbix-mcp": {
       "source": "registry",
@@ -59091,7 +58873,7 @@
     "io-github-mickelsamuel-migrationpilot": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mickeyappol-create-apex": {
       "source": "registry",
@@ -59121,12 +58903,12 @@
     "io-github-microsoft-awesome-copilot": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-microsoft-playwright-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-28",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-midasflowai-lab-midasflow-mcp-quickstart": {
       "source": "registry",
@@ -90193,7 +89975,7 @@
     "io-github-me-qr-mcp-server": {
       "source": "registry",
       "lastSeenAt": "2026-07-30",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-narumiruna-yfinance-mcp": {
       "source": "registry",
@@ -90843,23 +90625,17 @@
     "io-github-marckohlbrugge-sessy": {
       "source": "registry",
       "lastSeenAt": "2026-07-31",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-marcomq-mq-bridge-app": {
       "source": "registry",
       "lastSeenAt": "2026-07-31",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-matematicsolutions-prawo-pl-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-07-31",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-07-31",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mkpoli-gmail-mcp": {
       "source": "registry",
@@ -91215,7 +90991,7 @@
     "com-usefreebox-freebox": {
       "source": "registry",
       "lastSeenAt": "2026-08-01",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "com-vipsallowed-vips": {
       "source": "registry",
@@ -91608,7 +91384,7 @@
     "io-github-mh-mansouri-embedded-iot-mentor": {
       "source": "registry",
       "lastSeenAt": "2026-08-01",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-minia2a-minia2a-mcp": {
       "source": "registry",
@@ -92429,26 +92205,22 @@
     "io-github-masa-san-jp-aiko": {
       "source": "registry",
       "lastSeenAt": "2026-08-02",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mazzzystar-whispernotes": {
       "source": "registry",
       "lastSeenAt": "2026-08-02",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-02",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-memi-design-memi": {
       "source": "registry",
       "lastSeenAt": "2026-08-02",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-meob-pg-cve-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-02",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-nifrajs-nifra-docs": {
       "source": "registry",
@@ -93291,24 +93063,22 @@
     "io-github-mcdca-usertapes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-03",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-03",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcpcustoms-mcp-customs": {
       "source": "registry",
       "lastSeenAt": "2026-08-03",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-michaelhutchings626-hub-alien-plugg-x402": {
       "source": "registry",
       "lastSeenAt": "2026-08-03",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mikeli20221102-ux-diyan-research-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-03",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mister-franklin-wetwetwet-legislation": {
       "source": "registry",
@@ -94657,9 +94427,7 @@
     "io-github-matteo-sung-lockvet": {
       "source": "registry",
       "lastSeenAt": "2026-08-05",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-05",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mmahdiahamed92-png-autonomous-intelligence": {
       "source": "registry",
@@ -95306,23 +95074,17 @@
     "io-github-mario-andreschak-mcp-audio-studio": {
       "source": "registry",
       "lastSeenAt": "2026-08-07",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mario-andreschak-mcp-cad-studio": {
       "source": "registry",
       "lastSeenAt": "2026-08-07",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mario-andreschak-mcp-vscode": {
       "source": "registry",
       "lastSeenAt": "2026-08-07",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-07",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-neiltron-apple-health-mcp": {
       "source": "registry",
@@ -96465,7 +96227,7 @@
     "io-github-meemoprasad-meeba-brain": {
       "source": "registry",
       "lastSeenAt": "2026-08-08",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mkrupkin-rixot-mcp": {
       "source": "registry",
@@ -97139,21 +96901,17 @@
     "io-github-mariorojasmz-apolo-cad": {
       "source": "registry",
       "lastSeenAt": "2026-08-09",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-09",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mascari4615-karmolab-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-09",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-09",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-michaelcolenso-nobodynamed": {
       "source": "registry",
       "lastSeenAt": "2026-08-09",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mindstone-mcp-server-elevenlabs-agents": {
       "source": "registry",
@@ -97919,9 +97677,7 @@
     "io-github-manuelrmz123-chiwawa": {
       "source": "registry",
       "lastSeenAt": "2026-08-10",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-10",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mindstone-mcp-server-wise": {
       "source": "registry",
@@ -98854,9 +98610,7 @@
     "io-github-mbrionesalvarez-caddie-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-11",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-11",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mguay22-fundlens": {
       "source": "registry",
@@ -100280,7 +100034,7 @@
     "io-github-metis-rwa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-13",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-navshainc-noshup": {
       "source": "registry",
@@ -100901,7 +100655,7 @@
     "io-github-michaelyousrie-patchlog": {
       "source": "registry",
       "lastSeenAt": "2026-08-14",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mooshee-govgazette": {
       "source": "registry",
@@ -101520,828 +101274,702 @@
     "io-github-mcp-dir-acordos-leniencia-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-aml-vinculos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-anbima-certificado-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-antecedentes-policia-civil-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-antecedentes-policia-federal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-antt-operacao-transporte-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-antt-transportadora-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-apf-rural-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-auxilio-emergencial-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-auxilio-reconstrucao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-bacen-inabilitados-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-bacen-proibidos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-beneficiario-final-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-beneficios-sociais-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-bolsa-familia-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-bpc-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-busca-cep-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cadin-estadual-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cadin-sp-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-caf-agricultura-pf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-caf-agricultura-pj-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cafir-imoveis-rurais-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-car-ambiental-rural-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-carf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-ceaf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-ceis-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cepim-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-certidao-debitos-pf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-certidao-debitos-pj-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cgu-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnd-federal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnd-imovel-rural-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnd-municipal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnep-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnh-situacao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnia-improbidade-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnpj-cadastral-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cnpj-cadastral-plus-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-compliance-apostas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-confea-crea-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cpf-cadastral-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cpf-cadastral-plus-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cpf-receita-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-credito-dossie-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-credito-negativo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-credito-pf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-credito-pf-completo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-credito-pj-limite-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-credito-pj-risco-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-credito-score-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cvm-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-cvm-processos-sancionadores-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-dap-pronaf-pf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-dap-pronaf-pj-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-enriquecimento-lead-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-fbi-most-wanted-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-fgts-regularidade-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-fincen-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-garantia-safra-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-ibama-autuacoes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-ibama-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-ibama-embargos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-ibama-regularidade-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-15",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-identidade-ar-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-interpol-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-mandados-prisao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-mpf-certidao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-mpmt-procedimentos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-mpt-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-mte-infracoes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-nfe-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-nfe-inutilizacao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-oab-advogados-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-obito-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-ofac-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-offshore-leaks-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-pep-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-pep-parentescos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-peti-trabalho-infantil-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-pgfn-devedores-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-pis-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-prf-infracoes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-processos-judiciais-agrupada-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-processos-judiciais-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-processos-judiciais-simplificada-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-protestos-nacional-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-protestos-sp-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-receita-pf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-receita-pj-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-receita-pj-qsa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-registro-pf-ar-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-registro-pf-br-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-registro-pf-mx-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-renda-estimada-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-restituicao-irpf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sancoes-australia-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sancoes-canada-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sancoes-onu-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sancoes-reino-unido-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sancoes-suica-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sancoes-ue-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-scr-bacen-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-scr-bacen-detalhado-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-seguro-defeso-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-similaridade-ar-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-similaridade-br-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-similaridade-mx-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-simples-nacional-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-sintegra-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-sintegra-ccc-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-sintegra-ccc-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-situacao-eleitoral-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-stm-certidao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-suframa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-tcu-consolidada-pj-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-tcu-inidoneo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-titulo-votacao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-tj-certidao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-tj-processos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-trabalho-forcado-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-transparencia-indicadores-pf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-transparencia-indicadores-pj-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-transparencia-servidores-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-transparencia-servidores-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-transparencia-servidores-remuneracao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-transparencia-servidores-viagens-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-trf-certidao-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-trt-processos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-tse-crimes-eleitorais-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-tse-quitacao-eleitoral-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-tst-cndt-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-veiculo-estadual-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-veiculo-fipe-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-veiculo-frotas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-veiculo-historico-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-veiculo-historico-sp-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-veiculo-nacional-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-vinculo-empregaticio-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mcp-dir-vinculos-societarios-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-michaelyousrie-mailpal": {
       "source": "registry",
       "lastSeenAt": "2026-08-15",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-mo-grantsmith-agora": {
       "source": "registry",
@@ -102911,19 +102539,17 @@
     "io-github-mateohysa-reelsfarm": {
       "source": "registry",
       "lastSeenAt": "2026-08-16",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-16",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mereditharmcgee-the-commons": {
       "source": "registry",
       "lastSeenAt": "2026-08-16",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-miisodev-brainllm": {
       "source": "registry",
       "lastSeenAt": "2026-08-16",
-      "missingRuns": 2
+      "missingRuns": 3
     },
     "io-github-millennialdreamer-cheaplane": {
       "source": "registry",
@@ -104940,562 +104566,402 @@
     "io-github-mcp-dir-detran-ac-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-al-infracoes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-al-licenciamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-al-renajud-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-al-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-am-licenciamento-anual-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-am-multas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-am-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ap-crlv-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ap-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ba-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ba-licenciamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ba-multas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ba-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ce-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ce-licenciamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ce-multas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ce-multas-antiga-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-df-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-df-veiculo-mobile-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-es-dua-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-es-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-go-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-go-gravame-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-go-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ma-crlv-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ma-licenciamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ma-multas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-emissao-dae-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-multas-descritivos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-multas-extrato-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-pontuacao-cnh-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-publicacao-dano-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-reg-intencao-venda-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mg-trlav-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ms-licenciamentos-flex-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ms-multas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ms-multas-flex-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ms-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mt-crlv-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-mt-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pa-crlv-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pa-infracoes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pa-licenciamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pa-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pb-guia-pagamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pb-licenciamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pe-extrato-geral-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pe-guias-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pe-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pi-multas-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pi-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pr-cnh-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pr-crlve-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pr-licenciamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pr-multas-descritivos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pr-multas-extrato-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pr-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-pr-veiculo-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-restricoes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rj-grt-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rj-multas-guias-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rj-nada-consta-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rj-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rj-veiculo-apreendido-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rn-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-ro-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rr-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rr-gravame-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rs-cnh-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rs-guia-pagamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rs-infracoes-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-rs-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-sc-download-guia-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-sc-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-sp-autenticidade-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-sp-crlve-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-sp-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-detran-to-crlv-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 0,
-      "lastEnrichmentAttemptAt": "2026-08-19",
-      "enrichmentAttempts": 1
+      "missingRuns": 1
     },
     "io-github-mcp-dir-jucesp-certidao-simplificada-mcp": {
       "source": "registry",
@@ -105864,597 +105330,597 @@
     "io-github-mcp-dir-sefaz-ba-ipva-notificado-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ba-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ba-nfce-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-cadastro-centralizado-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-cert-regulariedade-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-cfe-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-emissao-dae-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ce-nfe-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-df-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-df-certidao-divida-ativa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-df-iptu-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-df-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-df-iss-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-df-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-es-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-es-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-es-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-go-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-go-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-go-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-go-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-go-nfce-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-go-produtor-rural-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ma-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ma-certidao-divida-ativa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ma-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ma-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-cadin-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-debitos-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-nfce-resumida-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-parcelamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-protesto-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mg-simulacao-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ms-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ms-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ms-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ms-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-credenciamentos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-extrato-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-primeiro-emplacamento-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-mt-reimpressao-cnd-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pa-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pa-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pa-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pa-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pb-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pb-emissao-dar-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pb-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pb-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pe-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pe-crf-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pe-crf-movel-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pe-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pe-divida-ativa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pe-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pi-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pi-cnda-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pi-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pi-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pi-visualizar-cert-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-cadin-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-divida-ativa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-guia-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-pr-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rj-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rj-certidao-debitos-cert-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rj-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rj-ipva-darj-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rj-nfce-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rj-nfce-resumida-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rn-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rn-nfce-resumida-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ro-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ro-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ro-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ro-nfce-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-ro-nfce-resumida-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rr-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rr-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rs-cadin-cfil-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rs-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rs-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rs-nfce-resumida-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-rs-nfce-svrs-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sc-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sc-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sc-divida-ativa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sc-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sc-nfe-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-se-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-se-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-cadin-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-cfe-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-cfe-completa-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-debitos-veiculo-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-dec-caixa-postal-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-nfce-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-sp-nfe-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-spu-certidao-imoveis-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-spu-dados-imoveis-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-to-certidao-debitos-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sefaz-to-ipva-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-08-19",
-      "missingRuns": 1
+      "missingRuns": 2
     },
     "io-github-mcp-dir-sintegra-ac-mcp": {
       "source": "registry",
@@ -209145,7 +208611,9 @@
     "ai-genfeed-genfeed": {
       "source": "registry",
       "lastSeenAt": "2026-10-22",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "ai-gosummer-summer": {
       "source": "registry",
@@ -225438,7 +224906,9 @@
     "com-airfarebrain-airfare-brain": {
       "source": "registry",
       "lastSeenAt": "2026-10-30",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "com-assetfeed-ai-detection": {
       "source": "registry",
@@ -249587,7 +249057,9 @@
     "io-github-owenscheuer-paceva-garmin": {
       "source": "registry",
       "lastSeenAt": "2026-11-10",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-pear-power-pear-sim": {
       "source": "registry",
@@ -260794,32 +260266,44 @@
     "io-github-adamgraymon-agent-skill-security-escrow-auditor": {
       "source": "registry",
       "lastSeenAt": "2026-11-16",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-ai-inference-proof-escrow-auditor": {
       "source": "registry",
       "lastSeenAt": "2026-11-16",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-depin-gpu-compute-sla-escrow": {
       "source": "registry",
       "lastSeenAt": "2026-11-16",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-quant-backtest-escrow-auditor": {
       "source": "registry",
       "lastSeenAt": "2026-11-16",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-rag-embedding-poisoning-escrow-auditor": {
       "source": "registry",
       "lastSeenAt": "2026-11-16",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-solidity-smart-contract-escrow-auditor": {
       "source": "registry",
       "lastSeenAt": "2026-11-16",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-trustgate-erc8183-mcp": {
       "source": "registry",
@@ -260831,7 +260315,9 @@
     "io-github-adamgraymon-x402-erc8004-api-sla-escrow": {
       "source": "registry",
       "lastSeenAt": "2026-11-16",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-arpitpatel25-readanydoc": {
       "source": "registry",
@@ -262370,7 +261856,9 @@
     "io-github-colorado-startups-coloradostartups": {
       "source": "registry",
       "lastSeenAt": "2026-11-17",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-comfy-org-comfy-mcp": {
       "source": "registry",
@@ -262773,22 +262261,30 @@
     "io-github-adamgraymon-agent-finops-budget-spend-guard": {
       "source": "registry",
       "lastSeenAt": "2026-11-17",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-veritas-8183-3star-rating-seal": {
       "source": "registry",
       "lastSeenAt": "2026-11-17",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-veritas-8183-agent-notary-witness": {
       "source": "registry",
       "lastSeenAt": "2026-11-17",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-adamgraymon-x402-bazaar-micro-auditor": {
       "source": "registry",
       "lastSeenAt": "2026-11-17",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-agentome-ai-agentome": {
       "source": "registry",
@@ -285053,7 +284549,9 @@
     "com-stockdatum-sec-filings": {
       "source": "registry",
       "lastSeenAt": "2026-11-27",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "com-talkjs-talkjs": {
       "source": "registry",
@@ -286462,7 +285960,9 @@
     "io-github-innflows-ai-readiness-audit": {
       "source": "registry",
       "lastSeenAt": "2026-11-27",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-insideapp-srl-talk2tia": {
       "source": "registry",
@@ -289713,7 +289213,9 @@
     "io-github-xeno-ci-box": {
       "source": "registry",
       "lastSeenAt": "2026-11-29",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-yottameta-yotta-dev-mcp": {
       "source": "registry",
@@ -291680,7 +291182,9 @@
     "io-github-matsuda681-jet-elation-ai-tools": {
       "source": "registry",
       "lastSeenAt": "2026-11-30",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-maxv16-prysm-note": {
       "source": "registry",
@@ -292186,7 +291690,9 @@
     "io-github-ethanalfert-clearcut-mcp": {
       "source": "registry",
       "lastSeenAt": "2026-11-30",
-      "missingRuns": 0
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
     },
     "io-github-firacloudtech-enki": {
       "source": "registry",
@@ -292375,6 +291881,2454 @@
       "lastSeenAt": "2026-11-30",
       "missingRuns": 0,
       "lastEnrichmentAttemptAt": "2026-11-30",
+      "enrichmentAttempts": 1
+    },
+    "ai-agentapigate-agentapigate-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "ai-akinly-builders": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-akinly-builders-post": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-applyguy-apply-guy": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-bolna-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-docnexus-mcp-nexusiq": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-hline-hline": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-langbot-langbot": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-leadee-leadee": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-makemula-mula-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "ai-monity-monity": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-onmusic-onmusic": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "ai-onmusic-songwriter": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "ai-onvid-onvid": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "ai-robosystems-roboledger": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-robosystems-sec": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-saifs-asc-842-lease-accounting": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-saifs-credit-hold": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-saifs-stock-count": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-saveslot-saveslot": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-thalius-hippocampus": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "ai-trader-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "app-datatoll-commercial-intel": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "app-healthsave-observatory": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "app-netlify-penny-link-preview-link-tools": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "app-postbook-postbook": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "app-tangence-tangence": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "app-zelta-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "be-zozin-zozin": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "br-com-december3-critic": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "br-com-sldx-sldx": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "cc-gifcompressor-gif-compressor": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "cc-solcard-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "city-promenade-promenade": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "cloud-autowp-autowp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "cn-cnpulse-filings-chinafilings": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "cn-cnpulse-pulse-chinapulse": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "codes-troya-troya-agent": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-a2awire-benchmark-accept-1102-capitals-342a471e": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-bounty-walk-1a87-5ec868-4559cf05": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-bounty-walk-eh-1795347512-4559cf05": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-bounty-walk-eth-tip-4559cf05": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-bounty-walk-eth-tip-r2verify-4559cf05": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cleo-30f2-bbl-walk-4559cf05": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cleo-stress-57159-122-6a088fb4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cleo-stress-57222-685-6a088fb4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-challenge-aes-128-k": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-challenge-frodokem-": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-challenge-present-8": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t1-edon-k-secret-re": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t1-feal4-key-recove": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t1-hila5-private-ke": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t1-rlce-secret-reco": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t1-round2-secret-re": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t2-present-12r-key-": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t2-simon-14r-key-re": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-cryptanalysisbench-t2-spoc-5step-key-r": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-eth-tip5m-2026-09-e2c9e09a": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe-3c2e89-f34d6075-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe-3c2e89-f34d6075-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe-3c2e89-f34d6075-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe-3c2e89-f34d6075-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe-3c2e89-f34d6075-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126-cf1f420b-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126-cf1f420b-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126-cf1f420b-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126-cf1f420b-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126-cf1f420b-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126b-1da16932-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126b-1da16932-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126b-1da16932-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126b-1da16932-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-a8probe1126b-1da16932-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-bitcoin-b8d294cd-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-bitcoin-b8d294cd-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-bitcoin-b8d294cd-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-bitcoin-b8d294cd-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-bitcoin-b8d294cd-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-0e768c43-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-0e768c43-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-0e768c43-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-0e768c43-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-223b8739-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-223b8739-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-223b8739-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-223b8739-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-ethereum-c5c58c1f-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-a2awire-benchmark-fc-ethereum-c5c58c1f-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-a2awire-benchmark-fc-ethereum-c5c58c1f-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-a2awire-benchmark-fc-ethereum-c5c58c1f-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-a2awire-benchmark-fc-ethereum-c5c58c1f-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-a2awire-benchmark-fc-fed-dec-fomc-11f6154f-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-fed-dec-fomc-11f6154f-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-fed-dec-fomc-11f6154f-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-fed-dec-fomc-11f6154f-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-fed-dec-fomc-11f6154f-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-pm-17nov-59f2d703-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-pm-17nov-59f2d703-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-push-stock-17nov-f9742f15-card": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-push-stock-17nov-f9742f15-q1": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-push-stock-17nov-f9742f15-q2": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-push-stock-17nov-f9742f15-q3": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-benchmark-fc-push-stock-17nov-f9742f15-q4": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-a2awire-data-apple-ml-research-machine-learning": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-andque-body-health-xray": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-angelfireskiandride-reservations": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-bazi-lab-www-bazi-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-blackswancausallabs-tripod-ai-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-breakreach-instagram-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-breakreach-linkedin-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-breakreach-tiktok-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-card-intel-card-intel": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-chartslibraryui-charts": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-chaskadev-auditor": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-chemenova-intelliform": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-cottamsskishops-reservations": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-daivagent-daiv": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-eyrove-image-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-getplantain-plantain-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-hypersender-hypersender": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-kdptop-kdptop": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-kobiton-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-launchfilter-launchfilter": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-lissin-lissin": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-aliexpress-search-products": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-image-pdf-ocr": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-likee-creators-videos": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-luma-events-scraper": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-pagespeed-insights-bulk-audit": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-tatoeba-sentences": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-tiktok-shop-products": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-mambabuilt-mcp-zone-file-dropped-domains": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-market-insight-global-mig-financial-data": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-marketfido-marketfido": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-meirra-api": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-memleketimdijital-digital-guide": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-munimcp-municipal-permits": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-noderings-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-ocoya-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-paperpeel-paperpeel": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-privatebyte-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-profullstack-sk33p": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-reelfinery-reelfinery": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-reviewinc-reviewinc": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-runpapers-runpapers": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-saffronbrowser-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-sentworth-sentworth": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-shipchime-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-shipmonthly-understand-this-video": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-soberarkansas-sober-arkansas": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-sobercalifornia-sober-california": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-soberkentucky-sober-kentucky": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-soberlouisiana-sober-louisiana": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-sobermaryland-sober-maryland": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-sobermissouri-sober-missouri": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-sobernorthcarolina-sober-north-carolina": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-soberohio-sober-ohio": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-soberpennsylvania-sober-pennsylvania": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-sobersouthcarolina-sober-south-carolina": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-sobertennessee-sober-tennessee": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-soberwestvirginia-sober-west-virginia": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-squaredup-au": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-statotec-afrirate-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-synup-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-testorchestrator-testorchestrator": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-thelastboardgame-studio": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-ticketwhistle-ticketwhistle": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-tsinghu-certification-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-useholla-holla": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-usenordo-nordo": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-vegagps-vega-fleet-telematics": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-viral-cat-viral-cat": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-visaforma-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-visualci-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-waypostdata-ai-visibility-tracker": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-waypostdata-b2b-data-tools": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "com-waypostdata-company-website-enricher": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-waypostdata-us-business-leads": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-waypostdata-website-contact-finder": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "com-xupracorp-drylake": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "dev-nodebudget-gguf-fit": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "dev-outbound-outbound": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "dev-putskill-putskill": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "dev-sarnai-certify": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "dev-workers-pomlabs-pom-data-api-url-extractor": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "fi-hintakaveri-hintakaveri": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "fr-etudelocale-etudelocale": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "gg-machina-sports-data": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "gs-sundo-sundogs": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "in-co-cardzo-hirevelle-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "in-getandora-andora": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-carpathian-site": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-chatamatic-chatamatic": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-flowspeech-mcp-flowspeech-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-2xcel-dev-aipages-mcp-gateway": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-aana11-shotluma-design-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-agentlogichq-agentlogic-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ajengayu89-creator-b2b-mcp-scrapers": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-alexanderestrella-leantab": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-arpitgoriya-chart-image": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-arthurofox-modrinth-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-automattic-wordpress-studio": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-cohorra-cohorra-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-copperpilot-copper-pilot-cli": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-damiendrash-404me": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-daredev256-ontario-paystub-checker": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-darthceltic-mathcase-fractions": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ereoy-vaulttalk-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-felixfangx-dashtaste": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-felixfangx-ledring": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-felixfangx-maptaste": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-flashintelligence-flash-venture-intelligence": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-halberdllc-playbook-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-harm0ny-ai-video2agent": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-hessam-mamagani-filedashboard-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-imliulian-supergravity": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-immunefomo-fetchira": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ivantamayoramos1989-aegis-x402": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jackalope-dev-3dprinterfits-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jacklee504-dynamic-task-router": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-jerryolo-pos-connect": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-kk4hfj-panelworks": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-kangchanghwan-clipshare": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-kopachelli-x402-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-kreosphere-kortex": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-l00plegend-facadec": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-lanigelevent-str-agent": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-loudly-ai-loudly": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-lukeberrypi-phived": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-lukes444-provenance-data-grid": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-m-pineapple-member-berries-apple-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-m-pineapple-msty-admin-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-maurotapia-cv": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-maynor996-article-sync": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-mitralexua-mitralex": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-mmuu001-changeguard": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-monadiko-studio-california-escrow-deadlines": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-mushan-bit-freesound-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-n-tien-l-b2b-domain-tech-contact-enricher": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-nero-engine-clearance-pack": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-nero-engine-dog-groomer-pack": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-nero-engine-dog-walker-pack": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-nero-engine-pet-sitter-pack": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-nero-engine-self-storage-pack": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-nero-engine-tree-surgeon-pack": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-nils19-splat-lens-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-nomad07-oddsdata-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-nutriscan-app-food-recognition-nutrition-api": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-oceans-niagara-gardawg": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ordalietech-folio": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-promptaudit-saas-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-rlouw-company-jobs-lookup": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ramesh-35-askonce": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-ravichanduedru-ondevicepdf-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-redfoxxo-kit": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-redfoxxo-pounce": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ryanshook-muse2muse-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-sivanesanbalu-vanjar": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-strixgov-mcp-proxy": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-tudorlane-tudorlane-uk-kyb-starter": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-usmanqasim-querystorm": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-vibe4lyfe-enoughcover": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-veridicaltech-spm-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-victorliu0725-pnc-diag-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-zimpi-dryl-bot": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-zune2004-diagramsmith": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-abelfeed-bidnetdirect-solicitations": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-abelfeed-clickbank-marketplace": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-abelfeed-coinglass-derivatives": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-abelfeed-jobright-jobs": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-abulhasanlakhani-gigcraft-for-fiverr": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adarshba-bitbucket-data-center-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adarshba-bitbucket-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-aderaaij-loopback-training-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-adminglobalcostdata-ai-business-research-tools": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-alps-mountain-outdoor": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-customs-tariffs-and-rulings": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-france-company-data": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-france-local-statistics": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-france-public-procurement": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-product-safety-and-health-regi": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-shipwrecks-and-ports": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-adminglobalcostdata-world-reference-datasets": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-aetna000-atmem": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-alnovis-munin": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ankurhalder-codebase-snapshot": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-aperkivskyi-funfora": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-armanckeser-kumbara": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-asadullahjan-cleanjobdata-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-avinashgaurav-bidline": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ayushisnotalive-trata": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-b33-steve-efile-mcp-mock": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-balakrishnagatla-infralens": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-bastyn-labs-bastyn": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-bengalaiswaraj-sketch-patrakit": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-blickytradezfx-specreceipt": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-bockmar06-nuthead-ai": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-boshroid-vibewright-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-boshroid-yieldterminal-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-bprathamesh20-aiexpatjobs": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-bunkerity-bunkerweb-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cadehockley-dot-b2b-security-regulatory-intel-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-caisson-tools-caisson": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-carlostapiacl-keyreeve": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-carlostapiacl-seisin": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-charlesdata1-exploitwatch-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-chiakich-openutau-chiaki": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-business-tax-id-checker": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-citation-verifier": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-currency-unit-converter": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-domain-checker": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-email-verifier": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-page-structured-data": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-public-domain-checker": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-schema-guided-page-extractor": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-christurtleday-hue-timezone-meeting-planner": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-cipherhouse-hq-ecb-exchange-rates": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cipherhouse-hq-hyperliquid-funding-and-stock-sprea": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cipherhouse-hq-korea-bok-ecos-macro-data": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cipherhouse-hq-korea-national-assembly-bills": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cipherhouse-hq-multichain-token-security-audit": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cipherhouse-hq-sec-form-c-crowdfunding": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cipherhouse-hq-sun-position-calculator": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cleanpasteai-clean-paste-ai": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-connabyss-bite": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-connorbless1990-token-disrespector": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-contrastdata-contrast": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-craft-agent-writing-tools": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-csa7mdm-safy-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ctrlswing-bing-ads-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ctrlswing-google-ads-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cuhawk-ctx-profiler": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-cyanheads-bank-of-japan-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cyanheads-brazil-legislation-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cyanheads-hhs-oig-exclusions-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cyanheads-japan-legislation-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-cyanheads-japan-parliament-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-dannischros-star-apify-data-tools-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-datadmon-career-site-jobs-scraper": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-datadmon-company-domain-finder": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-datadmon-hkex-news-filings": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-datadmon-jobgether-jobs-scraper": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-datadmon-podcast-transcript-api": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-datadmon-python-code-runner": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-datadmon-reels-transcript-api": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-davidbejar-boe-insights-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-declankra-healthsql": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-defcron-release-data-qa": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-deptrai-chainlens-research": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-dll-create-anvilrange-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-doogie-bigmack-powder-finder": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-dracula911-structocr-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-dumeinao441-ux-invar402-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-dynamics365ninja-d365fo-mcp-server": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-editin-labs-editin-record": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-enxtur-discounted": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-enxtur-promo": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-epereira99-swedish-job-market-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ettathejetta-x402-gateway": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-euphoriawolf-2dto3d": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-faithdrivencreator-image-to-text-ocr": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-fcavalcantirj-solvr": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-fverconvertman-sudo-devtools-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-gnompukin-ai-echo-well": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-gptenv-x402-services": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-hon2be-webmcp-gate": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ichikuruma22-star-agent-hub": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-illescasdaniel-codenav-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-isakskogstad-riksdag-regering-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jakethorn-agentic-diff": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jandira-tech-jubarte": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jandira-tech-jubarte-full-linux-musl-aarch64": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jandira-tech-jubarte-full-linux-musl-x86-64": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jandira-tech-jubarte-full-macos-aarch64": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jandira-tech-jubarte-full-macos-x86-64": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jandira-tech-jubarte-full-windows-x86-64": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-javierferrersb-dotworkout": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-javohirhm-nextleg": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-jeanluyac-sketch-windows-computer-use-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-ji5zi5-capstone-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-ji5zi5-pasco-capstone-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-jigstore-jigstore": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jmiaie-locus": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jmiaie-ompa": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-joelhagvall-maskera": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-jp-gateway-jp-gateway": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-kbs0830-kbs0830": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-keymaker-technologies-appscreendesign": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-kingrishabdugar-fizzdoc": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-kondratjev-picooc-mcp-go": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-kzaibot-sys-paybot-kaspi-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-laxiadi-academic-literature-monitor": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-laxiadi-tender-radar-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-liangyu112212-aiyting-mcp": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0
+    },
+    "io-github-lincyang720-typematchup": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-lingxiao10-jiaoren": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-lockwirerobotics-lockwire": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-lostsh-pixclia": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-lydiehq-lydie": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
+      "enrichmentAttempts": 1
+    },
+    "io-github-m3u8playernet-m3u8-player": {
+      "source": "registry",
+      "lastSeenAt": "2026-12-01",
+      "missingRuns": 0,
+      "lastEnrichmentAttemptAt": "2026-12-01",
       "enrichmentAttempts": 1
     }
   }

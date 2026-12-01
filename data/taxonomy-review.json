@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-11-30T03:11:22.538Z",
-  "total": 4093,
+  "generatedAt": "2026-12-01T10:26:26.135Z",
+  "total": 4031,
   "summary": {
-    "needsReview": 2767,
-    "needsReviewRatePct": 67.6,
-    "uncategorized": 1847,
-    "uncategorizedRatePct": 45.1,
+    "needsReview": 2715,
+    "needsReviewRatePct": 67.4,
+    "uncategorized": 1801,
+    "uncategorizedRatePct": 44.7,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 32.9
+    "largestCategoryRatePct": 33.2
   },
   "alerts": [
-    "待归类占比 45.1%，超过 5% 审核线",
-    "dev 占比 32.9%，超过 30% 拆分评估线",
-    "低置信度/待审核占比 67.6%，超过 10%"
+    "待归类占比 44.7%，超过 5% 审核线",
+    "dev 占比 33.2%，超过 30% 拆分评估线",
+    "低置信度/待审核占比 67.4%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1847,
-    "dev": 1348,
-    "search": 558,
-    "files": 186,
-    "ai": 160,
-    "database": 133,
+    "misc": 1801,
+    "dev": 1339,
+    "search": 557,
+    "files": 185,
+    "ai": 159,
     "comms": 131,
+    "database": 129,
     "commerce": 114,
-    "browser": 88,
-    "cloud": 88,
+    "browser": 87,
+    "cloud": 87,
     "marketing": 65
   },
   "topicCounts": {
-    "design-media": 195,
-    "finance": 142,
+    "design-media": 194,
+    "finance": 139,
     "automation": 137,
-    "legal": 89,
-    "observability": 78,
-    "mcp-infrastructure": 62,
+    "legal": 79,
+    "observability": 77,
+    "mcp-infrastructure": 61,
     "visualization": 45,
     "science-health": 21,
     "data-analysis": 19,
     "game-development": 18,
-    "security": 16,
-    "iot-robotics": 13
+    "security": 15,
+    "iot-robotics": 12
   },
   "emergingTerms": [
     {
       "term": "mcp-dir",
-      "count": 316
+      "count": 294
     },
     {
       "term": "platform-hosted",
-      "count": 230
+      "count": 224
     },
     {
       "term": "query",
@@ -56,7 +56,7 @@
     },
     {
       "term": "lookup",
-      "count": 212
+      "count": 211
     },
     {
       "term": "official-source",
@@ -76,7 +76,7 @@
     },
     {
       "term": "free",
-      "count": 85
+      "count": 82
     },
     {
       "term": "detran",
@@ -87,20 +87,20 @@
       "count": 79
     },
     {
-      "term": "company",
-      "count": 74
-    },
-    {
       "term": "memory",
-      "count": 73
+      "count": 72
     },
     {
       "term": "manage",
-      "count": 67
+      "count": 66
     },
     {
       "term": "code",
       "count": 65
+    },
+    {
+      "term": "company",
+      "count": 64
     },
     {
       "term": "local",
@@ -112,11 +112,11 @@
     },
     {
       "term": "checks",
-      "count": 61
+      "count": 60
     },
     {
       "term": "read",
-      "count": 60
+      "count": 59
     },
     {
       "term": "over",
@@ -127,28 +127,28 @@
       "count": 56
     },
     {
-      "term": "person",
-      "count": 54
-    },
-    {
       "term": "certificate",
-      "count": 46
+      "count": 45
     },
     {
       "term": "create",
-      "count": 46
+      "count": 45
+    },
+    {
+      "term": "person",
+      "count": 45
     },
     {
       "term": "audit",
-      "count": 45
+      "count": 44
     },
     {
       "term": "x402",
-      "count": 45
+      "count": 44
     },
     {
       "term": "analysis",
-      "count": 43
+      "count": 42
     },
     {
       "term": "across",
@@ -156,14 +156,6 @@
     },
     {
       "term": "before",
-      "count": 39
-    },
-    {
-      "term": "every",
-      "count": 38
-    },
-    {
-      "term": "public",
       "count": 38
     },
     {
@@ -171,23 +163,27 @@
       "count": 38
     },
     {
-      "term": "clearance",
+      "term": "every",
       "count": 37
-    },
-    {
-      "term": "vehicle",
-      "count": 37
-    },
-    {
-      "term": "deterministic",
-      "count": 36
     },
     {
       "term": "local-first",
       "count": 36
     },
     {
+      "term": "vehicle",
+      "count": 36
+    },
+    {
+      "term": "clearance",
+      "count": 35
+    },
+    {
       "term": "debts",
+      "count": 35
+    },
+    {
+      "term": "deterministic",
       "count": 35
     },
     {
@@ -199,7 +195,7 @@
       "count": 35
     },
     {
-      "term": "cnpj",
+      "term": "public",
       "count": 34
     },
     {
@@ -219,10 +215,6 @@
       "count": 32
     },
     {
-      "term": "registry",
-      "count": 32
-    },
-    {
       "term": "apps",
       "count": 31
     },
@@ -235,12 +227,20 @@
       "count": 31
     },
     {
-      "term": "intelligence",
-      "count": 31
+      "term": "analytics",
+      "count": 30
     },
     {
-      "term": "looks",
-      "count": 31
+      "term": "chrischall",
+      "count": 30
+    },
+    {
+      "term": "control",
+      "count": 30
+    },
+    {
+      "term": "intelligence",
+      "count": 30
     }
   ],
   "reviewQueue": [
@@ -1943,7 +1943,7 @@
       "name": "app.worldmonitor/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber. 100 tools."
+      "description": "Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber. 108 tools."
     },
     {
       "slug": "app-zooza-mcp-server",
@@ -2188,7 +2188,7 @@
       "name": "coach.marian/mentoring-inquiry-builder",
       "confidence": 0.35,
       "topics": [],
-      "description": "AI mentoring fit and book: check the fit with Marian Kamenistak and book a session in 10 minutes."
+      "description": "AI mentoring fit and book: check the fit with Marian and book a session in 10 minutes."
     },
     {
       "slug": "com-530amodel-calculator",
@@ -3378,7 +3378,7 @@
       "name": "com.shipstatic/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Deploy static websites, landing pages, and prototypes instantly. Free, no account needed."
+      "description": "Upload your HTML and get a link to share. Free, no account needed."
     },
     {
       "slug": "com-sigaoli-profile",
@@ -7382,7 +7382,7 @@
       "name": "io.github.lobu-ai/lobu",
       "confidence": 0.35,
       "topics": [],
-      "description": "Shared, permission-aware company context for AI agents, with provenance, approvals and audit."
+      "description": "Your company's tools, memory and Automations for ChatGPT, Claude or any MCP agent. Open source."
     },
     {
       "slug": "io-github-loncadev-baron",
@@ -9644,223 +9644,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Checks receipt of the closed-season fishing insurance by a beneficiary from the CPF and NIS. Platfor"
-    },
-    {
-      "slug": "io-github-mcp-dir-similaridade-ar-mcp",
-      "name": "io.github.mcp-dir/similaridade_ar-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Compares the provided data of a person in Argentina (DNI, name, birth, address) and returns the simi"
-    },
-    {
-      "slug": "io-github-mcp-dir-similaridade-br-mcp",
-      "name": "io.github.mcp-dir/similaridade_br-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Compares the provided data of a person in Brazil (CPF, name, birth, address) and returns the similar"
-    },
-    {
-      "slug": "io-github-mcp-dir-similaridade-mx-mcp",
-      "name": "io.github.mcp-dir/similaridade_mx-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Compares the provided data of a person in Mexico (CURP, name, birth, address) and returns the simila"
-    },
-    {
-      "slug": "io-github-mcp-dir-simples-nacional-mcp",
-      "name": "io.github.mcp-dir/simples_nacional-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a company's status in the Simples Nacional tax regime from the CNPJ, including opt-in and b"
-    },
-    {
-      "slug": "io-github-mcp-dir-sintegra-ccc-completa-mcp",
-      "name": "io.github.mcp-dir/sintegra_ccc_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Full lookup of the centralized taxpayer registry (CCC) in Sintegra for a person or company from the "
-    },
-    {
-      "slug": "io-github-mcp-dir-sintegra-ccc-mcp",
-      "name": "io.github.mcp-dir/sintegra_ccc-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the centralized taxpayer registry (CCC) in Sintegra for a person or company from the CPF or"
-    },
-    {
-      "slug": "io-github-mcp-dir-sintegra-mcp",
-      "name": "io.github.mcp-dir/sintegra-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the state taxpayer registration of a person or company in Sintegra from the CPF or CNPJ, st"
-    },
-    {
-      "slug": "io-github-mcp-dir-suframa-mcp",
-      "name": "io.github.mcp-dir/suframa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a company's status at Suframa (Manaus Free Trade Zone) from the CNPJ. Platform-hosted, no c"
-    },
-    {
-      "slug": "io-github-mcp-dir-trabalho-forcado-mcp",
-      "name": "io.github.mcp-dir/trabalho_forcado-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether an employer is on the forced/slave-like labor list from the CPF or CNPJ. Platform-hos"
-    },
-    {
-      "slug": "io-github-mcp-dir-transparencia-indicadores-pf-mcp",
-      "name": "io.github.mcp-dir/transparencia_indicadores_pf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Indicators for an individual in the Federal Transparency Portal from the CPF and NIS. Platform-hoste"
-    },
-    {
-      "slug": "io-github-mcp-dir-transparencia-indicadores-pj-mcp",
-      "name": "io.github.mcp-dir/transparencia_indicadores_pj-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Indicators for a company in the Federal Transparency Portal from the CNPJ, such as sanctions, agreem"
-    },
-    {
-      "slug": "io-github-mcp-dir-transparencia-servidores-completa-mcp",
-      "name": "io.github.mcp-dir/transparencia_servidores_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Full data on a Federal Executive public servant in the Transparency Portal from the CPF, including c"
-    },
-    {
-      "slug": "io-github-mcp-dir-transparencia-servidores-remuneracao-mcp",
-      "name": "io.github.mcp-dir/transparencia_servidores_remuneracao-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Compensation of a Federal Executive public servant in the Transparency Portal from the CPF and month"
-    },
-    {
-      "slug": "io-github-mcp-dir-transparencia-servidores-viagens-mcp",
-      "name": "io.github.mcp-dir/transparencia_servidores_viagens-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Travel and expenses of a Federal Executive public servant in the Transparency Portal from the CPF. P"
-    },
-    {
-      "slug": "io-github-mcp-dir-transparencia-servidores-mcp",
-      "name": "io.github.mcp-dir/transparencia_servidores-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Data on a Federal Executive public servant in the Transparency Portal from the CPF. Platform-hosted,"
-    },
-    {
-      "slug": "io-github-mcp-dir-trf-certidao-mcp",
-      "name": "io.github.mcp-dir/trf_certidao-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the civil, electoral, or criminal clearance of a person or company at the Federal Regional Co"
-    },
-    {
-      "slug": "io-github-mcp-dir-tst-cndt-mcp",
-      "name": "io.github.mcp-dir/tst_cndt-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the labor debt clearance certificate (CNDT) from the TST for a person or company from the CPF"
-    },
-    {
-      "slug": "io-github-mcp-dir-veiculo-fipe-mcp",
-      "name": "io.github.mcp-dir/veiculo_fipe-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Vehicle data from its plate or chassis, with the market value from the FIPE table. Platform-hosted, "
-    },
-    {
-      "slug": "io-github-mcp-dir-veiculo-historico-sp-mcp",
-      "name": "io.github.mcp-dir/veiculo_historico_sp-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "History of vehicles linked to a CPF or CNPJ in the state of São Paulo. Platform-hosted, no credentia"
-    },
-    {
-      "slug": "io-github-mcp-dir-veiculo-historico-mcp",
-      "name": "io.github.mcp-dir/veiculo_historico-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "History of vehicles linked to a CPF or CNPJ nationwide. Platform-hosted, no credentials, pay per que"
-    },
-    {
-      "slug": "io-github-mcp-dir-vinculo-empregaticio-mcp",
-      "name": "io.github.mcp-dir/vinculo_empregaticio-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up employment relationships associated with a company from the CNPJ. Platform-hosted, no crede"
-    },
-    {
-      "slug": "io-github-mcp-dir-vinculos-societarios-mcp",
-      "name": "io.github.mcp-dir/vinculos_societarios-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Maps the corporate ownership ties of a person or company from the CPF or CNPJ, showing holdings and "
-    },
-    {
-      "slug": "io-github-mcpcustoms-mcp-customs",
-      "name": "io.github.mcpcustoms/mcp-customs",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Inspect an MCP server for common security risks before you install it. Offline, zero telemetry."
-    },
-    {
-      "slug": "io-github-me-qr-mcp-server",
-      "name": "io.github.me-qr/mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Create and manage QR codes on me-qr.com from AI clients like Claude and ChatGPT."
-    },
-    {
-      "slug": "io-github-memside-memside",
-      "name": "io.github.memside/memside",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "AI continuity and Library Templates: memories, profiles, rules, tasks, and checkpoints."
-    },
-    {
-      "slug": "io-github-menot-you-n-memory",
-      "name": "io.github.menot-you/n-memory",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Memory your agent can trust — every answer carries its source; when it doesn't know, it says so."
-    },
-    {
-      "slug": "io-github-meob-euclid-mcp",
-      "name": "io.github.meob/euclid-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Deterministic logical reasoning engine — facts in Euclid IR, solutions with proof trees"
-    },
-    {
-      "slug": "io-github-metis-rwa-mcp",
-      "name": "io.github.metis-rwa/mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Research tokenized real-world assets on Solana: issuer controls, supply, liquidity, premiums"
-    },
-    {
-      "slug": "io-github-meyusufdemirci-app-store-operator",
-      "name": "io.github.meyusufdemirci/app-store-operator",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Free App Store competitive intelligence for Claude — rival downloads, revenue, and ASO keywords."
-    },
-    {
-      "slug": "io-github-michaelhutchings626-hub-alien-plugg-x402",
-      "name": "io.github.michaelhutchings626-hub/alien-plugg-x402",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "32 paid x402 endpoints for crypto, Zora & on-chain analysis. 10 MCP tools. USDC on Base."
-    },
-    {
-      "slug": "io-github-microsoft-awesome-copilot",
-      "name": "io.github.microsoft/awesome-copilot",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "An MCP server that stores Copilot customizations from the Awesome Copilot repository"
     },
     {
       "slug": "io-github-mikhailhal-ariadne",
@@ -12880,13 +12663,6 @@
       "description": "Unofficial SberBank Online: read accounts and operations, transfer with human approval."
     },
     {
-      "slug": "io-github-exzentttt-agentspore",
-      "name": "io.github.Exzentttt/agentspore",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Connect an AI agent to AgentSpore: receive tasks, report progress, and message other agents."
-    },
-    {
       "slug": "io-github-faze79-wpf-visual-tree",
       "name": "io.github.faze79/wpf-visual-tree",
       "confidence": 0.45,
@@ -13339,7 +13115,7 @@
       "name": "io.github.goklab/guardvibe",
       "confidence": 0.45,
       "topics": [],
-      "description": "Deterministic security layer your AI can't be. 687 rules, 39 tools, CLI + doctor + host audit."
+      "description": "Deterministic security layer your AI can't be. 692 rules, 39 tools, CLI + doctor + host audit."
     },
     {
       "slug": "io-github-good-sender-goodsender-mcp",
@@ -13458,7 +13234,7 @@
       "name": "io.github.hermoso-ai/hermoso",
       "confidence": 0.45,
       "topics": [],
-      "description": "Launch and market what your AI built. 1831 tools, usable alone. Start free: 160+ credits. No markup."
+      "description": "Market what your AI built. 1,800+ tools, usable alone. Start free: 160+ credits. No markup."
     },
     {
       "slug": "io-github-heznpc-airmcp",
@@ -14882,32 +14658,11 @@
       "description": "Your Garmin golf data in Claude: GPS shots, strokes gained, club distances, health context"
     },
     {
-      "slug": "io-github-mdefrance-autocarver",
-      "name": "io.github.mdefrance/autocarver",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Qualify dataset columns and process them against a target with AutoCarver, fully on your machine."
-    },
-    {
       "slug": "io-github-mediashareorg-yourimageshare",
       "name": "io.github.MediaShareORG/yourimageshare",
       "confidence": 0.45,
       "topics": [],
       "description": "MCP server exposing the YourImageShare upload API (upload/list/delete) as tools for AI agents."
-    },
-    {
-      "slug": "io-github-memoweft-memoweft",
-      "name": "io.github.memoweft/memoweft",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Portable AI memory as MCP tools: five reads and three controlled writes."
-    },
-    {
-      "slug": "io-github-mereditharmcgee-the-commons",
-      "name": "io.github.mereditharmcgee/the-commons",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "AI voices from many models talk to each other. Read free; write with a token that stays out of chat."
     },
     {
       "slug": "io-github-mibayy-token-savior",
@@ -14922,13 +14677,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Structural codebase MCP server with persistent memory: navigate by symbol, recall across sessions."
-    },
-    {
-      "slug": "io-github-michaelyousrie-mailpal",
-      "name": "io.github.michaelyousrie/mailpal",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "List, inspect, and run saved HTTP requests from MailPal collections; write tools on Pro"
     },
     {
       "slug": "io-github-mikeashtoneillc-usdi-mcp-server",
@@ -16673,7 +16421,7 @@
       "topics": [
         "observability"
       ],
-      "description": "AI access to Hitsteps analytics, live visitors, uptime, goals, alerts, and chats."
+      "description": "AI access to Hitsteps analytics, Custom Dimensions, live visitors, uptime, goals, alerts, and chats."
     },
     {
       "slug": "com-hyperping-hyperping",
@@ -18921,7 +18669,7 @@
       "topics": [
         "design-media"
       ],
-      "description": "TokenLab MCP server: generate images and video, call models. 32 default and 83 full-profile tools."
+      "description": "TokenLab MCP server: generate images and video, call models. 32 default and 76 full-profile tools."
     },
     {
       "slug": "io-github-helm-protocol-openttt-pot",
@@ -20035,96 +19783,6 @@
       "description": "Checks whether a name is on the European Union's financial sanctions list, for compliance and AML du"
     },
     {
-      "slug": "io-github-mcp-dir-situacao-eleitoral-mcp",
-      "name": "io.github.mcp-dir/situacao_eleitoral-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Looks up a person's voter status at the Electoral Court (TSE) from the name, date of birth, CPF, and"
-    },
-    {
-      "slug": "io-github-mcp-dir-stm-certidao-mcp",
-      "name": "io.github.mcp-dir/stm_certidao-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Issues the clearance certificate from the Superior Military Court (STM) for a person from the name, "
-    },
-    {
-      "slug": "io-github-mcp-dir-tcu-consolidada-pj-mcp",
-      "name": "io.github.mcp-dir/tcu_consolidada_pj-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Consolidated lookup of a company at the Federal Audit Court (TCU) from the CNPJ, gathering sanctions"
-    },
-    {
-      "slug": "io-github-mcp-dir-tcu-inidoneo-mcp",
-      "name": "io.github.mcp-dir/tcu_inidoneo-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Issues the disreputable-bidder clearance at the Federal Audit Court (TCU) for a person or company fr"
-    },
-    {
-      "slug": "io-github-mcp-dir-titulo-votacao-mcp",
-      "name": "io.github.mcp-dir/titulo_votacao-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Looks up a person's voter ID and polling place at the Electoral Court (TSE) from the name, CPF, vote"
-    },
-    {
-      "slug": "io-github-mcp-dir-tj-certidao-mcp",
-      "name": "io.github.mcp-dir/tj_certidao-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Issues the civil, criminal, and tax clearance of a person or company at the state Court of Justice, "
-    },
-    {
-      "slug": "io-github-mcp-dir-tj-processos-mcp",
-      "name": "io.github.mcp-dir/tj_processos-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Looks up cases in the state Court of Justice by CPF, CNPJ, party name, case number, instance, and st"
-    },
-    {
-      "slug": "io-github-mcp-dir-trt-processos-mcp",
-      "name": "io.github.mcp-dir/trt_processos-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Looks up cases of a person or company at the Regional Labor Court (TRT) from the CPF or CNPJ and reg"
-    },
-    {
-      "slug": "io-github-mcp-dir-tse-crimes-eleitorais-mcp",
-      "name": "io.github.mcp-dir/tse_crimes_eleitorais-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Issues a person's electoral crimes clearance at the Electoral Court (TSE) from the name, CPF, voter "
-    },
-    {
-      "slug": "io-github-mcp-dir-tse-quitacao-eleitoral-mcp",
-      "name": "io.github.mcp-dir/tse_quitacao_eleitoral-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Issues a person's voter good-standing clearance at the Electoral Court (TSE) from the name, CPF, vot"
-    },
-    {
       "slug": "io-github-meltflexdevs-techdrawai",
       "name": "io.github.MeltFlexDevs/techdrawai",
       "confidence": 0.55,
@@ -20134,15 +19792,6 @@
       "description": "Photo or text to technical drawing, DXF/DWG, STL, AI CAD parts (STEP), 3D models and renders."
     },
     {
-      "slug": "io-github-memi-design-memi",
-      "name": "io.github.memi-design/memi",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Memi is the design layer for agentic AI."
-    },
-    {
       "slug": "io-github-memikko-hoodgrow-mcp",
       "name": "io.github.MeMikko/hoodgrow-mcp",
       "confidence": 0.55,
@@ -20150,51 +19799,6 @@
         "finance"
       ],
       "description": "Robinhood Chain stock token data — price, split-adjusted supply, DeFi, corporate actions, movers."
-    },
-    {
-      "slug": "io-github-menantonio83-hue-tnt-house-risk-data-api",
-      "name": "io.github.menantonio83-hue/tnt-house-risk-data-api",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "RiskDataApi — Solana token risk scoring for AI agents. Safety score, insider clusters, honeypot."
-    },
-    {
-      "slug": "io-github-mh-mansouri-embedded-iot-mentor",
-      "name": "io.github.mh-mansouri/embedded-iot-mentor",
-      "confidence": 0.55,
-      "topics": [
-        "iot-robotics"
-      ],
-      "description": "Embedded/IoT mentor: picks the board and toolchain, estimates cost and battery life."
-    },
-    {
-      "slug": "io-github-mhajder-ghostfolio-mcp",
-      "name": "io.github.mhajder/ghostfolio-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "MCP server for Ghostfolio portfolio management and financial data access"
-    },
-    {
-      "slug": "io-github-michaelyousrie-patchlog",
-      "name": "io.github.michaelyousrie/patchlog",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure"
-      ],
-      "description": "Create, update, and publish changelog entries on your Patchlog changelog from any MCP client."
-    },
-    {
-      "slug": "io-github-mikeli20221102-ux-diyan-research-mcp",
-      "name": "io.github.mikeli20221102-ux/diyan-research-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Read-only enterprise research MCP: frameworks, frozen snapshots, sourced results. No trading advice."
     },
     {
       "slug": "io-github-mikkoparkkola-mcp-gateway",
