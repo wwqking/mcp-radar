@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-01T10:26:26.135Z",
-  "total": 4031,
+  "generatedAt": "2026-12-02T17:17:41.328Z",
+  "total": 3869,
   "summary": {
-    "needsReview": 2715,
-    "needsReviewRatePct": 67.4,
-    "uncategorized": 1801,
-    "uncategorizedRatePct": 44.7,
+    "needsReview": 2554,
+    "needsReviewRatePct": 66,
+    "uncategorized": 1640,
+    "uncategorizedRatePct": 42.4,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 33.2
+    "largestCategoryRatePct": 34.6
   },
   "alerts": [
-    "待归类占比 44.7%，超过 5% 审核线",
-    "dev 占比 33.2%，超过 30% 拆分评估线",
-    "低置信度/待审核占比 67.4%，超过 10%"
+    "待归类占比 42.4%，超过 5% 审核线",
+    "dev 占比 34.6%，超过 30% 拆分评估线",
+    "低置信度/待审核占比 66%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1801,
+    "misc": 1640,
     "dev": 1339,
     "search": 557,
     "files": 185,
     "ai": 159,
-    "comms": 131,
-    "database": 129,
-    "commerce": 114,
+    "comms": 132,
+    "database": 126,
+    "commerce": 115,
     "browser": 87,
     "cloud": 87,
     "marketing": 65
   },
   "topicCounts": {
     "design-media": 194,
-    "finance": 139,
     "automation": 137,
-    "legal": 79,
-    "observability": 77,
+    "finance": 137,
+    "legal": 78,
+    "observability": 76,
     "mcp-infrastructure": 61,
     "visualization": 45,
     "science-health": 21,
@@ -44,35 +44,19 @@
   "emergingTerms": [
     {
       "term": "mcp-dir",
-      "count": 294
-    },
-    {
-      "term": "platform-hosted",
-      "count": 224
+      "count": 139
     },
     {
       "term": "query",
-      "count": 224
+      "count": 116
+    },
+    {
+      "term": "platform-hosted",
+      "count": 102
     },
     {
       "term": "lookup",
-      "count": 211
-    },
-    {
-      "term": "official-source",
-      "count": 199
-    },
-    {
-      "term": "prepaid",
-      "count": 144
-    },
-    {
-      "term": "sefaz",
-      "count": 122
-    },
-    {
-      "term": "credit",
-      "count": 103
+      "count": 89
     },
     {
       "term": "free",
@@ -80,7 +64,11 @@
     },
     {
       "term": "detran",
-      "count": 81
+      "count": 80
+    },
+    {
+      "term": "official-source",
+      "count": 80
     },
     {
       "term": "coding",
@@ -91,7 +79,7 @@
       "count": 72
     },
     {
-      "term": "manage",
+      "term": "prepaid",
       "count": 66
     },
     {
@@ -99,8 +87,8 @@
       "count": 65
     },
     {
-      "term": "company",
-      "count": 64
+      "term": "manage",
+      "count": 65
     },
     {
       "term": "local",
@@ -109,10 +97,6 @@
     {
       "term": "live",
       "count": 62
-    },
-    {
-      "term": "checks",
-      "count": 60
     },
     {
       "term": "read",
@@ -127,16 +111,20 @@
       "count": 56
     },
     {
-      "term": "certificate",
-      "count": 45
+      "term": "company",
+      "count": 52
+    },
+    {
+      "term": "checks",
+      "count": 49
     },
     {
       "term": "create",
-      "count": 45
+      "count": 46
     },
     {
-      "term": "person",
-      "count": 45
+      "term": "credit",
+      "count": 46
     },
     {
       "term": "audit",
@@ -152,7 +140,7 @@
     },
     {
       "term": "across",
-      "count": 41
+      "count": 39
     },
     {
       "term": "before",
@@ -171,18 +159,6 @@
       "count": 36
     },
     {
-      "term": "vehicle",
-      "count": 36
-    },
-    {
-      "term": "clearance",
-      "count": 35
-    },
-    {
-      "term": "debts",
-      "count": 35
-    },
-    {
       "term": "deterministic",
       "count": 35
     },
@@ -195,8 +171,8 @@
       "count": 35
     },
     {
-      "term": "public",
-      "count": 34
+      "term": "vehicle",
+      "count": 35
     },
     {
       "term": "verify",
@@ -215,20 +191,16 @@
       "count": 32
     },
     {
-      "term": "apps",
-      "count": 31
-    },
-    {
-      "term": "certidao",
-      "count": 31
-    },
-    {
-      "term": "debitos-mcp",
-      "count": 31
+      "term": "public",
+      "count": 32
     },
     {
       "term": "analytics",
-      "count": 30
+      "count": 31
+    },
+    {
+      "term": "apps",
+      "count": 31
     },
     {
       "term": "chrischall",
@@ -241,6 +213,34 @@
     {
       "term": "intelligence",
       "count": 30
+    },
+    {
+      "term": "person",
+      "count": 30
+    },
+    {
+      "term": "publish",
+      "count": 30
+    },
+    {
+      "term": "research",
+      "count": 30
+    },
+    {
+      "term": "build",
+      "count": 29
+    },
+    {
+      "term": "usdc",
+      "count": 29
+    },
+    {
+      "term": "account",
+      "count": 28
+    },
+    {
+      "term": "apis",
+      "count": 28
     }
   ],
   "reviewQueue": [
@@ -3437,13 +3437,6 @@
       "description": "Real-time sports betting data: odds, player props, edges and arbitrage from 35+ books and DFS apps."
     },
     {
-      "slug": "com-stackscan-mcp-server",
-      "name": "com.stackscan/mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Look up the technology stack behind any domain, and the company running it."
-    },
-    {
       "slug": "com-submitmap-directory",
       "name": "com.submitmap/directory",
       "confidence": 0.35,
@@ -4568,7 +4561,7 @@
       "name": "io.github.AIops-tools/fabric-aiops",
       "confidence": 0.35,
       "topics": [],
-      "description": "Governed Cisco Meraki/Catalyst/ACI, Arista CVP & UniFi ops — 37 MCP tools with audit."
+      "description": "Governed Cisco Meraki/Catalyst/ACI, Arista CVP & UniFi ops — 40 MCP tools with audit."
     },
     {
       "slug": "io-github-aiops-tools-firewall-aiops",
@@ -4911,7 +4904,7 @@
       "name": "io.github.apolloio/apollo-mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Prospect, enrich leads, and manage outreach sequences with Apollo.io."
+      "description": "Prospect, enrich leads, load outreach sequences, and query sales analytics with Apollo.io."
     },
     {
       "slug": "io-github-araspasha-botwire-mcp",
@@ -5366,7 +5359,7 @@
       "name": "io.github.cafferychen777/chatspatial",
       "confidence": 0.35,
       "topics": [],
-      "description": "Schema-enforced spatial transcriptomics analysis with 20 tools and 67 methods via MCP"
+      "description": "Schema-enforced spatial transcriptomics analysis with 21 tools and 67 methods via MCP"
     },
     {
       "slug": "io-github-callstack-agent-device",
@@ -5709,7 +5702,7 @@
       "name": "io.github.creator35lwb-web/verifimind-genesis",
       "confidence": 0.35,
       "topics": [],
-      "description": "X-Z-CS AI validation with auditable reasoning. 8 active tools; 5 in maintenance. v0.5.68"
+      "description": "X-Z-CS AI validation with auditable reasoning. 8 active tools; 5 in maintenance. v0.5.69"
     },
     {
       "slug": "io-github-crisnahine-rails-ai-context",
@@ -5814,7 +5807,7 @@
       "name": "io.github.dave1362/rca-mcp-connector",
       "confidence": 0.35,
       "topics": [],
-      "description": "Causal root-cause analysis MCP server -- 56 tools across graphs, RCA models, PyRCA."
+      "description": "Causal root-cause analysis MCP server -- 71 tools: graphs, RCA models, manufacturing, AEC, delay."
     },
     {
       "slug": "io-github-davet47-hashloom",
@@ -6815,7 +6808,7 @@
       "name": "io.github.jacobfunch/usefillo",
       "confidence": 0.35,
       "topics": [],
-      "description": "Fillo MCP server — provision, scaffold, publish, and query forms from your coding agent."
+      "description": "Create and edit Fillo forms, publish reviewed changes, and query responses from your coding agent."
     },
     {
       "slug": "io-github-jakolo121-german-newsfeed-mcp",
@@ -7158,7 +7151,7 @@
       "name": "io.github.Kentucky-ai/opentakeoff",
       "confidence": 0.35,
       "topics": [],
-      "description": "Construction takeoff for AI agents: load plans, set scale, measure, count, export with provenance."
+      "description": "Construction takeoff and estimating for your own AI agent, in the OpenTakeoff app on your computer."
     },
     {
       "slug": "io-github-kimotostudio-jp-data-mcp",
@@ -8561,1091 +8554,6 @@
       "description": "Issues the environmental compliance certificate from IBAMA for a person or company from the CPF or C"
     },
     {
-      "slug": "io-github-mcp-dir-identidade-ar-mcp",
-      "name": "io.github.mcp-dir/identidade_ar-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Verifies a person's identity in Argentina by matching the provided data (DNI, name, birth, address)."
-    },
-    {
-      "slug": "io-github-mcp-dir-interpol-mcp",
-      "name": "io.github.mcp-dir/interpol-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a name is on Interpol notices, from the name, surname, and date of birth, for complia"
-    },
-    {
-      "slug": "io-github-mcp-dir-kiwify-mcp",
-      "name": "io.github.mcp-dir/kiwify-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Kiwify digital-products platform, sales (list, detail), subscriptions (list, cancel), products and a"
-    },
-    {
-      "slug": "io-github-mcp-dir-mpf-certidao-mcp",
-      "name": "io.github.mcp-dir/mpf_certidao-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the clearance certificate from the Federal Public Prosecutor's Office (MPF) for a person or c"
-    },
-    {
-      "slug": "io-github-mcp-dir-mpt-mcp",
-      "name": "io.github.mcp-dir/mpt-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up records of a person or company at the Labor Public Prosecutor's Office (MPT) from the CPF o"
-    },
-    {
-      "slug": "io-github-mcp-dir-mte-infracoes-mcp",
-      "name": "io.github.mcp-dir/mte_infracoes-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up labor violations recorded by the Ministry of Labor for a person or company from the CPF or "
-    },
-    {
-      "slug": "io-github-mcp-dir-nfe-completa-mcp",
-      "name": "io.github.mcp-dir/nfe_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the full data of an electronic invoice (NFe) from the access key. Platform-hosted, no crede"
-    },
-    {
-      "slug": "io-github-mcp-dir-nfe-inutilizacao-mcp",
-      "name": "io.github.mcp-dir/nfe_inutilizacao-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the electronic invoice numbering voidings for a company from the CNPJ and year. Platform-ho"
-    },
-    {
-      "slug": "io-github-mcp-dir-oab-advogados-mcp",
-      "name": "io.github.mcp-dir/oab_advogados-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the national lawyer registry at the Brazilian Bar (OAB) by name and registration number. Pl"
-    },
-    {
-      "slug": "io-github-mcp-dir-ofac-mcp",
-      "name": "io.github.mcp-dir/ofac-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a name is on OFAC (US) sanctions lists, including SDN and Non-SDN, for compliance and"
-    },
-    {
-      "slug": "io-github-mcp-dir-pep-parentescos-mcp",
-      "name": "io.github.mcp-dir/pep_parentescos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person is Politically Exposed (PEP) or is related to a PEP, from the CPF. Platform-"
-    },
-    {
-      "slug": "io-github-mcp-dir-pep-mcp",
-      "name": "io.github.mcp-dir/pep-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person is a Politically Exposed Person (PEP) from the CPF, for compliance and AML d"
-    },
-    {
-      "slug": "io-github-mcp-dir-peti-trabalho-infantil-mcp",
-      "name": "io.github.mcp-dir/peti_trabalho_infantil-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks a person's link with the Child Labor Eradication Program (PETI) from the CPF and NIS. Platfor"
-    },
-    {
-      "slug": "io-github-mcp-dir-pgfn-devedores-mcp",
-      "name": "io.github.mcp-dir/pgfn_devedores-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person or company is on the federal debtors list (PGFN) from the CPF or CNPJ. Platf"
-    },
-    {
-      "slug": "io-github-mcp-dir-pis-mcp",
-      "name": "io.github.mcp-dir/pis-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the PIS number and associated data for a person from the CPF, in the Labor Ministry base. P"
-    },
-    {
-      "slug": "io-github-mcp-dir-prf-infracoes-mcp",
-      "name": "io.github.mcp-dir/prf_infracoes-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "History of traffic fines recorded by Brazil's Federal Highway Police by RENAVAM, including canceled,"
-    },
-    {
-      "slug": "io-github-mcp-dir-processos-judiciais-agrupada-mcp",
-      "name": "io.github.mcp-dir/processos_judiciais_agrupada-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Grouped lookup of a person's or company's lawsuits from the CPF or CNPJ, with a summary view by cour"
-    },
-    {
-      "slug": "io-github-mcp-dir-processos-judiciais-completa-mcp",
-      "name": "io.github.mcp-dir/processos_judiciais_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Full lookup of a person's or company's lawsuits from the CPF or CNPJ, with per-case detail. Platform"
-    },
-    {
-      "slug": "io-github-mcp-dir-processos-judiciais-simplificada-mcp",
-      "name": "io.github.mcp-dir/processos_judiciais_simplificada-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Simplified lookup of a person's or company's lawsuits from the CPF or CNPJ. Platform-hosted, no cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-protestos-nacional-mcp",
-      "name": "io.github.mcp-dir/protestos_nacional-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Existence and details of protests for people and companies in registry offices across Brazil. Platfo"
-    },
-    {
-      "slug": "io-github-mcp-dir-protestos-sp-mcp",
-      "name": "io.github.mcp-dir/protestos_sp-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Existence and details of protests for people and companies in São Paulo state registry offices. Plat"
-    },
-    {
-      "slug": "io-github-mcp-dir-receita-pf-mcp",
-      "name": "io.github.mcp-dir/receita_pf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the registration status of an individual at the Federal Revenue from the CPF and date of bi"
-    },
-    {
-      "slug": "io-github-mcp-dir-receita-pj-qsa-mcp",
-      "name": "io.github.mcp-dir/receita_pj_qsa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a company's ownership structure and the partners' holdings in other companies, from the CNP"
-    },
-    {
-      "slug": "io-github-mcp-dir-receita-pj-mcp",
-      "name": "io.github.mcp-dir/receita_pj-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a company's registration data at the Federal Revenue from the CNPJ, optionally with the own"
-    },
-    {
-      "slug": "io-github-mcp-dir-registro-pf-ar-mcp",
-      "name": "io.github.mcp-dir/registro_pf_ar-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Registration data for an individual in Argentina from the DNI. Platform-hosted, no credentials, pay "
-    },
-    {
-      "slug": "io-github-mcp-dir-registro-pf-br-mcp",
-      "name": "io.github.mcp-dir/registro_pf_br-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Registration data for an individual in Brazil from the CPF and name. Platform-hosted, no credentials"
-    },
-    {
-      "slug": "io-github-mcp-dir-registro-pf-mx-mcp",
-      "name": "io.github.mcp-dir/registro_pf_mx-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Registration data for an individual in Mexico from the CURP. Platform-hosted, no credentials, pay pe"
-    },
-    {
-      "slug": "io-github-mcp-dir-renda-estimada-mcp",
-      "name": "io.github.mcp-dir/renda_estimada-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Estimated socioeconomic level and income of a person from a CPF, based on income, occupation, and ed"
-    },
-    {
-      "slug": "io-github-mcp-dir-restituicao-irpf-mcp",
-      "name": "io.github.mcp-dir/restituicao_irpf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up an individual's income tax refund status from the CPF, date of birth, and tax year. Platfor"
-    },
-    {
-      "slug": "io-github-mcp-dir-sancoes-australia-mcp",
-      "name": "io.github.mcp-dir/sancoes_australia-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a name is on Australia's international sanctions list (DFAT), for compliance and AML "
-    },
-    {
-      "slug": "io-github-mcp-dir-sancoes-canada-mcp",
-      "name": "io.github.mcp-dir/sancoes_canada-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a name is on Canada's international sanctions list (SEMA), for compliance and AML due"
-    },
-    {
-      "slug": "io-github-mcp-dir-sancoes-onu-mcp",
-      "name": "io.github.mcp-dir/sancoes_onu-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a name is on the UN Security Council consolidated sanctions list, for compliance and "
-    },
-    {
-      "slug": "io-github-mcp-dir-sancoes-suica-mcp",
-      "name": "io.github.mcp-dir/sancoes_suica-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a name is on Switzerland's international sanctions list (SECO), for compliance and AM"
-    },
-    {
-      "slug": "io-github-mcp-dir-scr-bacen-detalhado-mcp",
-      "name": "io.github.mcp-dir/scr_bacen_detalhado-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Detailed breakdown of a person's or company's credit operations in Brazil's Central Bank SCR, by ref"
-    },
-    {
-      "slug": "io-github-mcp-dir-scr-bacen-mcp",
-      "name": "io.github.mcp-dir/scr_bacen-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Summary of a person's or company's credit operations in Brazil's Central Bank credit information sys"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ba-ipva-notificado-mcp",
-      "name": "io.github.mcp-dir/sefaz_ba_ipva_notificado-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ BA: IPVA Notificado, official-source lookup. Platform-hosted, pay per query with prepaid credi"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ba-nfce-completa-mcp",
-      "name": "io.github.mcp-dir/sefaz_ba_nfce_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ BA: NFC-e (Completa), official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ba-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_ba_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ BA: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-cadastro-centralizado-mcp",
-      "name": "io.github.mcp-dir/sefaz_cadastro_centralizado-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ: Cadastro Centralizado de Contribuinte (CCC), official-source lookup. Platform-hosted, pay per"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-cert-regulariedade-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_cert_regulariedade-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE: Certidao de Regularidade, official-source lookup. Platform-hosted, pay per query with prep"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-cfe-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_cfe-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE: Cupom Fiscal Eletrônico (SAT), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-emissao-dae-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_emissao_dae-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE: Issuance de DAE, official-source lookup. Platform-hosted, pay per query with prepaid credi"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ce-nfe-mcp",
-      "name": "io.github.mcp-dir/sefaz_ce_nfe-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ CE: NFE, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ: Clearance Certificate (Debts) Estaduais, official-source lookup. Platform-hosted, pay per que"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-df-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_df_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ DF: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-df-certidao-divida-ativa-mcp",
-      "name": "io.github.mcp-dir/sefaz_df_certidao_divida_ativa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ DF: Certificate de Dívida Ativa, official-source lookup. Platform-hosted, pay per query with p"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-df-iptu-mcp",
-      "name": "io.github.mcp-dir/sefaz_df_iptu-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ DF: IPTU (Issuance Guia), official-source lookup. Platform-hosted, pay per query with prepaid "
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-df-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_df_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ DF: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-df-iss-mcp",
-      "name": "io.github.mcp-dir/sefaz_df_iss-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ DF: ISS, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-df-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_df_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ DF: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-es-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_es_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ ES: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-es-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_es_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ ES DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-es-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_es_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ ES: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-go-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_go_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ GO: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-go-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_go_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ GO DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-go-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_go_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ GO: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-go-nfce-completa-mcp",
-      "name": "io.github.mcp-dir/sefaz_go_nfce_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ GO: NFC-e (Completa), official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-go-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_go_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ GO: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-go-produtor-rural-mcp",
-      "name": "io.github.mcp-dir/sefaz_go_produtor_rural-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ GO: Produtor Rural, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ma-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_ma_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MA: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ma-certidao-divida-ativa-mcp",
-      "name": "io.github.mcp-dir/sefaz_ma_certidao_divida_ativa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MA: Certificate de Dívida Ativa, official-source lookup. Platform-hosted, pay per query with p"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ma-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_ma_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MA DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ma-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_ma_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MA: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-cadin-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_cadin-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG: CADIN, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-debitos-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_debitos_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG: Debts de IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-nfce-resumida-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_nfce_resumida-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG: NFC-e Resumida, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-parcelamento-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_parcelamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG: Lookup Parcelamento, official-source lookup. Platform-hosted, pay per query with prepaid c"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-protesto-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_protesto-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG: Protesto Inscrito em Dívida Ativa, official-source lookup. Platform-hosted, pay per query "
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mg-simulacao-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_mg_simulacao_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MG: Simulação de Parcelamento IPVA, official-source lookup. Platform-hosted, pay per query wit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ms-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_ms_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MS: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ms-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_ms_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MS DTE: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ms-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_ms_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MS: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ms-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_ms_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MS: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-credenciamentos-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_credenciamentos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT: Lookup Credenciamentos, official-source lookup. Platform-hosted, pay per query with prepai"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-extrato-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_extrato_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT: IPVA (Extrato), official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-primeiro-emplacamento-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_primeiro_emplacamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT: Primeiro Emplacamento, official-source lookup. Platform-hosted, pay per query with prepaid"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-mt-reimpressao-cnd-mcp",
-      "name": "io.github.mcp-dir/sefaz_mt_reimpressao_cnd-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ MT: Reimpressão de Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ: NFC-e (Unificada), official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pa-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_pa_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PA: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pa-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_pa_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PA DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pa-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_pa_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PA: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pa-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_pa_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PA: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pb-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_pb_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PB: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pb-emissao-dar-mcp",
-      "name": "io.github.mcp-dir/sefaz_pb_emissao_dar-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PB: Issuance Dar, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pb-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_pb_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PB: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pb-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_pb_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PB: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pe-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_pe_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PE: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pe-crf-movel-mcp",
-      "name": "io.github.mcp-dir/sefaz_pe_crf_movel-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PE: Certificate de Regularidade Fiscal (Móvel), official-source lookup. Platform-hosted, pay p"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pe-crf-mcp",
-      "name": "io.github.mcp-dir/sefaz_pe_crf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PE: Certificate de Regularidade Fiscal, official-source lookup. Platform-hosted, pay per query"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pe-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_pe_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PE DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pe-divida-ativa-mcp",
-      "name": "io.github.mcp-dir/sefaz_pe_divida_ativa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PE: Dívida Ativa, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pe-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_pe_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PE: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pi-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_pi_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PI: Solicitar Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per "
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pi-cnda-mcp",
-      "name": "io.github.mcp-dir/sefaz_pi_cnda-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PI: Solicitar Certificate Negativa da Dívida Ativa (CNDA), official-source lookup. Platform-ho"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pi-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_pi_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PI: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pi-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_pi_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PI: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pi-visualizar-cert-mcp",
-      "name": "io.github.mcp-dir/sefaz_pi_visualizar_cert-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PI Visualizar certidões CNDA: CND, official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-cadin-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr_cadin-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PR: CADIN, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PR: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PR DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-divida-ativa-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr_divida_ativa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PR: Dívida Ativa, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-guia-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr_guia_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PR: Guia de IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PR: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ PR: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-pr-mcp",
-      "name": "io.github.mcp-dir/sefaz_pr-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ: PR, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rj-certidao-debitos-cert-mcp",
-      "name": "io.github.mcp-dir/sefaz_rj_certidao_debitos_cert-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RJ: Clearance Certificate (Debts) (Certificado Digital), official-source lookup. Platform-host"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rj-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_rj_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RJ: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rj-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_rj_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RJ DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rj-ipva-darj-mcp",
-      "name": "io.github.mcp-dir/sefaz_rj_ipva_darj-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RJ IPVA: DARJ, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rj-nfce-completa-mcp",
-      "name": "io.github.mcp-dir/sefaz_rj_nfce_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RJ: NFC-e Completa, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rj-nfce-resumida-mcp",
-      "name": "io.github.mcp-dir/sefaz_rj_nfce_resumida-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RJ: NFC-e Resumida, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rn-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_rn_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RN: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rn-nfce-resumida-mcp",
-      "name": "io.github.mcp-dir/sefaz_rn_nfce_resumida-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RN: NFC-e Resumida, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ro-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_ro_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RO: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ro-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_ro_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RO DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ro-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_ro_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RO: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ro-nfce-completa-mcp",
-      "name": "io.github.mcp-dir/sefaz_ro_nfce_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RO: NFC-e Completa, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-ro-nfce-resumida-mcp",
-      "name": "io.github.mcp-dir/sefaz_ro_nfce_resumida-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RO: NFC-e Resumida, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rr-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_rr_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RR: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rr-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_rr_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RR: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rs-cadin-cfil-mcp",
-      "name": "io.github.mcp-dir/sefaz_rs_cadin_cfil-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RS: CADIN e CFIL, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rs-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_rs_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RS: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rs-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_rs_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RS: Debts Veiculares, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rs-nfce-resumida-mcp",
-      "name": "io.github.mcp-dir/sefaz_rs_nfce_resumida-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RS: NFC-e Resumida, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-rs-nfce-svrs-mcp",
-      "name": "io.github.mcp-dir/sefaz_rs_nfce_svrs-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ RS: NFC-e (SVRS), official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sc-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_sc_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SC: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sc-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_sc_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SC DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sc-divida-ativa-mcp",
-      "name": "io.github.mcp-dir/sefaz_sc_divida_ativa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SC: Dívida Ativa, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sc-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_sc_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SC: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sc-nfe-mcp",
-      "name": "io.github.mcp-dir/sefaz_sc_nfe-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SC: NFE, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-se-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_se_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SE: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-se-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_se_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SE: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-cadin-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_cadin-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP: Cadin, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-cfe-completa-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_cfe_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP: Cupom Fiscal Eletrônico (SAT) - Detalhado, official-source lookup. Platform-hosted, pay pe"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-cfe-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_cfe-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP: Cupom Fiscal Eletrônico (SAT), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-debitos-veiculo-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_debitos_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP: Debts de Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-dec-caixa-postal-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_dec_caixa_postal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP DEC: Caixa Postal, official-source lookup. Platform-hosted, pay per query with prepaid cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-nfce-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_nfce-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP: NFC-e, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-sp-nfe-mcp",
-      "name": "io.github.mcp-dir/sefaz_sp_nfe-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SP: NFE, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-spu-certidao-imoveis-mcp",
-      "name": "io.github.mcp-dir/sefaz_spu_certidao_imoveis-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SPU: Emitir Certidões de Imóveis da União, official-source lookup. Platform-hosted, pay per qu"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-spu-dados-imoveis-mcp",
-      "name": "io.github.mcp-dir/sefaz_spu_dados_imoveis-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ SPU: Dados Cadastrais de Imóvel da União, official-source lookup. Platform-hosted, pay per que"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-to-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/sefaz_to_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ TO: Clearance Certificate (Debts), official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-sefaz-to-ipva-mcp",
-      "name": "io.github.mcp-dir/sefaz_to_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SEFAZ TO: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-seguro-defeso-mcp",
-      "name": "io.github.mcp-dir/seguro_defeso-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks receipt of the closed-season fishing insurance by a beneficiary from the CPF and NIS. Platfor"
-    },
-    {
       "slug": "io-github-mikhailhal-ariadne",
       "name": "io.github.MikhailHal/ariadne",
       "confidence": 0.35,
@@ -10273,7 +9181,7 @@
       "name": "io.github.Wolfe-Jam/mcp-better",
       "confidence": 0.35,
       "topics": [],
-      "description": "A working MCP server in Rust, written as a textbook for MCP 2026-07-28."
+      "description": "A working MCP server in Rust, a textbook for MCP 2026-07-28, and registry entries made plugins."
     },
     {
       "slug": "io-github-xbp-europe-sagemath-mcp",
@@ -13115,7 +12023,7 @@
       "name": "io.github.goklab/guardvibe",
       "confidence": 0.45,
       "topics": [],
-      "description": "Deterministic security layer your AI can't be. 692 rules, 39 tools, CLI + doctor + host audit."
+      "description": "Deterministic security layer your AI can't be. 697 rules, 39 tools, CLI + doctor + host audit."
     },
     {
       "slug": "io-github-good-sender-goodsender-mcp",
@@ -16760,15 +15668,6 @@
       "description": "Social media MCP: publish, schedule & analyze posts on TikTok, Instagram, YouTube, LinkedIn & X"
     },
     {
-      "slug": "com-usefreebox-freebox",
-      "name": "com.usefreebox/freebox",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "Find free stuff near any US ZIP, priced for resale. Live listings, resale estimates, alerts."
-    },
-    {
       "slug": "com-worldku-memory",
       "name": "com.worldku/memory",
       "confidence": 0.55,
@@ -18301,15 +17200,6 @@
       "description": "Deploy prototypes and collect team feedback from Claude Code, Cursor, or any MCP client."
     },
     {
-      "slug": "io-github-eternahybridexchange-eterna-mcp",
-      "name": "io.github.EternaHybridExchange/eterna-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "No-KYC managed MCP for AI agents: sandboxed TypeScript trading SDK, isolated sub-accounts, futures."
-    },
-    {
       "slug": "io-github-evanfollis-preflight",
       "name": "io.github.evanfollis/preflight",
       "confidence": 0.55,
@@ -19754,33 +18644,6 @@
         "finance"
       ],
       "description": "Checks whether a name is on the FinCEN (US financial crimes) lists, for compliance and AML due dilig"
-    },
-    {
-      "slug": "io-github-mcp-dir-mpmt-procedimentos-mcp",
-      "name": "io.github.mcp-dir/mpmt_procedimentos-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Looks up out-of-court investigative proceedings of the Mato Grosso Public Prosecutor's Office for a "
-    },
-    {
-      "slug": "io-github-mcp-dir-sancoes-reino-unido-mcp",
-      "name": "io.github.mcp-dir/sancoes_reino_unido-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Checks whether a name is on the UK's financial sanctions list (HM Treasury), for compliance and AML "
-    },
-    {
-      "slug": "io-github-mcp-dir-sancoes-ue-mcp",
-      "name": "io.github.mcp-dir/sancoes_ue-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Checks whether a name is on the European Union's financial sanctions list, for compliance and AML du"
     },
     {
       "slug": "io-github-meltflexdevs-techdrawai",
