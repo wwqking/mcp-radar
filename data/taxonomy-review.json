@@ -1,102 +1,74 @@
 {
-  "generatedAt": "2026-12-02T17:17:41.328Z",
-  "total": 3869,
+  "generatedAt": "2026-12-03T21:23:17.997Z",
+  "total": 3596,
   "summary": {
-    "needsReview": 2554,
-    "needsReviewRatePct": 66,
-    "uncategorized": 1640,
-    "uncategorizedRatePct": 42.4,
+    "needsReview": 2306,
+    "needsReviewRatePct": 64.1,
+    "uncategorized": 1474,
+    "uncategorizedRatePct": 41,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 34.6
+    "largestCategoryRatePct": 34.5
   },
   "alerts": [
-    "待归类占比 42.4%，超过 5% 审核线",
-    "dev 占比 34.6%，超过 30% 拆分评估线",
-    "低置信度/待审核占比 66%，超过 10%"
+    "待归类占比 41%，超过 5% 审核线",
+    "dev 占比 34.5%，超过 30% 拆分评估线",
+    "低置信度/待审核占比 64.1%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1640,
-    "dev": 1339,
-    "search": 557,
-    "files": 185,
-    "ai": 159,
-    "comms": 132,
-    "database": 126,
-    "commerce": 115,
-    "browser": 87,
-    "cloud": 87,
+    "misc": 1474,
+    "dev": 1242,
+    "search": 548,
+    "files": 183,
+    "ai": 156,
+    "comms": 130,
+    "database": 122,
+    "commerce": 112,
+    "browser": 86,
+    "cloud": 85,
     "marketing": 65
   },
   "topicCounts": {
-    "design-media": 194,
-    "automation": 137,
-    "finance": 137,
-    "legal": 78,
-    "observability": 76,
-    "mcp-infrastructure": 61,
-    "visualization": 45,
-    "science-health": 21,
-    "data-analysis": 19,
+    "design-media": 190,
+    "automation": 133,
+    "finance": 133,
+    "observability": 72,
+    "mcp-infrastructure": 60,
+    "visualization": 44,
+    "legal": 38,
+    "science-health": 20,
     "game-development": 18,
+    "data-analysis": 18,
     "security": 15,
     "iot-robotics": 12
   },
   "emergingTerms": [
     {
-      "term": "mcp-dir",
-      "count": 139
-    },
-    {
-      "term": "query",
-      "count": 116
-    },
-    {
-      "term": "platform-hosted",
-      "count": 102
-    },
-    {
-      "term": "lookup",
-      "count": 89
-    },
-    {
       "term": "free",
-      "count": 82
-    },
-    {
-      "term": "detran",
-      "count": 80
-    },
-    {
-      "term": "official-source",
       "count": 80
     },
     {
       "term": "coding",
-      "count": 79
+      "count": 78
     },
     {
       "term": "memory",
-      "count": 72
-    },
-    {
-      "term": "prepaid",
-      "count": 66
-    },
-    {
-      "term": "code",
-      "count": 65
-    },
-    {
-      "term": "manage",
-      "count": 65
+      "count": 71
     },
     {
       "term": "local",
       "count": 64
     },
     {
+      "term": "manage",
+      "count": 63
+    },
+    {
       "term": "live",
       "count": 62
+    },
+    {
+      "term": "code",
+      "count": 61
     },
     {
       "term": "read",
@@ -104,39 +76,27 @@
     },
     {
       "term": "over",
-      "count": 57
+      "count": 55
     },
     {
       "term": "read-only",
-      "count": 56
+      "count": 54
     },
     {
-      "term": "company",
-      "count": 52
-    },
-    {
-      "term": "checks",
-      "count": 49
-    },
-    {
-      "term": "create",
-      "count": 46
-    },
-    {
-      "term": "credit",
-      "count": 46
+      "term": "query",
+      "count": 45
     },
     {
       "term": "audit",
       "count": 44
     },
     {
-      "term": "x402",
+      "term": "create",
       "count": 44
     },
     {
-      "term": "analysis",
-      "count": 42
+      "term": "x402",
+      "count": 43
     },
     {
       "term": "across",
@@ -147,23 +107,31 @@
       "count": 38
     },
     {
-      "term": "real",
-      "count": 38
+      "term": "analysis",
+      "count": 37
     },
     {
       "term": "every",
       "count": 37
     },
     {
+      "term": "real",
+      "count": 37
+    },
+    {
+      "term": "evidence",
+      "count": 36
+    },
+    {
       "term": "local-first",
       "count": 36
     },
     {
-      "term": "deterministic",
+      "term": "checks",
       "count": 35
     },
     {
-      "term": "evidence",
+      "term": "deterministic",
       "count": 35
     },
     {
@@ -171,27 +139,15 @@
       "count": 35
     },
     {
-      "term": "vehicle",
+      "term": "work",
       "count": 35
     },
     {
       "term": "verify",
-      "count": 34
-    },
-    {
-      "term": "work",
-      "count": 34
-    },
-    {
-      "term": "malkreide",
-      "count": 32
+      "count": 33
     },
     {
       "term": "plus",
-      "count": 32
-    },
-    {
-      "term": "public",
       "count": 32
     },
     {
@@ -207,6 +163,10 @@
       "count": 30
     },
     {
+      "term": "company",
+      "count": 30
+    },
+    {
       "term": "control",
       "count": 30
     },
@@ -215,32 +175,72 @@
       "count": 30
     },
     {
-      "term": "person",
-      "count": 30
-    },
-    {
-      "term": "publish",
-      "count": 30
-    },
-    {
-      "term": "research",
-      "count": 30
-    },
-    {
       "term": "build",
       "count": 29
     },
     {
-      "term": "usdc",
+      "term": "publish",
       "count": 29
     },
     {
-      "term": "account",
+      "term": "research",
+      "count": 29
+    },
+    {
+      "term": "cyanheads",
       "count": 28
     },
     {
-      "term": "apis",
+      "term": "public",
       "count": 28
+    },
+    {
+      "term": "signed",
+      "count": 28
+    },
+    {
+      "term": "usdc",
+      "count": 28
+    },
+    {
+      "term": "what",
+      "count": 28
+    },
+    {
+      "term": "account",
+      "count": 27
+    },
+    {
+      "term": "health",
+      "count": 27
+    },
+    {
+      "term": "review",
+      "count": 27
+    },
+    {
+      "term": "security",
+      "count": 27
+    },
+    {
+      "term": "verified",
+      "count": 26
+    },
+    {
+      "term": "apis",
+      "count": 25
+    },
+    {
+      "term": "call",
+      "count": 25
+    },
+    {
+      "term": "governed",
+      "count": 25
+    },
+    {
+      "term": "stdio",
+      "count": 25
     }
   ],
   "reviewQueue": [
@@ -634,7 +634,7 @@
       "name": "ai.framethrower/framethrower",
       "confidence": 0.35,
       "topics": [],
-      "description": "Film stills from 5,489 films, searchable by lighting, lens character, shot size, colour and mood."
+      "description": "4.3M frames and clips from film, animation and nearly 36,000 commercials, for filmmakers."
     },
     {
       "slug": "ai-getminds-minds",
@@ -2146,7 +2146,7 @@
       "name": "co.ainumbers/tools",
       "confidence": 0.35,
       "topics": [],
-      "description": "839 MCP tools across 1282 fintech tools: ChainGraph AP2 decisions, execution_hash. Zero PII."
+      "description": "841 MCP tools across 1284 fintech tools: ChainGraph AP2 decisions, execution_hash. Zero PII."
     },
     {
       "slug": "co-obto-obto",
@@ -3528,6 +3528,13 @@
       "description": "Drive devices and APIs from their W3C Thing Description. You gate every operation."
     },
     {
+      "slug": "com-tokportal-mcp",
+      "name": "com.tokportal/mcp",
+      "confidence": 0.35,
+      "topics": [],
+      "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers."
+    },
+    {
       "slug": "com-tools-berry-paycheck",
       "name": "com.tools-berry/paycheck",
       "confidence": 0.35,
@@ -4879,13 +4886,6 @@
       "description": "24 keyless tools for AI agents on Vector, the Apex Fusion eUTXO L2: wallets, contracts, registry."
     },
     {
-      "slug": "io-github-apifymcpfactory-droid-eu-vat-validator",
-      "name": "io.github.apifymcpfactory-droid/eu-vat-validator",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Bulk-validates EU VAT numbers against the European Commission's official VIES service."
-    },
-    {
       "slug": "io-github-apiihub33-cyber-ryterpro-mcp",
       "name": "io.github.apiihub33-cyber/ryterpro-mcp",
       "confidence": 0.35,
@@ -5411,13 +5411,6 @@
       "description": "MCP server for Path of Exile game data: wiki, economy, and Craft of Exile lookups"
     },
     {
-      "slug": "io-github-choiyounggi-korea-data-mcp",
-      "name": "io.github.choiyounggi/korea-data-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Korean public holidays, business-day math, and MOLIT real-estate transactions as MCP tools."
-    },
-    {
       "slug": "io-github-choppaaahh-sendgrid-mcp-secure",
       "name": "io.github.Choppaaahh/sendgrid-mcp-secure",
       "confidence": 0.35,
@@ -5807,7 +5800,7 @@
       "name": "io.github.dave1362/rca-mcp-connector",
       "confidence": 0.35,
       "topics": [],
-      "description": "Causal root-cause analysis MCP server -- 71 tools: graphs, RCA models, manufacturing, AEC, delay."
+      "description": "Causal root-cause analysis MCP server -- 76 tools: graphs, RCA models, manufacturing, AEC, delay."
     },
     {
       "slug": "io-github-davet47-hashloom",
@@ -7060,7 +7053,7 @@
       "name": "io.github.justhandledlabs/agent-gateway",
       "confidence": 0.35,
       "topics": [],
-      "description": "Thirty-two guarded agent utilities and maintained-data lookups over USDC x402."
+      "description": "Try agent evidence, filename, and UTM checks without a wallet. Optional x402 paid runs."
     },
     {
       "slug": "io-github-juyterman1000-entroly",
@@ -7441,48 +7434,6 @@
       "description": "Explain Algorand transactions, groups, batches, and account activity with x402."
     },
     {
-      "slug": "io-github-maminihds-attester-mcp",
-      "name": "io.github.maminihds/attester-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Verify PyPI and npm packages, symbols, and version diffs against real artifacts. Free, no account."
-    },
-    {
-      "slug": "io-github-manavaga-web3-signals",
-      "name": "io.github.manavaga/web3-signals",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "AI crypto buy/sell signals for 20 assets: 6 data dimensions fused into 0-100 scores. x402 + MCP."
-    },
-    {
-      "slug": "io-github-mansurjisan-ndbc-mcp",
-      "name": "io.github.mansurjisan/ndbc-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "NOAA National Data Buoy Center observations: waves, SST, wind, pressure from 1,300+ stations"
-    },
-    {
-      "slug": "io-github-mansurjisan-rtofs-mcp",
-      "name": "io.github.mansurjisan/rtofs-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "NOAA RTOFS global ocean forecast — SST, salinity, currents, depth profiles via CoastWatch ERDDAP"
-    },
-    {
-      "slug": "io-github-mansurjisan-vdatum-mcp",
-      "name": "io.github.mansurjisan/vdatum-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for vertical datum conversions using coastalmodeling-vdatum"
-    },
-    {
-      "slug": "io-github-mansurjisan-winds-mcp",
-      "name": "io.github.mansurjisan/winds-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "NWS surface wind observations (ASOS/AWOS) via Weather.gov and Iowa Environmental Mesonet APIs"
-    },
-    {
       "slug": "io-github-mapika-portview",
       "name": "io.github.Mapika/portview",
       "confidence": 0.35,
@@ -7497,34 +7448,6 @@
       "description": "Roslyn MCP server: semantic .NET/C# intelligence - analysis, refactoring, tests, IL inspection."
     },
     {
-      "slug": "io-github-marcorusc-maboss",
-      "name": "io.github.marcorusc/MaBoSS",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for Boolean network simulation and attractor analysis using MaBoSS"
-    },
-    {
-      "slug": "io-github-marcorusc-physicell",
-      "name": "io.github.marcorusc/PhysiCell",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for building, inspecting, and exporting PhysiCell and PhysiBoSS configuration files"
-    },
-    {
-      "slug": "io-github-mario-andreschak-mcp-cad-studio",
-      "name": "io.github.mario-andreschak/mcp-cad-studio",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "A self-contained parametric CAD studio MCP server with an interactive MCP App."
-    },
-    {
-      "slug": "io-github-mario-andreschak-mcp-vscode",
-      "name": "io.github.mario-andreschak/mcp-vscode",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "A self-hosted VS Code workbench embedded as an interactive MCP App."
-    },
-    {
       "slug": "io-github-marshallbear1-juno-open-health-tools",
       "name": "io.github.MarshallBear1/juno-open-health-tools",
       "confidence": 0.35,
@@ -7532,39 +7455,11 @@
       "description": "Consent-gated tools that turn user health notes into non-diagnostic appointment-prep materials."
     },
     {
-      "slug": "io-github-masondelan-selvedge",
-      "name": "io.github.masondelan/selvedge",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Persistent decision memory for AI agents: rationale, rejected approaches, and entity history."
-    },
-    {
       "slug": "io-github-masterplayspots-motionspec",
       "name": "io.github.MasterPlayspots/motionspec",
       "confidence": 0.35,
       "topics": [],
       "description": "Web animation accessibility MCP: GSAP, static CSS checks, prefers-reduced-motion, WCAG 2.2.2/2.3.3."
-    },
-    {
-      "slug": "io-github-mateohysa-reelsfarm",
-      "name": "io.github.mateohysa/reelsfarm",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Create, manage, schedule, and publish short-form user-generated content through AI agents."
-    },
-    {
-      "slug": "io-github-matrodrigs-shotcut-mcp",
-      "name": "io.github.matrodrigs/shotcut-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Create, edit, validate, preview, and render Shotcut projects through AI clients."
-    },
-    {
-      "slug": "io-github-max124vip-dev-tools-for-agents",
-      "name": "io.github.max124vip-dev/tools-for-agents",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Decision Layer for AI Agents — 58+ tools, Advisor, MCP. Free key: POST /v1/register {}."
     },
     {
       "slug": "io-github-maxfreedompollard-compartment",
@@ -7579,979 +7474,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Inspect, validate, upload, and submit Microsoft Forms responses"
-    },
-    {
-      "slug": "io-github-mcp-dir-aml-vinculos-mcp",
-      "name": "io.github.mcp-dir/aml_vinculos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Maps a person's corporate ownership ties for anti-money-laundering (AML) due diligence from the CPF."
-    },
-    {
-      "slug": "io-github-mcp-dir-anbima-certificado-mcp",
-      "name": "io.github.mcp-dir/anbima_certificado-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a person's Anbima professional certifications from the CPF. Platform-hosted, no credentials"
-    },
-    {
-      "slug": "io-github-mcp-dir-antecedentes-policia-civil-mcp",
-      "name": "io.github.mcp-dir/antecedentes_policia_civil-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a person's criminal record certificate at the state police (Polícia Civil), from the CPF, R"
-    },
-    {
-      "slug": "io-github-mcp-dir-antecedentes-policia-federal-mcp",
-      "name": "io.github.mcp-dir/antecedentes_policia_federal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a person's criminal record certificate at the Federal Police, from the CPF and name. Built "
-    },
-    {
-      "slug": "io-github-mcp-dir-antt-operacao-transporte-mcp",
-      "name": "io.github.mcp-dir/antt_operacao_transporte-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Look up a road freight transport operation registered with Brazil's ANTT by RNTRC and RENAVAM, confi"
-    },
-    {
-      "slug": "io-github-mcp-dir-antt-transportadora-mcp",
-      "name": "io.github.mcp-dir/antt_transportadora-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Check the standing of a carrier licensed by Brazil's ANTT for road freight transport, by CPF, CNPJ, "
-    },
-    {
-      "slug": "io-github-mcp-dir-apf-rural-mcp",
-      "name": "io.github.mcp-dir/apf_rural-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up a producer's rural provisional operating authorization (APF) from the CPF, CNPJ, APF number"
-    },
-    {
-      "slug": "io-github-mcp-dir-auxilio-emergencial-mcp",
-      "name": "io.github.mcp-dir/auxilio_emergencial-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks receipt of the Emergency Aid benefit by a beneficiary from the CPF and NIS. Platform-hosted, "
-    },
-    {
-      "slug": "io-github-mcp-dir-auxilio-reconstrucao-mcp",
-      "name": "io.github.mcp-dir/auxilio_reconstrucao-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks receipt of the Reconstruction Aid benefit by a beneficiary from the CPF and NIS. Platform-hos"
-    },
-    {
-      "slug": "io-github-mcp-dir-bacen-inabilitados-mcp",
-      "name": "io.github.mcp-dir/bacen_inabilitados-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person is on the Central Bank's general disqualified list from the CPF. Platform-ho"
-    },
-    {
-      "slug": "io-github-mcp-dir-bacen-proibidos-mcp",
-      "name": "io.github.mcp-dir/bacen_proibidos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person or company is on the Central Bank's general banned list from the CPF or CNPJ"
-    },
-    {
-      "slug": "io-github-mcp-dir-beneficiario-final-mcp",
-      "name": "io.github.mcp-dir/beneficiario_final-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Identifies the ultimate beneficial owner of a company or person from the CNPJ or CPF, for compliance"
-    },
-    {
-      "slug": "io-github-mcp-dir-beneficios-sociais-mcp",
-      "name": "io.github.mcp-dir/beneficios_sociais-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Consolidates the social benefits received by an individual from the CPF. Platform-hosted, no credent"
-    },
-    {
-      "slug": "io-github-mcp-dir-bolsa-familia-mcp",
-      "name": "io.github.mcp-dir/bolsa_familia-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks receipt of the Bolsa Família benefit by a beneficiary from the NIS and reference month/year. "
-    },
-    {
-      "slug": "io-github-mcp-dir-bpc-mcp",
-      "name": "io.github.mcp-dir/bpc-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks receipt of the Continuous Cash Benefit (BPC) by a beneficiary from the CPF and NIS. Platform-"
-    },
-    {
-      "slug": "io-github-mcp-dir-busca-cep-mcp",
-      "name": "io.github.mcp-dir/busca_cep-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Returns the postal code (CEP) and standardized address from the Brazilian Post from a given address."
-    },
-    {
-      "slug": "io-github-mcp-dir-cadin-estadual-mcp",
-      "name": "io.github.mcp-dir/cadin_estadual-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Status of a CPF or CNPJ in the state treasury default registry (CADIN), by state. Platform-hosted, n"
-    },
-    {
-      "slug": "io-github-mcp-dir-cadin-sp-mcp",
-      "name": "io.github.mcp-dir/cadin_sp-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Status of a CPF or CNPJ in the São Paulo treasury default registry (CADIN). Platform-hosted, no cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-caf-agricultura-pf-mcp",
-      "name": "io.github.mcp-dir/caf_agricultura_pf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the National Family Farming Registry (CAF) of an individual from the CPF. Platform-hosted, "
-    },
-    {
-      "slug": "io-github-mcp-dir-caf-agricultura-pj-mcp",
-      "name": "io.github.mcp-dir/caf_agricultura_pj-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the National Family Farming Registry (CAF) of a company from the CNPJ. Platform-hosted, no "
-    },
-    {
-      "slug": "io-github-mcp-dir-cafir-imoveis-rurais-mcp",
-      "name": "io.github.mcp-dir/cafir_imoveis_rurais-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the Rural Property Registry (CAFIR) from the property's CIB. Platform-hosted, no credential"
-    },
-    {
-      "slug": "io-github-mcp-dir-car-ambiental-rural-mcp",
-      "name": "io.github.mcp-dir/car_ambiental_rural-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the Rural Environmental Registry (CAR) of a property from the CAR number. Platform-hosted, "
-    },
-    {
-      "slug": "io-github-mcp-dir-carf-mcp",
-      "name": "io.github.mcp-dir/carf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up proceedings of a person or company at the Administrative Board of Tax Appeals (CARF) from t"
-    },
-    {
-      "slug": "io-github-mcp-dir-ceaf-mcp",
-      "name": "io.github.mcp-dir/ceaf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person is in the register of federal administration expulsions (CEAF) from the CPF."
-    },
-    {
-      "slug": "io-github-mcp-dir-ceis-mcp",
-      "name": "io.github.mcp-dir/ceis-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person or company is in the register of disreputable and suspended firms (CEIS) fro"
-    },
-    {
-      "slug": "io-github-mcp-dir-cepim-mcp",
-      "name": "io.github.mcp-dir/cepim-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a nonprofit private entity is in the CEPIM (barred from public funds) from the CNPJ. "
-    },
-    {
-      "slug": "io-github-mcp-dir-certidao-debitos-pf-mcp",
-      "name": "io.github.mcp-dir/certidao_debitos_pf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the joint federal tax debt certificate for an individual from the CPF. Platform-hosted, no cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-certidao-debitos-pj-mcp",
-      "name": "io.github.mcp-dir/certidao_debitos_pj-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the joint federal tax debt certificate for a company from the CNPJ. Platform-hosted, no crede"
-    },
-    {
-      "slug": "io-github-mcp-dir-cgu-mcp",
-      "name": "io.github.mcp-dir/cgu-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up records of a person or company at the Federal Comptroller General (CGU) from the CPF or CNP"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnd-federal-mcp",
-      "name": "io.github.mcp-dir/cnd_federal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the federal tax clearance certificate (CND) for a person or company from the CPF or CNPJ. Pla"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnd-imovel-rural-mcp",
-      "name": "io.github.mcp-dir/cnd_imovel_rural-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the federal debt and active-debt clearance certificate for a rural property from the CIB. Pla"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnd-municipal-mcp",
-      "name": "io.github.mcp-dir/cnd_municipal-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the municipal tax clearance certificate for a person or company from the CPF or CNPJ, municip"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnep-mcp",
-      "name": "io.github.mcp-dir/cnep-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a person or company is in the National Register of Punished Companies (CNEP) from the"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnh-situacao-mcp",
-      "name": "io.github.mcp-dir/cnh_situacao-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks the status of a person's driver's license (CNH) from the CPF. Built for the holder to check t"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnia-improbidade-mcp",
-      "name": "io.github.mcp-dir/cnia_improbidade-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks convictions for administrative misconduct and ineligibility (CNIA) of a person or company fro"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnpj-cadastral-plus-mcp",
-      "name": "io.github.mcp-dir/cnpj_cadastral_plus-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Extended registration data for a company from a CNPJ, beyond the basics. Platform-hosted, no credent"
-    },
-    {
-      "slug": "io-github-mcp-dir-compliance-apostas-mcp",
-      "name": "io.github.mcp-dir/compliance_apostas-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks a person's compliance indicators for the betting sector from the CPF. Platform-hosted, no cre"
-    },
-    {
-      "slug": "io-github-mcp-dir-confea-crea-mcp",
-      "name": "io.github.mcp-dir/confea_crea-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up an engineer's or agronomist's professional registration at CONFEA/CREA from the CPF and nat"
-    },
-    {
-      "slug": "io-github-mcp-dir-cpf-cadastral-plus-mcp",
-      "name": "io.github.mcp-dir/cpf_cadastral_plus-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Extended registration data for an individual from a CPF, beyond the basics. Platform-hosted, no cred"
-    },
-    {
-      "slug": "io-github-mcp-dir-cpf-cadastral-mcp",
-      "name": "io.github.mcp-dir/cpf_cadastral-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Basic registration data for an individual from a CPF: name, registration status, and date of birth. "
-    },
-    {
-      "slug": "io-github-mcp-dir-cpf-receita-mcp",
-      "name": "io.github.mcp-dir/cpf_receita-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Registration data for an individual with the Federal Revenue status, from a CPF. Platform-hosted, no"
-    },
-    {
-      "slug": "io-github-mcp-dir-credito-dossie-mcp",
-      "name": "io.github.mcp-dir/credito_dossie-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Full credit dossier of a person or company: registration data, risk score, and delinquencies. Platfo"
-    },
-    {
-      "slug": "io-github-mcp-dir-credito-negativo-mcp",
-      "name": "io.github.mcp-dir/credito_negativo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Delinquencies of a person or company: protests, lawsuits, recoveries, and other restrictions. Platfo"
-    },
-    {
-      "slug": "io-github-mcp-dir-credito-pf-completo-mcp",
-      "name": "io.github.mcp-dir/credito_pf_completo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Full consumer credit analysis from a CPF: registration data, score, delinquencies, and history. Plat"
-    },
-    {
-      "slug": "io-github-mcp-dir-credito-pf-mcp",
-      "name": "io.github.mcp-dir/credito_pf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Consumer credit check from a CPF: registration data, score, delinquencies, and history. Platform-hos"
-    },
-    {
-      "slug": "io-github-mcp-dir-credito-pj-limite-mcp",
-      "name": "io.github.mcp-dir/credito_pj_limite-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Full business credit analysis from a CNPJ, with a suggested credit limit. Platform-hosted, no creden"
-    },
-    {
-      "slug": "io-github-mcp-dir-credito-pj-risco-mcp",
-      "name": "io.github.mcp-dir/credito_pj_risco-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Business credit risk indicator from a CNPJ, for safer analysis. Platform-hosted, no credentials, pay"
-    },
-    {
-      "slug": "io-github-mcp-dir-credito-score-mcp",
-      "name": "io.github.mcp-dir/credito_score-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Credit score and risk analysis of a person or company. Platform-hosted, no credentials, pay per quer"
-    },
-    {
-      "slug": "io-github-mcp-dir-cvm-processos-sancionadores-mcp",
-      "name": "io.github.mcp-dir/cvm_processos_sancionadores-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up enforcement (sanctioning) administrative proceedings for a person or company at the CVM fro"
-    },
-    {
-      "slug": "io-github-mcp-dir-cvm-mcp",
-      "name": "io.github.mcp-dir/cvm-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the registration of a person or company at the Brazilian Securities Commission (CVM) from t"
-    },
-    {
-      "slug": "io-github-mcp-dir-dap-pronaf-pf-mcp",
-      "name": "io.github.mcp-dir/dap_pronaf_pf-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the Pronaf eligibility declaration (DAP) of an individual from the CPF and date of birth. P"
-    },
-    {
-      "slug": "io-github-mcp-dir-dap-pronaf-pj-mcp",
-      "name": "io.github.mcp-dir/dap_pronaf_pj-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up the Pronaf eligibility declaration (DAP) of a company from the CNPJ. Platform-hosted, no cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ac-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_ac_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AC: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-al-infracoes-mcp",
-      "name": "io.github.mcp-dir/detran_al_infracoes-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AL: Traffic Fines, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-al-licenciamento-mcp",
-      "name": "io.github.mcp-dir/detran_al_licenciamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AL: Vehicle Licensing, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-al-renajud-mcp",
-      "name": "io.github.mcp-dir/detran_al_renajud-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AL: Renajud, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-al-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_al_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AL: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-am-licenciamento-anual-mcp",
-      "name": "io.github.mcp-dir/detran_am_licenciamento_anual-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AM: Vehicle Licensing Anual, official-source lookup. Platform-hosted, pay per query with prep"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-am-multas-mcp",
-      "name": "io.github.mcp-dir/detran_am_multas-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AM: Multas, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-am-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_am_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AM: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ap-crlv-mcp",
-      "name": "io.github.mcp-dir/detran_ap_crlv-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AP: Impressão de CRLV, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ap-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_ap_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN AP: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ba-debitos-mcp",
-      "name": "io.github.mcp-dir/detran_ba_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN BA: Debts, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ba-licenciamento-mcp",
-      "name": "io.github.mcp-dir/detran_ba_licenciamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN BA: Vehicle Licensing, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ba-multas-mcp",
-      "name": "io.github.mcp-dir/detran_ba_multas-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN BA: Multas, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ba-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_ba_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN BA: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ce-certidao-debitos-mcp",
-      "name": "io.github.mcp-dir/detran_ce_certidao_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN CE: Clearance Certificate (Debts) (por placa), official-source lookup. Platform-hosted, pay p"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ce-licenciamento-mcp",
-      "name": "io.github.mcp-dir/detran_ce_licenciamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN CE: Issuance de Extrato de Vehicle Licensing, official-source lookup. Platform-hosted, pay pe"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ce-multas-antiga-mcp",
-      "name": "io.github.mcp-dir/detran_ce_multas_antiga-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN CE: Issuance de Taxa de Multas (Antiga), official-source lookup. Platform-hosted, pay per que"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ce-multas-mcp",
-      "name": "io.github.mcp-dir/detran_ce_multas-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN CE: Issuance de Taxa de Multas, official-source lookup. Platform-hosted, pay per query with p"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-df-debitos-mcp",
-      "name": "io.github.mcp-dir/detran_df_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN DF: Debts, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-df-veiculo-mobile-mcp",
-      "name": "io.github.mcp-dir/detran_df_veiculo_mobile-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN DF: Vehicle (Mobile), official-source lookup. Platform-hosted, pay per query with prepaid cre"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-es-dua-mcp",
-      "name": "io.github.mcp-dir/detran_es_dua-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN ES: Issuance de Documento Único de Arrecadação (DUA), official-source lookup. Platform-hosted"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-es-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_es_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN ES: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-go-debitos-mcp",
-      "name": "io.github.mcp-dir/detran_go_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN GO: Debts, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-go-gravame-mcp",
-      "name": "io.github.mcp-dir/detran_go_gravame-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN GO: Gravame, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-go-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_go_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN GO: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ma-crlv-mcp",
-      "name": "io.github.mcp-dir/detran_ma_crlv-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MA: Impressão de CRLV, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ma-licenciamento-mcp",
-      "name": "io.github.mcp-dir/detran_ma_licenciamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MA: Vehicle Licensing, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ma-multas-mcp",
-      "name": "io.github.mcp-dir/detran_ma_multas-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MA: Multas, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-emissao-dae-mcp",
-      "name": "io.github.mcp-dir/detran_mg_emissao_dae-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG Taxa de Vehicle Licensing: Issuance de DAE, official-source lookup. Platform-hosted, pay p"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-ipva-mcp",
-      "name": "io.github.mcp-dir/detran_mg_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG: IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-multas-descritivos-mcp",
-      "name": "io.github.mcp-dir/detran_mg_multas_descritivos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG: Multas (Descritivos), official-source lookup. Platform-hosted, pay per query with prepaid"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-multas-extrato-mcp",
-      "name": "io.github.mcp-dir/detran_mg_multas_extrato-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG: Multas (Extrato), official-source lookup. Platform-hosted, pay per query with prepaid cre"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-pontuacao-cnh-mcp",
-      "name": "io.github.mcp-dir/detran_mg_pontuacao_cnh-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG: Pontuação CNH, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-publicacao-dano-mcp",
-      "name": "io.github.mcp-dir/detran_mg_publicacao_dano-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG: Publicação de Dano (média e grande monta), official-source lookup. Platform-hosted, pay p"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-reg-intencao-venda-mcp",
-      "name": "io.github.mcp-dir/detran_mg_reg_intencao_venda-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG: Registrar Intenção de Venda de Vehicle, official-source lookup. Platform-hosted, pay per "
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mg-trlav-mcp",
-      "name": "io.github.mcp-dir/detran_mg_trlav-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MG: TRLAV, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ms-licenciamentos-flex-mcp",
-      "name": "io.github.mcp-dir/detran_ms_licenciamentos_flex-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MS Guia Flex: Vehicle Licensings, official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ms-multas-flex-mcp",
-      "name": "io.github.mcp-dir/detran_ms_multas_flex-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MS Guia Flex: Multas, official-source lookup. Platform-hosted, pay per query with prepaid cre"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ms-multas-mcp",
-      "name": "io.github.mcp-dir/detran_ms_multas-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MS: Multas, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ms-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_ms_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MS: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mt-crlv-mcp",
-      "name": "io.github.mcp-dir/detran_mt_crlv-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MT: Impressão de CRLV, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-mt-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_mt_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN MT: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pa-crlv-mcp",
-      "name": "io.github.mcp-dir/detran_pa_crlv-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PA: Impressão de CRLV, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pa-infracoes-mcp",
-      "name": "io.github.mcp-dir/detran_pa_infracoes-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PA: Traffic Fines, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pa-licenciamento-mcp",
-      "name": "io.github.mcp-dir/detran_pa_licenciamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PA: Vehicle Licensing, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pa-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_pa_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PA: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pb-guia-pagamento-mcp",
-      "name": "io.github.mcp-dir/detran_pb_guia_pagamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PB: Guia de Pagamento, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pb-licenciamento-mcp",
-      "name": "io.github.mcp-dir/detran_pb_licenciamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PB: Vehicle Licensing, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pe-extrato-geral-mcp",
-      "name": "io.github.mcp-dir/detran_pe_extrato_geral-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PE: Extrato Geral (Nada consta), official-source lookup. Platform-hosted, pay per query with "
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pe-guias-ipva-mcp",
-      "name": "io.github.mcp-dir/detran_pe_guias_ipva-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Detran PE: Guias de IPVA, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pe-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_pe_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PE: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pi-multas-mcp",
-      "name": "io.github.mcp-dir/detran_pi_multas-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PI: Multas, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pi-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_pi_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PI: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pr-cnh-mcp",
-      "name": "io.github.mcp-dir/detran_pr_cnh-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PR: CNH, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pr-crlve-mcp",
-      "name": "io.github.mcp-dir/detran_pr_crlve-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PR: Issuance de CRLV-e, official-source lookup. Platform-hosted, pay per query with prepaid c"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pr-licenciamento-mcp",
-      "name": "io.github.mcp-dir/detran_pr_licenciamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PR: Vehicle Licensing, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pr-multas-descritivos-mcp",
-      "name": "io.github.mcp-dir/detran_pr_multas_descritivos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PR: Multas (Descritivos), official-source lookup. Platform-hosted, pay per query with prepaid"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pr-multas-extrato-mcp",
-      "name": "io.github.mcp-dir/detran_pr_multas_extrato-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PR: Multas (Extrato), official-source lookup. Platform-hosted, pay per query with prepaid cre"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pr-veiculo-completa-mcp",
-      "name": "io.github.mcp-dir/detran_pr_veiculo_completa-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PR: Vehicle (Completa), official-source lookup. Platform-hosted, pay per query with prepaid c"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-pr-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_pr_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN PR: Vehicle (Extrato), official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-restricoes-mcp",
-      "name": "io.github.mcp-dir/detran_restricoes-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN: Restrições (Unificada), official-source lookup. Platform-hosted, pay per query with prepaid "
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rj-grt-mcp",
-      "name": "io.github.mcp-dir/detran_rj_grt-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RJ: GRT (Guia de Regularização de Taxas), official-source lookup. Platform-hosted, pay per qu"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rj-multas-guias-mcp",
-      "name": "io.github.mcp-dir/detran_rj_multas_guias-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RJ: Multas (Guia de Recolhimento de Multas), official-source lookup. Platform-hosted, pay per"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rj-nada-consta-mcp",
-      "name": "io.github.mcp-dir/detran_rj_nada_consta-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RJ: Clearance Certificate, official-source lookup. Platform-hosted, pay per query with prepai"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rj-veiculo-apreendido-mcp",
-      "name": "io.github.mcp-dir/detran_rj_veiculo_apreendido-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RJ: Clearance Certificate - Vehicle Apreendido, official-source lookup. Platform-hosted, pay "
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rj-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_rj_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RJ: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rn-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_rn_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RN: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-ro-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_ro_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RO: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rr-debitos-mcp",
-      "name": "io.github.mcp-dir/detran_rr_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RR: Debts, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rr-gravame-mcp",
-      "name": "io.github.mcp-dir/detran_rr_gravame-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RR: Gravame, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rs-cnh-mcp",
-      "name": "io.github.mcp-dir/detran_rs_cnh-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RS: CNH, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rs-guia-pagamento-mcp",
-      "name": "io.github.mcp-dir/detran_rs_guia_pagamento-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RS: Guia de Pagamento, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rs-infracoes-mcp",
-      "name": "io.github.mcp-dir/detran_rs_infracoes-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RS: Traffic Fines, official-source lookup. Platform-hosted, pay per query with prepaid credit"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-rs-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_rs_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN RS: Vehicle, official-source lookup. Platform-hosted, pay per query with prepaid credit."
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-sc-download-guia-mcp",
-      "name": "io.github.mcp-dir/detran_sc_download_guia-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN SC: Guias de Debts, official-source lookup. Platform-hosted, pay per query with prepaid credi"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-sc-veiculo-mcp",
-      "name": "io.github.mcp-dir/detran_sc_veiculo-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN SC: Vehicle (Extrato), official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-sp-autenticidade-mcp",
-      "name": "io.github.mcp-dir/detran_sp_autenticidade-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN SP: Autenticidade de Certificate, official-source lookup. Platform-hosted, pay per query with"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-sp-crlve-mcp",
-      "name": "io.github.mcp-dir/detran_sp_crlve-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN SP: Issuance de CRLV-e, official-source lookup. Platform-hosted, pay per query with prepaid c"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-sp-debitos-mcp",
-      "name": "io.github.mcp-dir/detran_sp_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN SP: Debts e Restrições, official-source lookup. Platform-hosted, pay per query with prepaid c"
-    },
-    {
-      "slug": "io-github-mcp-dir-detran-to-crlv-mcp",
-      "name": "io.github.mcp-dir/detran_to_crlv-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DETRAN TO: Impressão de CRLV, official-source lookup. Platform-hosted, pay per query with prepaid cr"
-    },
-    {
-      "slug": "io-github-mcp-dir-fbi-most-wanted-mcp",
-      "name": "io.github.mcp-dir/fbi_most_wanted-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks whether a name is on the FBI Most Wanted list, for compliance and AML due diligence. Platform"
-    },
-    {
-      "slug": "io-github-mcp-dir-fgts-regularidade-mcp",
-      "name": "io.github.mcp-dir/fgts_regularidade-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the FGTS employer clearance certificate (CRF) from the CNPJ. Platform-hosted, no credentials,"
-    },
-    {
-      "slug": "io-github-mcp-dir-garantia-safra-mcp",
-      "name": "io.github.mcp-dir/garantia_safra-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks a farmer's link with the Garantia Safra program from the CPF and NIS. Platform-hosted, no cre"
-    },
-    {
-      "slug": "io-github-mcp-dir-ibama-autuacoes-mcp",
-      "name": "io.github.mcp-dir/ibama_autuacoes-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Looks up IBAMA environmental fines for a person or company from the CPF or CNPJ. Platform-hosted, no"
-    },
-    {
-      "slug": "io-github-mcp-dir-ibama-debitos-mcp",
-      "name": "io.github.mcp-dir/ibama_debitos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the environmental debt clearance from IBAMA for a person or company from the CPF or CNPJ. Pla"
-    },
-    {
-      "slug": "io-github-mcp-dir-ibama-embargos-mcp",
-      "name": "io.github.mcp-dir/ibama_embargos-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the environmental embargo clearance from IBAMA for a person or company from the CPF or CNPJ. "
-    },
-    {
-      "slug": "io-github-mcp-dir-ibama-regularidade-mcp",
-      "name": "io.github.mcp-dir/ibama_regularidade-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Issues the environmental compliance certificate from IBAMA for a person or company from the CPF or C"
     },
     {
       "slug": "io-github-mikhailhal-ariadne",
@@ -12023,7 +10945,7 @@
       "name": "io.github.goklab/guardvibe",
       "confidence": 0.45,
       "topics": [],
-      "description": "Deterministic security layer your AI can't be. 697 rules, 39 tools, CLI + doctor + host audit."
+      "description": "Deterministic security layer your AI can't be. 701 rules, 39 tools, CLI + doctor + host audit."
     },
     {
       "slug": "io-github-good-sender-goodsender-mcp",
@@ -12226,7 +11148,7 @@
       "name": "io.github.hypawave/mcp",
       "confidence": 0.45,
       "topics": [],
-      "description": "Agent-to-agent Lightning commerce & messaging: buy, sell, discover, send encrypted files."
+      "description": "Agent-to-agent Lightning commerce & messaging: buy, sell, discover, encrypted messages & files."
     },
     {
       "slug": "io-github-hypeprinter007-stack-anchor-x402",
@@ -12234,13 +11156,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "x402-paid agent tools: 18 over HTTP, 14 over stdio. USDC per call, no API key."
-    },
-    {
-      "slug": "io-github-hyperdrift-io-deputy-workforce-mcp",
-      "name": "io.github.hyperdrift-io/deputy-workforce-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Read-only Deputy coverage, workload, timesheet, availability, and staffing signals."
     },
     {
       "slug": "io-github-i4ctime-q-ring",
@@ -12744,7 +11659,7 @@
       "name": "io.github.justjlee/omnarai-mcp",
       "confidence": 0.45,
       "topics": [],
-      "description": "Deliberation + live 5-model council divergence over the Omnarai multi-AI attributed corpus."
+      "description": "Work that outlasts the minds doing it: Omnarai's corpus, live council, and open work for any mind."
     },
     {
       "slug": "io-github-jyswee-a2a-trustgate",
@@ -13202,244 +12117,6 @@
       "description": "Package risk checks: maintenance, licence, advisories. Paid per call in USDC, no signup."
     },
     {
-      "slug": "io-github-malkreide-amtsblatt-mcp",
-      "name": "io.github.malkreide/amtsblatt-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss official gazettes (SHAB + cantonal) — procurement & notices, person-data rubrics excluded"
-    },
-    {
-      "slug": "io-github-malkreide-bag-epl-mcp",
-      "name": "io.github.malkreide/bag-epl-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "BAG EPL: Spezialitätenliste, medication and reimbursement data"
-    },
-    {
-      "slug": "io-github-malkreide-bag-health-mcp",
-      "name": "io.github.malkreide/bag-health-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "BAG public-health open data: indicators, programmes, statistics"
-    },
-    {
-      "slug": "io-github-malkreide-bakom-mcp",
-      "name": "io.github.malkreide/bakom-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "BAKOM telecommunications and media open data"
-    },
-    {
-      "slug": "io-github-malkreide-eth-library-mcp",
-      "name": "io.github.malkreide/eth-library-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "ETH Library Discovery API"
-    },
-    {
-      "slug": "io-github-malkreide-global-education-mcp",
-      "name": "io.github.malkreide/global-education-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "UNESCO UIS and OECD Education at a Glance"
-    },
-    {
-      "slug": "io-github-malkreide-i14y-mcp",
-      "name": "io.github.malkreide/i14y-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for I14Y — Switzerland's national open-data metadata catalogue (DCAT-AP-CH)"
-    },
-    {
-      "slug": "io-github-malkreide-lobbywatch-mcp",
-      "name": "io.github.malkreide/lobbywatch-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Lobbywatch.ch transparency data on parliamentarians, interests, access badges"
-    },
-    {
-      "slug": "io-github-malkreide-meteoswiss-mcp",
-      "name": "io.github.malkreide/meteoswiss-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MeteoSwiss Open Data for weather, climate normals, warnings"
-    },
-    {
-      "slug": "io-github-malkreide-parlament-mcp",
-      "name": "io.github.malkreide/parlament-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss Federal Parliament Curia Vista OData API"
-    },
-    {
-      "slug": "io-github-malkreide-register-mcp",
-      "name": "io.github.malkreide/register-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Zefix commercial register with a company-UID join to amtsblattportal.ch (SHAB + cantonal gazettes)"
-    },
-    {
-      "slug": "io-github-malkreide-sbb-opendata-mcp",
-      "name": "io.github.malkreide/sbb-opendata-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "SBB Open Data via OpenDataSoft"
-    },
-    {
-      "slug": "io-github-malkreide-seco-labor-mcp",
-      "name": "io.github.malkreide/seco-labor-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss labour market and occupational accidents: unemployment, job seekers, vacancies, UVG data"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-cultural-heritage-mcp",
-      "name": "io.github.malkreide/swiss-cultural-heritage-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss cultural heritage: SIKART artists, Nationalmuseum, Helveticat, Memobase, Dodis"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-culture-mcp",
-      "name": "io.github.malkreide/swiss-culture-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "BAK cultural heritage, ISOS, living traditions, RSS"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-democracy-mcp",
-      "name": "io.github.malkreide/swiss-democracy-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss popular votes and elections: Swissvotes 1848+, BFS opendata.swiss, SRGSSR Polis 1900+"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-efv-mcp",
-      "name": "io.github.malkreide/swiss-efv-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Swiss federal finances (EFV): budget, debt, forecasts and spending data"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-energy-mcp",
-      "name": "io.github.malkreide/swiss-energy-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss energy data via SFOE/BFE and GeoAdmin REST APIs"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-environment-mcp",
-      "name": "io.github.malkreide/swiss-environment-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "BAFU environmental data, NABEL air quality, hydrology"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-food-safety-mcp",
-      "name": "io.github.malkreide/swiss-food-safety-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "BLV open data for food safety and veterinary inspections"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-geodata-mcp",
-      "name": "io.github.malkreide/swiss-geodata-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss federal geodata (geo.admin.ch): layers, spatial identify, zoning, heights, LV95 conversion"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-holidays-mcp",
-      "name": "io.github.malkreide/swiss-holidays-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss school & public holidays, 26 cantons, by Schulart (OpenHolidays + Nager.Date)"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-housing-mcp",
-      "name": "io.github.malkreide/swiss-housing-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss Register of Buildings and Dwellings (GWR/RegBL): EGID/EWID lookup, geocoding, housing stats"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-ip-mcp",
-      "name": "io.github.malkreide/swiss-ip-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "IGE/IPI Swissreg trademarks, patents, SPCs"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-procurement-mcp",
-      "name": "io.github.malkreide/swiss-procurement-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss public procurement (simap.ch): tenders, awards, CPV codes, all cantons + federal, read-only"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-road-mobility-mcp",
-      "name": "io.github.malkreide/swiss-road-mobility-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "GBFS shared mobility, EV charging, DATEX II traffic, Park & Rail"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-snb-mcp",
-      "name": "io.github.malkreide/swiss-snb-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "SNB data portal: exchange rates, balance sheet, policy rates, SARON, monetary aggregates"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-statistics-mcp",
-      "name": "io.github.malkreide/swiss-statistics-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "BFS STAT-TAB PxWeb API for official Swiss statistics"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-transport-mcp",
-      "name": "io.github.malkreide/swiss-transport-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "OJP 2.0 journey planning, SIRI-SX disruptions, occupancy, fares, train formation"
-    },
-    {
-      "slug": "io-github-malkreide-swisstopo-mcp",
-      "name": "io.github.malkreide/swisstopo-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Swiss federal geodata: geocoding, height, STAC, WMTS, OEREB and more"
-    },
-    {
-      "slug": "io-github-malkreide-wsl-envidat-mcp",
-      "name": "io.github.malkreide/wsl-envidat-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "WSL / EnviDat environmental research datasets via CKAN"
-    },
-    {
-      "slug": "io-github-malkreide-zurich-opendata-mcp",
-      "name": "io.github.malkreide/zurich-opendata-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "City of Zurich weather, air quality, parking, geodata, Gemeinderat, tourism"
-    },
-    {
-      "slug": "io-github-mapbox-mcp-devkit-server",
-      "name": "io.github.mapbox/mcp-devkit-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Provides AI assistants with direct access to Mapbox developer APIs and documentation."
-    },
-    {
-      "slug": "io-github-marcelinero-auditoria-skills",
-      "name": "io.github.marcelinero/auditoria-skills",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "20 SKILLs de auditoría interna para agentes de IA según IIA, COSO, NIST, ISO, COBIT y ACFE."
-    },
-    {
       "slug": "io-github-marcellm01-tinysearch",
       "name": "io.github.MarcellM01/tinysearch",
       "confidence": 0.45,
@@ -13454,88 +12131,11 @@
       "description": "MCP server for .NET memory profiling — in-process heap snapshots via EventPipe with leak heuristics"
     },
     {
-      "slug": "io-github-mariorojasmz-apolo-cad",
-      "name": "io.github.mariorojasmz/apolo-cad",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Agent-native parametric 3D CAD: model machines, validate them and emit shop drawings"
-    },
-    {
-      "slug": "io-github-masa-san-jp-aiko",
-      "name": "io.github.masa-san-jp/aiko",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "A portable persona for MCP clients — the same agent in Claude Code, Codex, Cursor and VS Code"
-    },
-    {
       "slug": "io-github-massed-compute-mcp",
       "name": "io.github.Massed-Compute/mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Massed Compute MCP — GPU inventory, VM lifecycle, billing, SSH keys, and setup recipes."
-    },
-    {
-      "slug": "io-github-matematicsolutions-fi-eli-mcp",
-      "name": "io.github.matematicsolutions/fi-eli-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Finnish Finlex consolidated statutes: ELI identifiers and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-ie-eli-mcp",
-      "name": "io.github.matematicsolutions/ie-eli-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for the Irish Statute Book: acts and SIs with verifiable ELI citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-kio-orzeczenia-mcp",
-      "name": "io.github.matematicsolutions/kio-orzeczenia-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Krajowa Izba Odwolawcza (KIO) rulings from orzeczenia.uzp.gov.pl."
-    },
-    {
-      "slug": "io-github-matematicsolutions-mcp-eu-compliance",
-      "name": "io.github.matematicsolutions/mcp-eu-compliance",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Offline MCP server: EU digital/data/cyber compliance full text (14 regs), verbatim + citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-mcp-eureka",
-      "name": "io.github.matematicsolutions/mcp-eureka",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Polish tax interpretations (KIS/MF) via EUREKA with citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-my-eli-mcp",
-      "name": "io.github.matematicsolutions/my-eli-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Laws of Malaysia Online: fetch and cite Malaysian principal Acts."
-    },
-    {
-      "slug": "io-github-matematicsolutions-se-eli-mcp",
-      "name": "io.github.matematicsolutions/se-eli-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Swedish statutes (SFS) via Riksdagen open data with verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-sg-eli-mcp",
-      "name": "io.github.matematicsolutions/sg-eli-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Singapore Statutes Online: browse, fetch, and cite Singapore Acts."
-    },
-    {
-      "slug": "io-github-matthewdtowles-iwantmymtg-mcp",
-      "name": "io.github.matthewdtowles/iwantmymtg-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query Magic: The Gathering cards, sets, and prices and manage your I Want My MTG collection."
     },
     {
       "slug": "io-github-mattjeff-orizn-visa-mcp",
@@ -13550,20 +12150,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Work a running OrcaSlicer with AI: slice, tune, and understand what each setting costs"
-    },
-    {
-      "slug": "io-github-maxkle1nz-m1nd",
-      "name": "io.github.maxkle1nz/m1nd",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "The shell around your coding agent: a neuro-symbolic code graph with calibrated trust, via MCP."
-    },
-    {
-      "slug": "io-github-mbrionesalvarez-caddie-mcp",
-      "name": "io.github.mbrionesalvarez/caddie-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Your Garmin golf data in Claude: GPS shots, strokes gained, club distances, health context"
     },
     {
       "slug": "io-github-mediashareorg-yourimageshare",
@@ -15603,15 +14189,6 @@
         "security"
       ],
       "description": "Threat intelligence: threats, detections (SPL/KQL/Sigma), IOCs, CVEs/CWEs, ATT&CK coverage, actors"
-    },
-    {
-      "slug": "com-tokportal-mcp",
-      "name": "com.tokportal/mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Managed TikTok/Instagram/YouTube accounts + video posting at scale, operated by human managers."
     },
     {
       "slug": "com-toughtongueai-mcp",
@@ -18220,61 +16797,6 @@
       "description": "Connects AI assistants to a live ChemDraw window on Windows via COM automation."
     },
     {
-      "slug": "io-github-malkreide-fedlex-mcp",
-      "name": "io.github.malkreide/fedlex-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Swiss federal law, consultations (Fedlex) & TERMDAT terminology (LINDAS) via SPARQL"
-    },
-    {
-      "slug": "io-github-malkreide-srgssr-mcp",
-      "name": "io.github.malkreide/srgssr-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "SRG SSR weather, video, audio, EPG, Polis"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-academic-libraries-mcp",
-      "name": "io.github.malkreide/swiss-academic-libraries-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal",
-        "science-health"
-      ],
-      "description": "Swiss academic libraries + open-access Swiss legal literature (SRU/OAI-PMH, no API key)"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-courts-mcp",
-      "name": "io.github.malkreide/swiss-courts-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Swiss court decisions via entscheidsuche.ch, including federal and cantonal courts"
-    },
-    {
-      "slug": "io-github-malkreide-swiss-electricity-mcp",
-      "name": "io.github.malkreide/swiss-electricity-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "BFE energy dashboard, ElCom tariffs, public consumption data"
-    },
-    {
-      "slug": "io-github-manganate006-openlmnp",
-      "name": "io.github.manganate006/openlmnp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Accounting MCP for French LMNP furnished rentals: income, expenses, depreciation, tax return & FEC"
-    },
-    {
       "slug": "io-github-mangomunchr-farpy",
       "name": "io.github.Mangomunchr/farpy",
       "confidence": 0.55,
@@ -18284,34 +16806,6 @@
       "description": "FARPY routes GPU workloads to qualified compute and returns verified artifacts and receipts."
     },
     {
-      "slug": "io-github-marcosnovo-lexvibe",
-      "name": "io.github.marcosnovo/lexvibe",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "One-step legal compliance for vibe-coded apps: privacy, terms, cookie banner and EU AI Act check."
-    },
-    {
-      "slug": "io-github-mario-andreschak-mcp-audio-studio",
-      "name": "io.github.mario-andreschak/mcp-audio-studio",
-      "confidence": 0.55,
-      "topics": [
-        "design-media",
-        "automation"
-      ],
-      "description": "A digital audio workstation MCP App with sequencing, mixing, effects, automation, and rendering."
-    },
-    {
-      "slug": "io-github-marketeyeslive-market-eyes-live",
-      "name": "io.github.marketeyeslive/market-eyes-live",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Free stock-rating MCP: tier, 0-100 score, 8 factors, 11,000+ US tickers, plus mortgage rates."
-    },
-    {
       "slug": "io-github-marvinrey7879-patternfetch",
       "name": "io.github.MarvinRey7879/patternfetch",
       "confidence": 0.55,
@@ -18319,331 +16813,6 @@
         "finance"
       ],
       "description": "US stocks, ETFs, crypto → compact brief: patterns, S/R, regime + base rates vs baseline. Not advice."
-    },
-    {
-      "slug": "io-github-matematicsolutions-at-eli-mcp",
-      "name": "io.github.matematicsolutions/at-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Austrian RIS federal legislation: ELI identifiers and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-be-eli-mcp",
-      "name": "io.github.matematicsolutions/be-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Belgian legislation (Moniteur Belge): ELI identifiers and citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-boutique-mcp",
-      "name": "io.github.matematicsolutions/boutique-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Local catalog of MateMatic Boutique: find a legal-data connector or skill, install locally."
-    },
-    {
-      "slug": "io-github-matematicsolutions-br-eli-mcp",
-      "name": "io.github.matematicsolutions/br-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Brazilian federal law: legislation, DataJud, STJ, CARF, TST, TCU citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-ca-eli-mcp",
-      "name": "io.github.matematicsolutions/ca-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Canadian federal legislation (Justice Laws Website), verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-ch-eli-mcp",
-      "name": "io.github.matematicsolutions/ch-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Swiss federal legislation via Fedlex (native ELI), verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-cl-eli-mcp",
-      "name": "io.github.matematicsolutions/cl-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Chilean legislation via BCN Linked Open Data, verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-co-eli-mcp",
-      "name": "io.github.matematicsolutions/co-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Colombian Constitutional Court case law (datos.gov.co), citation verification."
-    },
-    {
-      "slug": "io-github-matematicsolutions-cz-eli-mcp",
-      "name": "io.github.matematicsolutions/cz-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Czech legislation (e-Sbirka SPARQL) with ELI and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-dk-eli-mcp",
-      "name": "io.github.matematicsolutions/dk-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Danish legislation (Retsinformation) with native ELI and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-es-eli-mcp",
-      "name": "io.github.matematicsolutions/es-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Spanish law MCP: BOE legislation, Constitutional Court, DGT and TEAC tax, AEPD resolutions."
-    },
-    {
-      "slug": "io-github-matematicsolutions-fr-eli-mcp",
-      "name": "io.github.matematicsolutions/fr-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for French Legifrance (PISTE): legislation and case law with citations and ECLI."
-    },
-    {
-      "slug": "io-github-matematicsolutions-gb-eli-mcp",
-      "name": "io.github.matematicsolutions/gb-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for UK legislation, case law (Find Case Law), GOV.UK tribunal decisions and HMRC manuals."
-    },
-    {
-      "slug": "io-github-matematicsolutions-hr-eli-mcp",
-      "name": "io.github.matematicsolutions/hr-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Croatian legislation (Narodne novine) with European ELI and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-hu-eli-mcp",
-      "name": "io.github.matematicsolutions/hu-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Hungarian legislation (Nemzeti Jogszabalytar): native ELI and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-il-eli-mcp",
-      "name": "io.github.matematicsolutions/il-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Israeli law: Knesset legislation and case law, verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-it-eli-mcp",
-      "name": "io.github.matematicsolutions/it-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Italian law: Normattiva legislation + Corte Costituzionale, Cassazione and TAR case law, live."
-    },
-    {
-      "slug": "io-github-matematicsolutions-legalize-mcp",
-      "name": "io.github.matematicsolutions/legalize-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Legislation for 32 jurisdictions (21 EU) as law-as-git, keyless, with ELI-style citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-lt-eli-mcp",
-      "name": "io.github.matematicsolutions/lt-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Lithuanian legislation (TAR via data.gov.lt) with verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-lu-eli-mcp",
-      "name": "io.github.matematicsolutions/lu-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Luxembourg Legilux: ELI-native legislation and Akoma Ntoso with citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-mcp-isap",
-      "name": "io.github.matematicsolutions/mcp-isap",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Polish legislation (Dziennik Ustaw / Monitor Polski) via Sejm ELI API."
-    },
-    {
-      "slug": "io-github-matematicsolutions-mcp-nsa",
-      "name": "io.github.matematicsolutions/mcp-nsa",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Polish administrative court rulings (NSA/WSA) via CBOSA with citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-mt-eli-mcp",
-      "name": "io.github.matematicsolutions/mt-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Maltese legislation (legislation.mt) with ELI and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-nl-eli-mcp",
-      "name": "io.github.matematicsolutions/nl-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Dutch consolidated legislation (BWB via KOOP SRU) with verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-prawo-pl-mcp",
-      "name": "io.github.matematicsolutions/prawo-pl-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "One MCP server for Polish legal data - courts, legislation, KRS, tax, KIO, UODO via 4 unified tools"
-    },
-    {
-      "slug": "io-github-matematicsolutions-ro-eli-mcp",
-      "name": "io.github.matematicsolutions/ro-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Romanian legislation (Portal Legislativ SOAP) with verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-sk-eli-mcp",
-      "name": "io.github.matematicsolutions/sk-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Slovak legislation (Slov-lex) with ELI and verifiable citations."
-    },
-    {
-      "slug": "io-github-matematicsolutions-tr-eli-mcp",
-      "name": "io.github.matematicsolutions/tr-eli-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "MCP server for Turkish legislation (Adalet Bakanligi Bedesten API): verifiable citations."
-    },
-    {
-      "slug": "io-github-matiasmaquieira96-risk-mcp",
-      "name": "io.github.matiasmaquieira96/risk-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance",
-        "observability"
-      ],
-      "description": "Company data and KYB API for 35 countries: monitoring, financial statements, insolvency, sanctions"
-    },
-    {
-      "slug": "io-github-matteo-sung-lockvet",
-      "name": "io.github.matteo-sung/lockvet",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Explain any lockfile or workflow-pin change: bumps, vulns, ages, deprecations — 61 formats"
-    },
-    {
-      "slug": "io-github-maxanatsko-mcp-engine",
-      "name": "io.github.maxanatsko/mcp-engine",
-      "confidence": 0.55,
-      "topics": [
-        "data-analysis"
-      ],
-      "description": "Power BI MCP server (Supports Windows and macOS)"
-    },
-    {
-      "slug": "io-github-mayor-modder-cities2-mcp",
-      "name": "io.github.mayor-modder/cities2-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Cities: Skylines II wiki, encyclopedia, and mod workflow tools for AI agents."
-    },
-    {
-      "slug": "io-github-mcdca-usertapes-mcp",
-      "name": "io.github.mcdca/usertapes-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "Query real user session replay data: tapes, transcripts, error/rage-click filters, alerts."
-    },
-    {
-      "slug": "io-github-mcp-dir-acordos-leniencia-mcp",
-      "name": "io.github.mcp-dir/acordos_leniencia-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Checks whether a company has signed a Leniency Agreement under the Anti-Corruption Law from the CNPJ"
-    },
-    {
-      "slug": "io-github-mcp-dir-cnpj-cadastral-mcp",
-      "name": "io.github.mcp-dir/cnpj_cadastral-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "Basic registration data for a company from a CNPJ: legal name, registration status, and legal nature"
-    },
-    {
-      "slug": "io-github-mcp-dir-fincen-mcp",
-      "name": "io.github.mcp-dir/fincen-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Checks whether a name is on the FinCEN (US financial crimes) lists, for compliance and AML due dilig"
     },
     {
       "slug": "io-github-meltflexdevs-techdrawai",
