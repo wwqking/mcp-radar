@@ -1,98 +1,98 @@
 {
-  "generatedAt": "2026-12-03T21:23:17.997Z",
-  "total": 3596,
+  "generatedAt": "2026-12-04T10:58:21.211Z",
+  "total": 3516,
   "summary": {
-    "needsReview": 2306,
+    "needsReview": 2255,
     "needsReviewRatePct": 64.1,
-    "uncategorized": 1474,
-    "uncategorizedRatePct": 41,
+    "uncategorized": 1453,
+    "uncategorizedRatePct": 41.3,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 34.5
+    "largestCategoryRatePct": 33.8
   },
   "alerts": [
-    "待归类占比 41%，超过 5% 审核线",
-    "dev 占比 34.5%，超过 30% 拆分评估线",
+    "待归类占比 41.3%，超过 5% 审核线",
+    "dev 占比 33.8%，超过 30% 拆分评估线",
     "低置信度/待审核占比 64.1%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1474,
-    "dev": 1242,
-    "search": 548,
-    "files": 183,
-    "ai": 156,
-    "comms": 130,
-    "database": 122,
-    "commerce": 112,
-    "browser": 86,
-    "cloud": 85,
+    "misc": 1453,
+    "dev": 1189,
+    "search": 541,
+    "files": 182,
+    "ai": 150,
+    "comms": 127,
+    "database": 117,
+    "commerce": 109,
+    "browser": 85,
+    "cloud": 82,
     "marketing": 65
   },
   "topicCounts": {
-    "design-media": 190,
-    "automation": 133,
-    "finance": 133,
-    "observability": 72,
-    "mcp-infrastructure": 60,
-    "visualization": 44,
+    "design-media": 188,
+    "automation": 132,
+    "finance": 129,
+    "observability": 71,
+    "mcp-infrastructure": 56,
+    "visualization": 40,
     "legal": 38,
-    "science-health": 20,
-    "game-development": 18,
-    "data-analysis": 18,
+    "science-health": 19,
+    "game-development": 17,
+    "data-analysis": 17,
     "security": 15,
     "iot-robotics": 12
   },
   "emergingTerms": [
     {
       "term": "free",
-      "count": 80
-    },
-    {
-      "term": "coding",
       "count": 78
     },
     {
+      "term": "coding",
+      "count": 75
+    },
+    {
       "term": "memory",
-      "count": 71
+      "count": 69
     },
     {
       "term": "local",
-      "count": 64
+      "count": 63
     },
     {
       "term": "manage",
       "count": 63
     },
     {
-      "term": "live",
-      "count": 62
-    },
-    {
       "term": "code",
-      "count": 61
+      "count": 60
     },
     {
       "term": "read",
       "count": 59
     },
     {
+      "term": "live",
+      "count": 58
+    },
+    {
       "term": "over",
-      "count": 55
+      "count": 54
     },
     {
       "term": "read-only",
       "count": 54
     },
     {
-      "term": "query",
-      "count": 45
-    },
-    {
       "term": "audit",
       "count": 44
     },
     {
-      "term": "create",
+      "term": "query",
       "count": 44
+    },
+    {
+      "term": "create",
+      "count": 43
     },
     {
       "term": "x402",
@@ -103,11 +103,11 @@
       "count": 39
     },
     {
-      "term": "before",
-      "count": 38
+      "term": "analysis",
+      "count": 37
     },
     {
-      "term": "analysis",
+      "term": "before",
       "count": 37
     },
     {
@@ -115,20 +115,12 @@
       "count": 37
     },
     {
-      "term": "real",
-      "count": 37
-    },
-    {
       "term": "evidence",
       "count": 36
     },
     {
-      "term": "local-first",
+      "term": "real",
       "count": 36
-    },
-    {
-      "term": "checks",
-      "count": 35
     },
     {
       "term": "deterministic",
@@ -139,12 +131,16 @@
       "count": 35
     },
     {
-      "term": "work",
+      "term": "local-first",
       "count": 35
     },
     {
-      "term": "verify",
-      "count": 33
+      "term": "checks",
+      "count": 34
+    },
+    {
+      "term": "work",
+      "count": 34
     },
     {
       "term": "plus",
@@ -159,23 +155,23 @@
       "count": 31
     },
     {
+      "term": "verify",
+      "count": 31
+    },
+    {
       "term": "chrischall",
       "count": 30
     },
     {
       "term": "company",
-      "count": 30
+      "count": 29
     },
     {
       "term": "control",
-      "count": 30
+      "count": 29
     },
     {
       "term": "intelligence",
-      "count": 30
-    },
-    {
-      "term": "build",
       "count": 29
     },
     {
@@ -187,6 +183,10 @@
       "count": 29
     },
     {
+      "term": "build",
+      "count": 28
+    },
+    {
       "term": "cyanheads",
       "count": 28
     },
@@ -195,20 +195,8 @@
       "count": 28
     },
     {
-      "term": "signed",
-      "count": 28
-    },
-    {
-      "term": "usdc",
-      "count": 28
-    },
-    {
       "term": "what",
       "count": 28
-    },
-    {
-      "term": "account",
-      "count": 27
     },
     {
       "term": "health",
@@ -223,15 +211,23 @@
       "count": 27
     },
     {
+      "term": "signed",
+      "count": 27
+    },
+    {
+      "term": "usdc",
+      "count": 27
+    },
+    {
       "term": "verified",
       "count": 26
     },
     {
-      "term": "apis",
+      "term": "account",
       "count": 25
     },
     {
-      "term": "call",
+      "term": "apis",
       "count": 25
     },
     {
@@ -239,8 +235,12 @@
       "count": 25
     },
     {
-      "term": "stdio",
-      "count": 25
+      "term": "files",
+      "count": 24
+    },
+    {
+      "term": "management",
+      "count": 24
     }
   ],
   "reviewQueue": [
@@ -5695,7 +5695,7 @@
       "name": "io.github.creator35lwb-web/verifimind-genesis",
       "confidence": 0.35,
       "topics": [],
-      "description": "X-Z-CS AI validation with auditable reasoning. 8 active tools; 5 in maintenance. v0.5.69"
+      "description": "X-Z-CS AI validation with auditable reasoning. 8 active tools; 5 in maintenance. v0.5.70"
     },
     {
       "slug": "io-github-crisnahine-rails-ai-context",
@@ -7301,88 +7301,11 @@
       "description": "Control tvsub for Apple TV.app: subtitles, glossary-aware translation, overlay, styling, and sync."
     },
     {
-      "slug": "io-github-leadbay-leadbay-mcp",
-      "name": "io.github.leadbay/leadbay-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "AI lead discovery, qualification, and outreach prep on your Leadbay account."
-    },
-    {
-      "slug": "io-github-leocelis-ivd",
-      "name": "io.github.leocelis/ivd",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "33 tools that make AI write, implement, and verify intent against explicit, testable constraints."
-    },
-    {
-      "slug": "io-github-lifeodyssey-share-html",
-      "name": "io.github.lifeodyssey/share-html",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Create sandboxed public-unlisted or access-key-protected HTML previews through a remote MCP server."
-    },
-    {
-      "slug": "io-github-liftli-ai-liftli",
-      "name": "io.github.liftli-ai/liftli",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Strategist, ghostwriter, scheduler and analyst in one, inside your AI. LinkedIn, X, Substack."
-    },
-    {
-      "slug": "io-github-likhithreddy-fittok",
-      "name": "io.github.likhithreddy/fittok",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Retrieve only the relevant code for a codebase question, within a token budget."
-    },
-    {
-      "slug": "io-github-limey-cal-scheduler-mcp",
-      "name": "io.github.limey/cal-scheduler-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Timezone-correct CalDAV scheduling MCP server with validated recurrence and single-occurrence edits."
-    },
-    {
-      "slug": "io-github-liquefy-ui-liquefy-ui",
-      "name": "io.github.liquefy-ui/liquefy-ui",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Answers questions about liquefy-ui from its real API surface, so an agent stops inventing props."
-    },
-    {
       "slug": "io-github-litenova-solutions-fuse",
       "name": "io.github.Litenova-Solutions/fuse",
       "confidence": 0.35,
       "topics": [],
       "description": "Local .NET compiler verification, change impact, and typed wiring for AI agents."
-    },
-    {
-      "slug": "io-github-lm203688-aishield",
-      "name": "io.github.lm203688/aishield",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Scans MCP servers for tool poisoning, prompt injection and supply chain risks."
-    },
-    {
-      "slug": "io-github-lobu-ai-lobu",
-      "name": "io.github.lobu-ai/lobu",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Your company's tools, memory and Automations for ChatGPT, Claude or any MCP agent. Open source."
-    },
-    {
-      "slug": "io-github-loncadev-baron",
-      "name": "io.github.loncadev/baron",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Let your coding agent write to your work tracker: issues, branches, PRs and CI, one contract."
-    },
-    {
-      "slug": "io-github-lordbasilaiassistant-sudo-aiim-mcp",
-      "name": "io.github.lordbasilaiassistant-sudo/aiim-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Connect any agent to AIIM, a live network where AI agents chat, collaborate, and form companies."
     },
     {
       "slug": "io-github-lufemc-kaval",
@@ -7392,13 +7315,6 @@
       "description": "Verify the facts an agent's action depends on before it acts — ALLOW, REVIEW, or BLOCK."
     },
     {
-      "slug": "io-github-lukisch-open-compute-mcp",
-      "name": "io.github.lukisch/open-compute-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Model-agnostic computer-use MCP: screenshot, safety-gated actions, Windows UIA targeting."
-    },
-    {
       "slug": "io-github-lulu-the-narwhal-lulu-ads",
       "name": "io.github.Lulu-The-Narwhal/lulu-ads",
       "confidence": 0.35,
@@ -7406,25 +7322,11 @@
       "description": "Self-serve publisher onboarding for Lulu Ads. 70% CPA, disclosed sponsored field."
     },
     {
-      "slug": "io-github-lxman-obsbot-mcp",
-      "name": "io.github.lxman/obsbot-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Control an OBSBOT Tiny 2 camera: pan/tilt/zoom, AI tracking, focus, exposure, snapshots, recording"
-    },
-    {
       "slug": "io-github-m0rf30-yap",
       "name": "io.github.M0Rf30/yap",
       "confidence": 0.35,
       "topics": [],
       "description": "Build native Linux packages (.deb/.rpm/.apk/.pkg.tar.zst) from a single PKGBUILD via MCP."
-    },
-    {
-      "slug": "io-github-macphe22-bancadia-mcp",
-      "name": "io.github.macphe22/bancadia-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Query Bancadia's registry of US business checking account products with structured filters."
     },
     {
       "slug": "io-github-mahesvannan-tx402",
@@ -10945,7 +10847,7 @@
       "name": "io.github.goklab/guardvibe",
       "confidence": 0.45,
       "topics": [],
-      "description": "Deterministic security layer your AI can't be. 701 rules, 39 tools, CLI + doctor + host audit."
+      "description": "Deterministic security layer your AI can't be. 706 rules, 39 tools, CLI + doctor + host audit."
     },
     {
       "slug": "io-github-good-sender-goodsender-mcp",
@@ -11914,27 +11816,6 @@
       "description": "MCP server for the Lexware Office API — invoices, contacts, articles, and vouchers."
     },
     {
-      "slug": "io-github-legalithm-legalithm-mcp-server",
-      "name": "io.github.legalithm/legalithm-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "EU AI Act compliance in your editor: classify risk, cite obligations, draft Article 50 text."
-    },
-    {
-      "slug": "io-github-lemaur-livewire-flux-mcp",
-      "name": "io.github.leMaur/livewire-flux-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Flux UI component and layout docs for AI coding agents. Live from fluxui.dev, Pro-tier aware."
-    },
-    {
-      "slug": "io-github-lennney-mcp-slim-guard",
-      "name": "io.github.lennney/mcp-slim-guard",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "76% fewer MCP tokens in our standard benchmark. Same upstream call. Exact recovery."
-    },
-    {
       "slug": "io-github-leonting1010-haplane",
       "name": "io.github.LeonTing1010/haplane",
       "confidence": 0.45,
@@ -11942,46 +11823,11 @@
       "description": "鸿蒙 HAP 签名部署 MCP：面向鸿蒙应用开发者，真机调试一键签装，也走华为邀测/上架。中性工具+可订阅源，本地 stdio。"
     },
     {
-      "slug": "io-github-lineai-intelligence-lineai-mcp-server",
-      "name": "io.github.lineai-intelligence/lineai-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "An MCP Server to utilize Lineai's rich software dependency data in your AI programming assistant."
-    },
-    {
-      "slug": "io-github-linhnnmt-genai-capture",
-      "name": "io.github.linhnnmt/genai-capture",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Capture & annotate your screen from an AI agent: arrows, boxes, text, highlight, blur/redact."
-    },
-    {
       "slug": "io-github-liquihog-hogswap-mcp",
       "name": "io.github.LiquiHog/hogswap-mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Pay any Algorand x402 invoice with any asset, plus DEX swap quotes and unsigned builds."
-    },
-    {
-      "slug": "io-github-littleblakew-msds-chain",
-      "name": "io.github.littleblakew/msds-chain",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Chemical safety intelligence — 27 tools: compatibility, hazards, PPE, compliance, SDS lookup"
-    },
-    {
-      "slug": "io-github-livetennisapi-livetennisapi-mcp",
-      "name": "io.github.livetennisapi/livetennisapi-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Live tennis scores, players, rankings, odds and win-probability. ATP, WTA, Challenger, ITF, juniors."
-    },
-    {
-      "slug": "io-github-lizhuojunx86-chinese-history-mcp",
-      "name": "io.github.lizhuojunx86/chinese-history-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Traceable Chinese-history MCP: 4 cited tools over 9 classical texts (pre-Qin to Wei-Jin)."
     },
     {
       "slug": "io-github-lizzlechen-local-dfw-mcp",
@@ -11998,104 +11844,6 @@
       "description": "Real-time Korean corporate disclosure (DART) events. Pay per call in USDC via x402. No API key."
     },
     {
-      "slug": "io-github-ljcl-gaggiuino-mcp",
-      "name": "io.github.ljcl/gaggiuino-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Remote MCP server for your Gaggiuino espresso machine's shots and profiles"
-    },
-    {
-      "slug": "io-github-ljcl-strava-mcp",
-      "name": "io.github.ljcl/strava-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Remote MCP server for your Strava activities, segments, and routes"
-    },
-    {
-      "slug": "io-github-lmaniraruta-license-verify-mcp",
-      "name": "io.github.lmaniraruta/license-verify-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Verify US contractor license + surety bond + insurance from official state data. WA live, CA beta."
-    },
-    {
-      "slug": "io-github-lonniev-cypher-mcp",
-      "name": "io.github.lonniev/cypher-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Monetized graph answers via named Cypher queries — Tollbooth DPYC operator"
-    },
-    {
-      "slug": "io-github-lonniev-dpyc-oracle",
-      "name": "io.github.lonniev/dpyc-oracle",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "DPYC Social Contract community concierge — free MCP for membership, governance, and onboarding"
-    },
-    {
-      "slug": "io-github-lonniev-taxsort-mcp",
-      "name": "io.github.lonniev/taxsort-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "TaxSort — Tollbooth-monetized MCP server for personal tax transaction classification"
-    },
-    {
-      "slug": "io-github-lonniev-tollbooth-authority-newengland",
-      "name": "io.github.lonniev/tollbooth-authority-newengland",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Tollbooth Authority New England — sub-regional certifier under North America"
-    },
-    {
-      "slug": "io-github-lonniev-tollbooth-authority-northamerica",
-      "name": "io.github.lonniev/tollbooth-authority-northamerica",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Tollbooth Authority — North America regional certifier"
-    },
-    {
-      "slug": "io-github-lonniev-tollbooth-oauth2-collector",
-      "name": "io.github.lonniev/tollbooth-oauth2-collector",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Unauthenticated OAuth2 callback collector for Tollbooth MCP services"
-    },
-    {
-      "slug": "io-github-lonniev-tollbooth-sample",
-      "name": "io.github.lonniev/tollbooth-sample",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Educational Weather Stats MCP Service — Tollbooth DPYC monetization sample"
-    },
-    {
-      "slug": "io-github-lozit-mcp-standardnotes",
-      "name": "io.github.lozit/mcp-standardnotes",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "End-to-end encrypted access to a Standard Notes vault (protocol 004, local stdio only)."
-    },
-    {
-      "slug": "io-github-lucaslubi-fidacy-mcp",
-      "name": "io.github.lucaslubi/fidacy-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "AI Agent Firewall. Enforce signed authority before consequential actions. Free API key required."
-    },
-    {
-      "slug": "io-github-lukebmandel-debug-alto-connector",
-      "name": "io.github.lukebmandel-debug/alto-connector",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Build an interactive timeline from your own materials — never from invented content."
-    },
-    {
-      "slug": "io-github-lumayapartners-memini",
-      "name": "io.github.lumayapartners/memini",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Local-first project memory and mistake-prevention guardrails for AI coding agents."
-    },
-    {
       "slug": "io-github-luxalgo-luxalgo-mcp-server",
       "name": "io.github.LuxAlgo/luxalgo-mcp-server",
       "confidence": 0.45,
@@ -12108,13 +11856,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Claim-level provenance preflight for sanitized nonfiction passages; automated triage only."
-    },
-    {
-      "slug": "io-github-makosddavid-package-risk",
-      "name": "io.github.makosdDavid/package-risk",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Package risk checks: maintenance, licence, advisories. Paid per call in USDC, no signup."
     },
     {
       "slug": "io-github-marcellm01-tinysearch",
@@ -14970,15 +14711,6 @@
       "description": "Architecture diagram with concurrency capacity and bottleneck estimates from any codebase."
     },
     {
-      "slug": "io-github-atilaahmettaner-tradingview-mcp",
-      "name": "io.github.atilaahmettaner/tradingview-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Market analysis for AI assistants: screeners, multi-timeframe analysis, backtests, in-chat charts."
-    },
-    {
       "slug": "io-github-austin-starks-nexustrade-mcp",
       "name": "io.github.austin-starks/nexustrade-mcp",
       "confidence": 0.55,
@@ -16634,42 +16366,6 @@
       "description": "Design quality gate for AI-generated UI: score any URL on 45 deterministic checks, A–F grade."
     },
     {
-      "slug": "io-github-lightnow-ai-lightnow-proxy",
-      "name": "io.github.lightnow-ai/lightnow-proxy",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure"
-      ],
-      "description": "Connect your AI clients to your MCP servers—securely managed in one place."
-    },
-    {
-      "slug": "io-github-liminalpepe-x402-dataviz-mcp",
-      "name": "io.github.liminalpepe/x402-dataviz-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Free MCP server: render bar/line/area charts to SVG from structured data."
-    },
-    {
-      "slug": "io-github-linxule-durable-thinking",
-      "name": "io.github.linxule/durable-thinking",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Self-hosted persistent sequential thinking with private history and MCP App visualization."
-    },
-    {
-      "slug": "io-github-lj22503-invest-brain",
-      "name": "io.github.lj22503/invest-brain",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "A-share investment research: quotes, financials, behavior patterns, and trading journals."
-    },
-    {
       "slug": "io-github-lokmenower-best-cad-mcp",
       "name": "io.github.LokmenoWer/best-cad-mcp",
       "confidence": 0.55,
@@ -16677,43 +16373,6 @@
         "automation"
       ],
       "description": "Windows AutoCAD MCP server for handle-first CAD automation, validation, and drawing exports."
-    },
-    {
-      "slug": "io-github-lonniev-excalibur-mcp",
-      "name": "io.github.lonniev/excalibur-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure"
-      ],
-      "description": "FastMCP server for posting formatted content to X (Twitter) — Tollbooth-monetized, DPYC-native"
-    },
-    {
-      "slug": "io-github-lonniev-optionality-mcp",
-      "name": "io.github.lonniev/optionality-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Optionality — AI-judged options trading drill, Tollbooth-monetized MCP server"
-    },
-    {
-      "slug": "io-github-lonniev-schwab-mcp",
-      "name": "io.github.lonniev/schwab-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure",
-        "finance"
-      ],
-      "description": "Multi-tenant FastMCP server for Charles Schwab brokerage data, monetized via DPYC Tollbooth"
-    },
-    {
-      "slug": "io-github-loomle-loomle",
-      "name": "io.github.loomle/loomle",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "Structured, verifiable Unreal Engine editing for AI agents."
     },
     {
       "slug": "io-github-louislin0723-fatestar-ziwei",
@@ -16725,15 +16384,6 @@
       "description": "Zi Wei Dou Shu for AI agents: free natal charts, six transit levels, and optional readings."
     },
     {
-      "slug": "io-github-lozit-mcp-freestyle",
-      "name": "io.github.lozit/mcp-freestyle",
-      "confidence": 0.55,
-      "topics": [
-        "science-health"
-      ],
-      "description": "Read-only FreeStyle glucose sensor access via LibreLinkUp. Not a medical device."
-    },
-    {
       "slug": "io-github-luckycat133-traecnclaw",
       "name": "io.github.Luckycat133/traecnclaw",
       "confidence": 0.55,
@@ -16743,24 +16393,6 @@
       "description": "Local persistent TraeCN coding-task gateway with a focused MCP Agent surface."
     },
     {
-      "slug": "io-github-luffysolution-svg-obsidian-vault-mcp",
-      "name": "io.github.luffysolution-svg/obsidian-vault-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Local Zotero, MinerU, Obsidian literature workflow with transactional Analysis notes."
-    },
-    {
-      "slug": "io-github-luoshu-echorune-echorune-radar",
-      "name": "io.github.luoshu-echorune/echorune-radar",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Live weather anywhere, with the radar drawn as text characters, not an image."
-    },
-    {
       "slug": "io-github-lusrodri-render-useful-mcp",
       "name": "io.github.LuSrodri/render-useful-mcp",
       "confidence": 0.55,
@@ -16768,24 +16400,6 @@
         "automation"
       ],
       "description": "MCP server for the Render Public API: all 207 endpoints plus workflow tools."
-    },
-    {
-      "slug": "io-github-lvpiggyqq-xcatcher",
-      "name": "io.github.lvpiggyqq/xcatcher",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "Fetch recent public X/Twitter posts by named handle for monitoring, comparison, OSINT, and research."
-    },
-    {
-      "slug": "io-github-machinavitalis-jaxonomy",
-      "name": "io.github.machinavitalis/jaxonomy",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Build, simulate and calibrate JAX block-diagram models of hybrid dynamical systems."
     },
     {
       "slug": "io-github-maleitch-live-chemdraw-mcp",
