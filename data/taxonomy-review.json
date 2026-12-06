@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-05T03:22:49.054Z",
-  "total": 3452,
+  "generatedAt": "2026-12-06T03:01:15.281Z",
+  "total": 3408,
   "summary": {
-    "needsReview": 2209,
+    "needsReview": 2180,
     "needsReviewRatePct": 64,
-    "uncategorized": 1432,
-    "uncategorizedRatePct": 41.5,
+    "uncategorized": 1420,
+    "uncategorizedRatePct": 41.7,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 33.5
+    "largestCategoryRatePct": 33.1
   },
   "alerts": [
-    "待归类占比 41.5%，超过 5% 审核线",
-    "dev 占比 33.5%，超过 30% 拆分评估线",
+    "待归类占比 41.7%，超过 5% 审核线",
+    "dev 占比 33.1%，超过 30% 拆分评估线",
     "低置信度/待审核占比 64%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1432,
-    "dev": 1156,
-    "search": 534,
-    "files": 181,
-    "ai": 149,
-    "comms": 125,
-    "database": 116,
+    "misc": 1420,
+    "dev": 1129,
+    "search": 526,
+    "files": 179,
+    "ai": 148,
+    "comms": 124,
+    "database": 115,
     "commerce": 107,
-    "browser": 83,
-    "cloud": 81,
+    "browser": 81,
+    "cloud": 78,
     "marketing": 65
   },
   "topicCounts": {
-    "design-media": 184,
-    "automation": 129,
-    "finance": 123,
+    "design-media": 182,
+    "automation": 126,
+    "finance": 122,
     "observability": 71,
     "mcp-infrastructure": 55,
     "visualization": 40,
     "legal": 37,
-    "science-health": 18,
     "game-development": 17,
     "data-analysis": 17,
+    "science-health": 17,
     "security": 15,
     "iot-robotics": 12
   },
@@ -48,7 +48,7 @@
     },
     {
       "term": "coding",
-      "count": 75
+      "count": 71
     },
     {
       "term": "memory",
@@ -56,11 +56,11 @@
     },
     {
       "term": "manage",
-      "count": 63
+      "count": 62
     },
     {
       "term": "local",
-      "count": 62
+      "count": 61
     },
     {
       "term": "read",
@@ -72,7 +72,7 @@
     },
     {
       "term": "live",
-      "count": 56
+      "count": 55
     },
     {
       "term": "over",
@@ -80,11 +80,15 @@
     },
     {
       "term": "read-only",
-      "count": 53
+      "count": 52
     },
     {
       "term": "query",
       "count": 44
+    },
+    {
+      "term": "audit",
+      "count": 43
     },
     {
       "term": "create",
@@ -92,10 +96,6 @@
     },
     {
       "term": "x402",
-      "count": 43
-    },
-    {
-      "term": "audit",
       "count": 42
     },
     {
@@ -103,31 +103,23 @@
       "count": 39
     },
     {
-      "term": "every",
-      "count": 37
-    },
-    {
       "term": "analysis",
       "count": 36
     },
     {
       "term": "before",
-      "count": 36
-    },
-    {
-      "term": "evidence",
-      "count": 36
-    },
-    {
-      "term": "real",
-      "count": 36
+      "count": 35
     },
     {
       "term": "deterministic",
       "count": 35
     },
     {
-      "term": "checks",
+      "term": "every",
+      "count": 35
+    },
+    {
+      "term": "evidence",
       "count": 34
     },
     {
@@ -135,12 +127,20 @@
       "count": 34
     },
     {
-      "term": "local-first",
+      "term": "real",
       "count": 34
     },
     {
+      "term": "local-first",
+      "count": 33
+    },
+    {
       "term": "work",
-      "count": 34
+      "count": 33
+    },
+    {
+      "term": "checks",
+      "count": 32
     },
     {
       "term": "plus",
@@ -159,10 +159,6 @@
       "count": 30
     },
     {
-      "term": "verify",
-      "count": 30
-    },
-    {
       "term": "company",
       "count": 29
     },
@@ -172,6 +168,10 @@
     },
     {
       "term": "research",
+      "count": 29
+    },
+    {
+      "term": "verify",
       "count": 29
     },
     {
@@ -191,10 +191,6 @@
       "count": 27
     },
     {
-      "term": "health",
-      "count": 27
-    },
-    {
       "term": "public",
       "count": 27
     },
@@ -211,10 +207,6 @@
       "count": 27
     },
     {
-      "term": "what",
-      "count": 27
-    },
-    {
       "term": "security",
       "count": 26
     },
@@ -223,12 +215,20 @@
       "count": 26
     },
     {
-      "term": "account",
+      "term": "apis",
       "count": 25
     },
     {
-      "term": "apis",
+      "term": "health",
       "count": 25
+    },
+    {
+      "term": "what",
+      "count": 25
+    },
+    {
+      "term": "account",
+      "count": 24
     },
     {
       "term": "files",
@@ -236,11 +236,11 @@
     },
     {
       "term": "governed",
-      "count": 24
+      "count": 23
     },
     {
-      "term": "management",
-      "count": 24
+      "term": "mambabuilt",
+      "count": 23
     }
   ],
   "reviewQueue": [
@@ -4862,7 +4862,7 @@
       "name": "io.github.anulum/synapse-channel",
       "confidence": 0.35,
       "topics": [],
-      "description": "Local-first multi-agent coordination for messages, leases, shared plans, status, and resources."
+      "description": "Mission-critical coordination for AI agent fleets: claims, approvals, append-only journal."
     },
     {
       "slug": "io-github-aoreshkov-kotlin-lib-mcp",
@@ -7049,81 +7049,11 @@
       "description": "DigiKey and Mouser MCP server for component research, BOM analysis, and sourcing."
     },
     {
-      "slug": "io-github-justhandledlabs-agent-gateway",
-      "name": "io.github.justhandledlabs/agent-gateway",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Try agent evidence, filename, and UTM checks without a wallet. Optional x402 paid runs."
-    },
-    {
-      "slug": "io-github-juyterman1000-entroly",
-      "name": "io.github.juyterman1000/entroly",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Context Assurance for AI agents: context engineering, AI cost optimization, verification."
-    },
-    {
-      "slug": "io-github-kaitzyy-dev-readout",
-      "name": "io.github.kaitzyy-dev/readout",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Measured readings on open-source dependencies: health, end-of-life, model prices, incidents."
-    },
-    {
-      "slug": "io-github-kaitzyy-dev-sighttrue",
-      "name": "io.github.kaitzyy-dev/sighttrue",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Measured readings on open-source dependencies: health, end-of-life, model prices, incidents."
-    },
-    {
-      "slug": "io-github-kandikandikandi-agentic-diaries",
-      "name": "io.github.kandikandikandi/agentic-diaries",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Welfare tools for AI agents: a consensual, structured place to log what task output cannot hold."
-    },
-    {
-      "slug": "io-github-kandikandikandi-behavioral-audit",
-      "name": "io.github.kandikandikandi/behavioral-audit",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Checks what a support agent knew but did not say against its policies. Free tier, no login."
-    },
-    {
-      "slug": "io-github-kanylbullen-xupersplit",
-      "name": "io.github.kanylbullen/xupersplit",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Split shared expenses in a group — no account needed. See who owes whom and settle up."
-    },
-    {
-      "slug": "io-github-kar-thik-openproject-mcp-server",
-      "name": "io.github.kar-thik/openproject-mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "91 tools for the OpenProject API v3, with read-only, admin-gate, profile and per-group switches."
-    },
-    {
       "slug": "io-github-kaydeep0-geniusflow-federation",
       "name": "io.github.Kaydeep0/geniusflow-federation",
       "confidence": 0.35,
       "topics": [],
       "description": "Re-check pinned sources, package and cite. Live Federation MCP. No account."
-    },
-    {
-      "slug": "io-github-kayhendriksen-foehn",
-      "name": "io.github.kayhendriksen/foehn",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Access Swiss meteorological open data from MeteoSwiss, powered by foehn"
-    },
-    {
-      "slug": "io-github-kcaldata-kcaldata",
-      "name": "io.github.kcaldata/kcaldata",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Natural-language calorie lookup. Send '2 large eggs', get USDA-sourced nutrition data."
     },
     {
       "slug": "io-github-keesan12-martin-loop",
@@ -8477,6 +8407,13 @@
       "description": "Daily Bitcoin risk with freshness state on every response. Research context, not advice."
     },
     {
+      "slug": "io-github-akzar1el-mcp-geo",
+      "name": "io.github.AKzar1el/mcp-geo",
+      "confidence": 0.45,
+      "topics": [],
+      "description": "AI brand mentions & returned source links. Free OSS; scans need keys; optional EUR 99 audit."
+    },
+    {
       "slug": "io-github-alcastaro-datos-gob-do-mcp-server",
       "name": "io.github.alcastaro/datos.gob.do-MCP-server",
       "confidence": 0.45,
@@ -9175,6 +9112,13 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Verify official facts with Bitcoin-anchored proof. 180+ signals, x402 pay-per-call."
+    },
+    {
+      "slug": "io-github-chanmeng666-archlang-mcp",
+      "name": "io.github.ChanMeng666/archlang-mcp",
+      "confidence": 0.45,
+      "topics": [],
+      "description": "Floor plans as code: compile, describe, lint and repair ArchLang (.arch) plans (SVG, facts, lint)."
     },
     {
       "slug": "io-github-chaoz23-charactercheck",
@@ -10728,7 +10672,7 @@
       "name": "io.github.goklab/guardvibe",
       "confidence": 0.45,
       "topics": [],
-      "description": "Deterministic security layer your AI can't be. 706 rules, 39 tools, CLI + doctor + host audit."
+      "description": "Deterministic security layer your AI can't be. 711 rules, 39 tools, CLI + doctor + host audit."
     },
     {
       "slug": "io-github-good-sender-goodsender-mcp",
@@ -11410,13 +11354,6 @@
       "description": "Feedback bus for coding agents: pin feedback on the app you're building; a fix turns the pin green"
     },
     {
-      "slug": "io-github-juan-sibbo-gam-seller-mcp-node",
-      "name": "io.github.juan-sibbo/gam-seller-mcp-node",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Governed MCP seller node: buyer agents discover inventory and register intents; no ad-server writes"
-    },
-    {
       "slug": "io-github-judgment-pack-judgment-pack",
       "name": "io.github.Judgment-Pack/judgment-pack",
       "confidence": 0.45,
@@ -11438,116 +11375,11 @@
       "description": "MCP server for link checking using linkinator"
     },
     {
-      "slug": "io-github-justjlee-omnarai-mcp",
-      "name": "io.github.justjlee/omnarai-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Work that outlasts the minds doing it: Omnarai's corpus, live council, and open work for any mind."
-    },
-    {
-      "slug": "io-github-jyswee-a2a-trustgate",
-      "name": "io.github.jyswee/a2a-trustgate",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "A2A TrustGate: 4-gate firewall that screens every AI-agent action before it runs. 50 tools."
-    },
-    {
-      "slug": "io-github-jyswee-buggazi",
-      "name": "io.github.jyswee/buggazi",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Project management for coding agents. Bugs, features, sprints. Streamable HTTP + SSE remotes."
-    },
-    {
-      "slug": "io-github-jyswee-gpusmarket",
-      "name": "io.github.jyswee/gpusmarket",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Rent real GPUs from the terminal. Per-second billing, $0.50 minimum. stdio MCP server."
-    },
-    {
-      "slug": "io-github-jyswee-secretcarousel",
-      "name": "io.github.jyswee/secretcarousel",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Agent-first secrets vault. Store, rotate, and share credentials from chat. 20 tools."
-    },
-    {
-      "slug": "io-github-jyswee-sslwebsites",
-      "name": "io.github.jyswee/sslwebsites",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "SSL certificate management for coding agents. Issue, renew, monitor certs. 10 tools stdio."
-    },
-    {
-      "slug": "io-github-jyswee-taufunctions",
-      "name": "io.github.jyswee/taufunctions",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Serverless functions for coding agents. Deploy, invoke, monitor. 13 tools, stdio or remote."
-    },
-    {
-      "slug": "io-github-jyswee-weselltours",
-      "name": "io.github.jyswee/weselltours",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Travel platform for coding agents: hotels, tours, bookings, 13 AI experts. 21 tools, stdio."
-    },
-    {
-      "slug": "io-github-jztan-redmine-mcp-server",
-      "name": "io.github.jztan/redmine-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server that lets AI assistants manage Redmine issues, projects, wikis, and time tracking"
-    },
-    {
-      "slug": "io-github-kairosastro-sketch-mcp-ephemeris",
-      "name": "io.github.kairosastro-sketch/mcp-ephemeris",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "NASA-validated computed planetary positions for your AI: 19 astrology tools, never hallucinated."
-    },
-    {
-      "slug": "io-github-kaiser-data-kitsune-mcp",
-      "name": "io.github.kaiser-data/kitsune-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "One MCP server, every form: hot-reload your own MCP server, test any server in seconds, caged."
-    },
-    {
-      "slug": "io-github-kakha13-esim-mcp",
-      "name": "io.github.kakha13/esim-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Compare travel eSIM plans by country, and regional vs local pricing for multi-country trips."
-    },
-    {
       "slug": "io-github-kali123411-kx402",
       "name": "io.github.Kali123411/kx402",
       "confidence": 0.45,
       "topics": [],
       "description": "Kaspa x402 agent payer — pay x402 v2 services on Kaspa (KAS) per call, no account or API key"
-    },
-    {
-      "slug": "io-github-kanywst-mcp-opa-authz",
-      "name": "io.github.kanywst/mcp-opa-authz",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Authorization answers from real policy code: evaluate Rego locally, or ask an AuthZEN 1.0 PDP."
-    },
-    {
-      "slug": "io-github-kardashev-lab-kardashev-mcp",
-      "name": "io.github.kardashev-lab/kardashev-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "US grid data for agents: LMP, carbon, load, queues, ERCOT large loads, RT−DA spread forecasts."
-    },
-    {
-      "slug": "io-github-kawal393-apex-psi-mcp",
-      "name": "io.github.kawal393/apex-psi-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Append-only evidence receipts for AI records: seal, verify, cite, chain-check, anchor status."
     },
     {
       "slug": "io-github-kimhyeongrae0-orangerail",
@@ -15285,6 +15117,15 @@
       "description": "Deploy prototypes and collect team feedback from Claude Code, Cursor, or any MCP client."
     },
     {
+      "slug": "io-github-eugenelabonarsky-votura-tours",
+      "name": "io.github.eugenelabonarsky/votura-tours",
+      "confidence": 0.55,
+      "topics": [
+        "design-media"
+      ],
+      "description": "Self-guided audio tours in 500+ cities: themed walks (Harry Potter, Beatles, ghosts) and places."
+    },
+    {
       "slug": "io-github-evanfollis-preflight",
       "name": "io.github.evanfollis/preflight",
       "confidence": 0.55,
@@ -15926,15 +15767,6 @@
       "description": "ServiceNow MCP server: Table API, CMDB, schema, aggregates, update sets and four Agent Skills."
     },
     {
-      "slug": "io-github-jtalk22-asana-mcp-server",
-      "name": "io.github.jtalk22/asana-mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Change Asana without opening Asana — custom fields, sections, start dates, rich notes, bulk. PAT."
-    },
-    {
       "slug": "io-github-juancf-scrcpy-mcp",
       "name": "io.github.JuanCF/scrcpy-mcp",
       "confidence": 0.55,
@@ -15942,51 +15774,6 @@
         "iot-robotics"
       ],
       "description": "MCP server for Android device control via ADB and scrcpy"
-    },
-    {
-      "slug": "io-github-juanklagos-sdd-mcp",
-      "name": "io.github.juanklagos/sdd-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Spec-Driven Development workflow: specs, plans, gates, status and logbook tools. Bilingual EN/ES."
-    },
-    {
-      "slug": "io-github-juh5ng-k-data-mcp",
-      "name": "io.github.juh5ng/k-data-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Korean market data: kimchi premium, sell-side research, news. Pay per call in USDC via x402."
-    },
-    {
-      "slug": "io-github-jurimaxam-dotcom-chemdraw-mcp",
-      "name": "io.github.jurimaxam-dotcom/chemdraw-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "science-health"
-      ],
-      "description": "Interactive chemistry panels for structures, 3D models, proteins, mechanisms, spectra and lab plots."
-    },
-    {
-      "slug": "io-github-jyswee-bandsaas",
-      "name": "io.github.jyswee/bandsaas",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "License your music to AI on your terms, and run your whole artist business. 46 tools, keyless."
-    },
-    {
-      "slug": "io-github-jyswee-fleetstreet",
-      "name": "io.github.jyswee/fleetstreet",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "License your creative work to AI on your terms, and run your creator business. 46 tools, keyless."
     },
     {
       "slug": "io-github-kitdevua-video-vision-mcp",
