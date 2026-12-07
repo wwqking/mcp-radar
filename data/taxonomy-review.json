@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-06T03:01:15.281Z",
-  "total": 3408,
+  "generatedAt": "2026-12-07T03:03:31.064Z",
+  "total": 3375,
   "summary": {
-    "needsReview": 2180,
-    "needsReviewRatePct": 64,
-    "uncategorized": 1420,
+    "needsReview": 2157,
+    "needsReviewRatePct": 63.9,
+    "uncategorized": 1409,
     "uncategorizedRatePct": 41.7,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 33.1
+    "largestCategoryRatePct": 33
   },
   "alerts": [
     "待归类占比 41.7%，超过 5% 审核线",
-    "dev 占比 33.1%，超过 30% 拆分评估线",
-    "低置信度/待审核占比 64%，超过 10%"
+    "dev 占比 33%，超过 30% 拆分评估线",
+    "低置信度/待审核占比 63.9%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1420,
-    "dev": 1129,
-    "search": 526,
-    "files": 179,
+    "misc": 1409,
+    "dev": 1113,
+    "search": 521,
+    "files": 178,
     "ai": 148,
-    "comms": 124,
-    "database": 115,
-    "commerce": 107,
+    "comms": 123,
+    "database": 114,
+    "commerce": 106,
     "browser": 81,
     "cloud": 78,
     "marketing": 65
   },
   "topicCounts": {
-    "design-media": 182,
-    "automation": 126,
-    "finance": 122,
-    "observability": 71,
+    "design-media": 179,
+    "automation": 124,
+    "finance": 121,
+    "observability": 70,
     "mcp-infrastructure": 55,
     "visualization": 40,
     "legal": 37,
     "game-development": 17,
     "data-analysis": 17,
     "science-health": 17,
-    "security": 15,
+    "security": 14,
     "iot-robotics": 12
   },
   "emergingTerms": [
@@ -48,11 +48,11 @@
     },
     {
       "term": "coding",
-      "count": 71
+      "count": 70
     },
     {
       "term": "memory",
-      "count": 67
+      "count": 66
     },
     {
       "term": "manage",
@@ -60,19 +60,19 @@
     },
     {
       "term": "local",
-      "count": 61
+      "count": 60
     },
     {
       "term": "read",
       "count": 58
     },
     {
-      "term": "code",
-      "count": 56
-    },
-    {
       "term": "live",
       "count": 55
+    },
+    {
+      "term": "code",
+      "count": 54
     },
     {
       "term": "over",
@@ -107,10 +107,6 @@
       "count": 36
     },
     {
-      "term": "before",
-      "count": 35
-    },
-    {
       "term": "deterministic",
       "count": 35
     },
@@ -119,15 +115,15 @@
       "count": 35
     },
     {
+      "term": "before",
+      "count": 34
+    },
+    {
       "term": "evidence",
       "count": 34
     },
     {
       "term": "find",
-      "count": 34
-    },
-    {
-      "term": "real",
       "count": 34
     },
     {
@@ -144,6 +140,10 @@
     },
     {
       "term": "plus",
+      "count": 32
+    },
+    {
+      "term": "real",
       "count": 32
     },
     {
@@ -191,10 +191,6 @@
       "count": 27
     },
     {
-      "term": "public",
-      "count": 27
-    },
-    {
       "term": "review",
       "count": 27
     },
@@ -205,6 +201,10 @@
     {
       "term": "usdc",
       "count": 27
+    },
+    {
+      "term": "public",
+      "count": 26
     },
     {
       "term": "security",
@@ -223,24 +223,24 @@
       "count": 25
     },
     {
-      "term": "what",
-      "count": 25
-    },
-    {
       "term": "account",
       "count": 24
     },
     {
-      "term": "files",
+      "term": "what",
       "count": 24
     },
     {
-      "term": "governed",
+      "term": "files",
       "count": 23
     },
     {
       "term": "mambabuilt",
       "count": 23
+    },
+    {
+      "term": "call",
+      "count": 22
     }
   ],
   "reviewQueue": [
@@ -2146,7 +2146,7 @@
       "name": "co.ainumbers/tools",
       "confidence": 0.35,
       "topics": [],
-      "description": "841 MCP tools across 1284 fintech tools: ChainGraph AP2 decisions, execution_hash. Zero PII."
+      "description": "842 MCP tools across 1285 fintech tools: ChainGraph AP2 decisions, execution_hash. Zero PII."
     },
     {
       "slug": "co-obto-obto",
@@ -6482,13 +6482,6 @@
       "description": "AI governance MCP server: trust scoring, guardrails, bias/hallucination detection, compliance."
     },
     {
-      "slug": "io-github-gzchenhao-openhire",
-      "name": "io.github.gzchenhao/openhire",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Jobs with the employer's real posting date, from employers' own ATS. HR family. Résumé stays local."
-    },
-    {
       "slug": "io-github-hackmods-cursor-proxmox-mcp",
       "name": "io.github.hackmods/cursor-proxmox-mcp",
       "confidence": 0.35,
@@ -6937,27 +6930,6 @@
       "description": "93 agentic MCP tools + 49 specialist agents for every major AI CLI. Self-learning, no API keys."
     },
     {
-      "slug": "io-github-jlivingston-cipher-iamf-sentinel-mcp",
-      "name": "io.github.jlivingston-Cipher/iamf-sentinel-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for the iamf-sentinel IAMF conformance validator and the iamf-loom packager"
-    },
-    {
-      "slug": "io-github-jmg698-font-lab",
-      "name": "io.github.jmg698/font-lab",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "A decision surface for typography: curate font directions on your real site, ship next/font code."
-    },
-    {
-      "slug": "io-github-joaoh82-rustunnel",
-      "name": "io.github.joaoh82/rustunnel",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Give AI agents public HTTPS/TCP/UDP URLs for any localhost service. Open source, self-hostable."
-    },
-    {
       "slug": "io-github-johannsenlum-canvas-api-mcp",
       "name": "io.github.JohannsenLum/canvas-api-mcp",
       "confidence": 0.35,
@@ -6965,32 +6937,11 @@
       "description": "MCP server exposing the Canvas LMS REST API (1,116 endpoints) for AI assistants"
     },
     {
-      "slug": "io-github-john-broadway-pacioli",
-      "name": "io.github.john-broadway/pacioli",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Governed agent access to ERPNext — MCP + A2A doors, one spine. No debit without a credit."
-    },
-    {
-      "slug": "io-github-john-broadway-proximo-proxmox",
-      "name": "io.github.john-broadway/proximo-proxmox",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "The governed client for Proxmox (PVE, PBS, PMG, PDM): plans, keeps the receipts, puts things back."
-    },
-    {
       "slug": "io-github-john0n1-chainrpc-mcp",
       "name": "io.github.John0n1/chainrpc-mcp",
       "confidence": 0.35,
       "topics": [],
       "description": "Safety-first EVM and Bitcoin RPC tools for balances, contracts, blocks, and transactions"
-    },
-    {
-      "slug": "io-github-jolovicdev-anchordb",
-      "name": "io.github.jolovicdev/anchordb",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Persistent code memory for AI agents: notes pinned to files and symbols that survive refactors."
     },
     {
       "slug": "io-github-jonathanrreed-apple-files-mcp",
@@ -7026,20 +6977,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Read and manage macOS system settings and perform scoped desktop actions."
-    },
-    {
-      "slug": "io-github-jordan23wagner-ops-agent-handoff",
-      "name": "io.github.jordan23wagner-ops/agent-handoff",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Pass messages between AI agents with cleaning, metadata enrichment, and metered billing."
-    },
-    {
-      "slug": "io-github-jotapeconsultoria-flocks-mcp",
-      "name": "io.github.jotapeconsultoria/flocks-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Servidor MCP que serve o catálogo de 131 componentes do Flocks (props, uso, a11y) a agentes."
     },
     {
       "slug": "io-github-jpmarhefka-partuno",
@@ -11277,13 +11214,6 @@
       "description": "MCP server for MikroTik routers: firewall, NAT, routing, DHCP, DNS, WireGuard and more via SSH."
     },
     {
-      "slug": "io-github-jkawamoto-mcp-florence2",
-      "name": "io.github.jkawamoto/mcp-florence2",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "An MCP server for processing images using Florence-2"
-    },
-    {
       "slug": "io-github-joernberkefeld-mcp-server-sfmc",
       "name": "io.github.JoernBerkefeld/mcp-server-sfmc",
       "confidence": 0.45,
@@ -11291,67 +11221,11 @@
       "description": "SFMC AMPscript/SSJS/GTL tools + searchable help for 7 MC products (Engagement, Pardot…) via MCP."
     },
     {
-      "slug": "io-github-johnisanerd-appstore-reviews",
-      "name": "io.github.johnisanerd/appstore-reviews",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Apple App Store reviews as structured JSON via the Apify Reviews API Actor, hosted MCP."
-    },
-    {
-      "slug": "io-github-johnisanerd-google-events",
-      "name": "io.github.johnisanerd/google-events",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Google Events listings with dates, venues, and ticket links via a hosted MCP server."
-    },
-    {
-      "slug": "io-github-johnisanerd-google-flights-deals",
-      "name": "io.github.johnisanerd/google-flights-deals",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Cheapest destinations from an airport, each with its fare and that route's typical price."
-    },
-    {
-      "slug": "io-github-johnisanerd-google-news",
-      "name": "io.github.johnisanerd/google-news",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Google News headlines, sources, and links via the Apify Google News API, hosted MCP."
-    },
-    {
-      "slug": "io-github-jonahthan433-cortexcloud",
-      "name": "io.github.jonahthan433/cortexcloud",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Pay-per-call on-chain data for AI agents: token, wallet, risk, whale, NFT, tx. No API keys."
-    },
-    {
       "slug": "io-github-jonathanb555-torah-mcp",
       "name": "io.github.JonathanB555/torah-mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Source discipline for Torah study in Claude: read the real texts, quote exactly, never fabricate"
-    },
-    {
-      "slug": "io-github-jongall45-frontrun-mcp-server",
-      "name": "io.github.jongall45/frontrun-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Track what 1,000+ VCs follow on X to surface startups before their round. Signal for AI agents."
-    },
-    {
-      "slug": "io-github-joosthel-sevdesk-mcp",
-      "name": "io.github.joosthel/sevdesk-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Complete sevDesk MCP server: all API endpoints, guarded writes, built-in bookkeeping audits."
-    },
-    {
-      "slug": "io-github-joshidikshant-loopback",
-      "name": "io.github.joshidikshant/loopback",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Feedback bus for coding agents: pin feedback on the app you're building; a fix turns the pin green"
     },
     {
       "slug": "io-github-judgment-pack-judgment-pack",
@@ -11911,7 +11785,7 @@
       "name": "io.github.SAIHM-Admin/saihm-mcp-server-pro",
       "confidence": 0.45,
       "topics": [],
-      "description": "Free-to-start portable memory for AI agents: encrypted, shareable, provably erased. Join SAIHM."
+      "description": "Free-to-start portable memory for AI agents: encrypted, shareable, provably erased. Add SAIHM."
     },
     {
       "slug": "io-github-sanoy24-safe-fetch",
@@ -12226,7 +12100,7 @@
       "name": "io.github.YGao2005/scholar-feed-mcp",
       "confidence": 0.45,
       "topics": [],
-      "description": "Rank CS/AI/ML papers by citations, forecast impact, or code adoption; trace 23.2M citation edges."
+      "description": "Rank CS/AI/ML papers by citations, forecast impact, or code adoption; trace 11M+ citation edges."
     },
     {
       "slug": "io-github-yolkins-weeek-mcp",
@@ -15704,42 +15578,6 @@
       "description": "Reportia HTTP API as 66 curated MCP tools (accounting, mappings, SIIGO)."
     },
     {
-      "slug": "io-github-jkawamoto-mcp-youtube-transcript",
-      "name": "io.github.jkawamoto/mcp-youtube-transcript",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "An MCP server retrieving transcripts of YouTube videos"
-    },
-    {
-      "slug": "io-github-jmendozapuche-latam-fintech-synthetic-data",
-      "name": "io.github.jmendozapuche/latam-fintech-synthetic-data",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Privacy-safe synthetic financial data for LatAm fintech, AI agents, testing and ML."
-    },
-    {
-      "slug": "io-github-johnisanerd-google-maps-photos",
-      "name": "io.github.johnisanerd/google-maps-photos",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Google Maps place photos: image URLs, thumbnails, positions, and Street View panoramas."
-    },
-    {
-      "slug": "io-github-jonnybottles-patch-tuesday",
-      "name": "io.github.jonnybottles/patch-tuesday",
-      "confidence": 0.55,
-      "topics": [
-        "security"
-      ],
-      "description": "Query Microsoft Patch Tuesday security updates (MSRC) with EPSS and CISA KEV enrichment"
-    },
-    {
       "slug": "io-github-joyall-au-cardossier-market-api",
       "name": "io.github.Joyall-au/cardossier-market-api",
       "confidence": 0.55,
@@ -15756,15 +15594,6 @@
         "design-media"
       ],
       "description": "Generate AI music via the Lacuna Music API from MCP clients like Claude Desktop & Code."
-    },
-    {
-      "slug": "io-github-jschuller-mcp-server-servicenow",
-      "name": "io.github.jschuller/mcp-server-servicenow",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "ServiceNow MCP server: Table API, CMDB, schema, aggregates, update sets and four Agent Skills."
     },
     {
       "slug": "io-github-juancf-scrcpy-mcp",
