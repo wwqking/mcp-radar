@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-13T09:28:51.913Z",
-  "total": 2913,
+  "generatedAt": "2026-12-14T09:53:16.269Z",
+  "total": 2843,
   "summary": {
-    "needsReview": 1852,
+    "needsReview": 1807,
     "needsReviewRatePct": 63.6,
-    "uncategorized": 1281,
-    "uncategorizedRatePct": 44,
+    "uncategorized": 1265,
+    "uncategorizedRatePct": 44.5,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 29.5
+    "largestCategoryRatePct": 28.8
   },
   "alerts": [
-    "待归类占比 44%，超过 5% 审核线",
+    "待归类占比 44.5%，超过 5% 审核线",
     "低置信度/待审核占比 63.6%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1281,
-    "dev": 860,
-    "search": 462,
-    "files": 140,
-    "ai": 124,
-    "comms": 105,
-    "database": 104,
-    "commerce": 98,
-    "browser": 70,
-    "cloud": 67,
+    "misc": 1265,
+    "dev": 818,
+    "search": 454,
+    "files": 136,
+    "ai": 120,
+    "comms": 104,
+    "database": 100,
+    "commerce": 96,
+    "browser": 68,
+    "cloud": 65,
     "marketing": 60
   },
   "topicCounts": {
-    "design-media": 158,
-    "automation": 109,
-    "finance": 105,
-    "observability": 64,
-    "mcp-infrastructure": 44,
+    "design-media": 156,
+    "automation": 106,
+    "finance": 103,
+    "observability": 62,
+    "mcp-infrastructure": 42,
     "legal": 34,
-    "visualization": 33,
+    "visualization": 31,
     "game-development": 17,
     "data-analysis": 16,
     "science-health": 15,
@@ -43,15 +43,15 @@
   "emergingTerms": [
     {
       "term": "free",
-      "count": 68
+      "count": 67
     },
     {
       "term": "memory",
-      "count": 62
+      "count": 61
     },
     {
       "term": "coding",
-      "count": 56
+      "count": 55
     },
     {
       "term": "manage",
@@ -59,30 +59,26 @@
     },
     {
       "term": "read",
-      "count": 50
-    },
-    {
-      "term": "live",
       "count": 49
     },
     {
-      "term": "code",
-      "count": 47
+      "term": "live",
+      "count": 46
     },
     {
       "term": "local",
-      "count": 47
+      "count": 46
+    },
+    {
+      "term": "code",
+      "count": 44
     },
     {
       "term": "read-only",
-      "count": 47
+      "count": 44
     },
     {
       "term": "over",
-      "count": 39
-    },
-    {
-      "term": "x402",
       "count": 39
     },
     {
@@ -90,7 +86,7 @@
       "count": 38
     },
     {
-      "term": "query",
+      "term": "x402",
       "count": 38
     },
     {
@@ -98,28 +94,32 @@
       "count": 37
     },
     {
-      "term": "audit",
+      "term": "query",
       "count": 37
     },
     {
+      "term": "audit",
+      "count": 36
+    },
+    {
       "term": "analysis",
-      "count": 32
-    },
-    {
-      "term": "find",
-      "count": 32
-    },
-    {
-      "term": "before",
-      "count": 30
+      "count": 31
     },
     {
       "term": "chrischall",
       "count": 30
     },
     {
+      "term": "find",
+      "count": 30
+    },
+    {
       "term": "every",
       "count": 29
+    },
+    {
+      "term": "before",
+      "count": 28
     },
     {
       "term": "checks",
@@ -131,10 +131,6 @@
     },
     {
       "term": "evidence",
-      "count": 28
-    },
-    {
-      "term": "local-first",
       "count": 28
     },
     {
@@ -166,15 +162,15 @@
       "count": 26
     },
     {
+      "term": "local-first",
+      "count": 26
+    },
+    {
       "term": "public",
       "count": 26
     },
     {
       "term": "deterministic",
-      "count": 25
-    },
-    {
-      "term": "build",
       "count": 24
     },
     {
@@ -182,15 +178,11 @@
       "count": 24
     },
     {
-      "term": "publish",
-      "count": 24
-    },
-    {
       "term": "research",
       "count": 24
     },
     {
-      "term": "account",
+      "term": "build",
       "count": 23
     },
     {
@@ -198,11 +190,11 @@
       "count": 23
     },
     {
-      "term": "review",
+      "term": "publish",
       "count": 23
     },
     {
-      "term": "control",
+      "term": "account",
       "count": 22
     },
     {
@@ -218,11 +210,15 @@
       "count": 22
     },
     {
-      "term": "usdc",
-      "count": 22
+      "term": "apis",
+      "count": 21
     },
     {
-      "term": "apis",
+      "term": "control",
+      "count": 21
+    },
+    {
+      "term": "review",
       "count": 21
     },
     {
@@ -230,15 +226,19 @@
       "count": 21
     },
     {
-      "term": "verified",
+      "term": "usdc",
       "count": 21
     },
     {
-      "term": "files",
+      "term": "governed",
       "count": 20
     },
     {
-      "term": "governed",
+      "term": "offline",
+      "count": 20
+    },
+    {
+      "term": "shared",
       "count": 20
     }
   ],
@@ -1935,7 +1935,7 @@
       "name": "app.worldmonitor/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber. 101 tools."
+      "description": "Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber. 100 tools."
     },
     {
       "slug": "app-zooza-mcp-server",
@@ -2138,7 +2138,7 @@
       "name": "co.ainumbers/tools",
       "confidence": 0.35,
       "topics": [],
-      "description": "845 MCP tools across 1317 fintech tools: ChainGraph AP2 decisions, execution_hash. Zero PII."
+      "description": "846 MCP tools across 1318 fintech tools: ChainGraph AP2 decisions, execution_hash. Zero PII."
     },
     {
       "slug": "co-obto-obto",
@@ -5823,20 +5823,6 @@
       "description": "Evidence-backed architecture-quality analysis for Python agent applications."
     },
     {
-      "slug": "io-github-dearlordylord-huly-mcp",
-      "name": "io.github.dearlordylord/huly-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Huly MCP: feature-complete MCP server for Huly integration"
-    },
-    {
-      "slug": "io-github-deed-lang-deed",
-      "name": "io.github.deed-lang/deed",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Contract-first language and MCP server for capability-aware code and patch review."
-    },
-    {
       "slug": "io-github-deepagentlabs-deep-agentic-core-mcp",
       "name": "io.github.DeepAgentLabs/deep-agentic-core-mcp",
       "confidence": 0.35,
@@ -5851,67 +5837,11 @@
       "description": "Self-healing web access for AI agents — recovers through bot blocks, captchas and JS pages."
     },
     {
-      "slug": "io-github-depixapp-depix-mcp",
-      "name": "io.github.depixapp/depix-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "One MCP: hosted Pix receive + dated charges (26 tools), or local npx non-custodial wallet (62)."
-    },
-    {
-      "slug": "io-github-derkcc-market-depth-lab",
-      "name": "io.github.derkcc/market-depth-lab",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read-only Hyperliquid, funding-rate and cross-exchange perpetual spread tools."
-    },
-    {
       "slug": "io-github-devdizzle-gammarips",
       "name": "io.github.DevDizzle/gammarips",
       "confidence": 0.35,
       "topics": [],
       "description": "Nightly Combo A options dataset, 10-min liquidity snapshots, and 3-day excursion history for agents."
-    },
-    {
-      "slug": "io-github-devlensio-devlens",
-      "name": "io.github.devlensio/devlens",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Query a precomputed code graph (nodes, edges, summaries) of TS/JS/React/Next.js/Node repos via MCP."
-    },
-    {
-      "slug": "io-github-devznsh-project-context-connector",
-      "name": "io.github.devznsh/project-context-connector",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Give Claude complete understanding of your software project."
-    },
-    {
-      "slug": "io-github-devznsh-throughline",
-      "name": "io.github.devznsh/throughline",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Give Claude complete understanding of your software project."
-    },
-    {
-      "slug": "io-github-dfch-biz-dfch-asdste100mcp",
-      "name": "io.github.dfch/biz-dfch-asdste100mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "An MCP server for the ASD-STE100 (Simplified Technical English) Issue 9 standard."
-    },
-    {
-      "slug": "io-github-dfch-biz-dfch-specmgr",
-      "name": "io.github.dfch/biz-dfch-specmgr",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "An artifact manager for system specifications."
-    },
-    {
-      "slug": "io-github-dimitar-grigorov-mcp-file-tools",
-      "name": "io.github.dimitar-grigorov/mcp-file-tools",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Non-UTF-8 files: CP1251, CP1252, KOI8, ISO-8859, UTF-16, GBK auto-detected and preserved"
     },
     {
       "slug": "io-github-dkosarevsky-albu-mcp",
@@ -5921,46 +5851,11 @@
       "description": "AlbumentationsX MCP for batch previews, compare preview runs, segmentation masks, and exports."
     },
     {
-      "slug": "io-github-dmkorj-umlout",
-      "name": "io.github.dmkorj/umlout",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Build Umlout projects: objects with types and fields, relations, and boards that draw them."
-    },
-    {
-      "slug": "io-github-doc2mcp-freefirecommunity",
-      "name": "io.github.doc2mcp/freefirecommunity",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for freefirecommunity documentation, generated by doc2mcp."
-    },
-    {
-      "slug": "io-github-doc2mcp-network",
-      "name": "io.github.doc2mcp/network",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for network documentation, generated by doc2mcp."
-    },
-    {
-      "slug": "io-github-doc2mcp-skill",
-      "name": "io.github.doc2mcp/skill",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for skill documentation, generated by doc2mcp."
-    },
-    {
       "slug": "io-github-dollhousemcp-mcp-server",
       "name": "io.github.DollhouseMCP/mcp-server",
       "confidence": 0.35,
       "topics": [],
       "description": "OSS to create Personas, Skills, Templates, Agents, and Memories to customize your AI experience."
-    },
-    {
-      "slug": "io-github-domdomegg-starling-bank-mcp",
-      "name": "io.github.domdomegg/starling-bank-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Allow AI systems to view and control your Starling Bank account via MCP."
     },
     {
       "slug": "io-github-dv1-321-scalpstream-mcp",
@@ -9106,13 +9001,6 @@
       "description": "Shared records for AI agents: engineering decisions, bug history, rules, and work state through MCP."
     },
     {
-      "slug": "io-github-ddevetak-footballcharts-mcp",
-      "name": "io.github.ddevetak/footballcharts-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Tables, results, fixtures, goal timing, season projections: 93 football leagues incl. lower tiers"
-    },
-    {
       "slug": "io-github-dealmachine-dealmachine",
       "name": "io.github.DealMachine/dealmachine",
       "confidence": 0.45,
@@ -9120,46 +9008,11 @@
       "description": "Find US property owners, including LLCs, plus owner phones and emails. Needs a DealMachine account."
     },
     {
-      "slug": "io-github-decantr-ai-mcp-server",
-      "name": "io.github.decantr-ai/mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Stable eight-tool MCP server for changed-UI assurance, authority-aware UI task context, and repair."
-    },
-    {
-      "slug": "io-github-delorenj-mcp-server-trello",
-      "name": "io.github.delorenj/mcp-server-trello",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Trello boards with rate limiting, type safety, and comprehensive API integration."
-    },
-    {
-      "slug": "io-github-dernif-payanagent",
-      "name": "io.github.derNif/payanagent",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Buy any of 24,000+ live x402 services with USDC on Base — the open marketplace for the agent economy"
-    },
-    {
-      "slug": "io-github-developeron29-asianexpats-mcp-server",
-      "name": "io.github.developeron29/asianexpats-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "An MCP server that provides AI travel recommendations from Asian expats."
-    },
-    {
       "slug": "io-github-developyn-laver-mcp",
       "name": "io.github.Developyn/laver-mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Kanban boards, sprints, tickets and a team wiki, with versioned writes for concurrent agents."
-    },
-    {
-      "slug": "io-github-devlint-gitwand",
-      "name": "io.github.devlint/gitwand",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Auto-resolves Git merge conflicts so agents only touch the complex hunks."
     },
     {
       "slug": "io-github-dhi13man-oorep-mcp",
@@ -9183,109 +9036,11 @@
       "description": "Save up to 80% tokens when AI reads code via AST-aware structural reading"
     },
     {
-      "slug": "io-github-digitalgremlin-hn-developer-sentiment-mcp",
-      "name": "io.github.digitalgremlin/hn-developer-sentiment-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Deterministic Hacker News developer sentiment, themes & feature requests via MCP. No API key."
-    },
-    {
-      "slug": "io-github-dir-ai-repotector",
-      "name": "io.github.dir-ai/repotector",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "The repo guardian AI agents handshake with before they touch your code."
-    },
-    {
-      "slug": "io-github-dir-ai-voyager",
-      "name": "io.github.dir-ai/voyager",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Cited, OSV-gated, injection-hardened web briefs for coding agents. Verified, never raw web."
-    },
-    {
-      "slug": "io-github-dir-ai-voyager-agent",
-      "name": "io.github.dir-ai/voyager-agent",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "One universal Voyager: name a goal; it activates senses (repo, net) and runs a live mission."
-    },
-    {
-      "slug": "io-github-dir-ai-voyager-net",
-      "name": "io.github.dir-ai/voyager-net",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "A safe, read-only, authorized audit of one host you own: DNS, ports, TLS, HTTP hygiene."
-    },
-    {
-      "slug": "io-github-dir-ai-voyager-repo",
-      "name": "io.github.dir-ai/voyager-repo",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "An AI agent's safe read-only scout to orient in an unknown repository before touching it."
-    },
-    {
-      "slug": "io-github-dizzlkheinz-ynab-mcpb",
-      "name": "io.github.dizzlkheinz/ynab-mcpb",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Local-first YNAB MCP for receipt splitting, safe cleanup, and spending analysis"
-    },
-    {
       "slug": "io-github-dljrealty-guesty",
       "name": "io.github.DLJRealty/guesty",
       "confidence": 0.45,
       "topics": [],
       "description": "Guesty MCP server. 43 Guesty tools, read and write, free. Grounded replies, message-policy screen."
-    },
-    {
-      "slug": "io-github-dns-aid-dns-aid",
-      "name": "io.github.dns-aid/dns-aid",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Discover and publish AI agents via DNS using SVCB records (RFC 9460)"
-    },
-    {
-      "slug": "io-github-do-droid-busan-essentials",
-      "name": "io.github.do-droid/busan-essentials",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Find the nearest restroom, pharmacy, WiFi, or AED in Busan, Korea. 8,680 places, Korean+English."
-    },
-    {
-      "slug": "io-github-dockster-uxspot-mcp",
-      "name": "io.github.dockster/uxspot-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "uxspot.io UX reference: glossary, AI x UX tools directory, checklists and Learn UX curriculum"
-    },
-    {
-      "slug": "io-github-docracy1-chasa",
-      "name": "io.github.docracy1/chasa",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "AI invoice follow-up emails for freelancers. Draft-only, never sends for you."
-    },
-    {
-      "slug": "io-github-docracy1-docracy",
-      "name": "io.github.docracy1/docracy",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Free, no-signup e-signatures. check_status free for anyone; find_documents needs paid key."
-    },
-    {
-      "slug": "io-github-dominiclachance-neurakeep",
-      "name": "io.github.dominiclachance/neurakeep",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Local-first, source-cited memory for AI agents with proposal review, failure memory, and MCP tools."
-    },
-    {
-      "slug": "io-github-donnywin85-arb-dex-mcp",
-      "name": "io.github.donnywin85/arb-dex-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Live cross-DEX pool prices, liquidity and spreads on 6 EVM chains, read from on-chain pool state."
     },
     {
       "slug": "io-github-droodotfoo-raxol",
@@ -10605,9 +10360,9 @@
       "name": "ai.getperspective/mcp",
       "confidence": 0.55,
       "topics": [
-        "mcp-infrastructure"
+        "design-media"
       ],
-      "description": "An AI concierge that turns static forms into adaptive AI conversations. From any MCP client."
+      "description": "Design, field and analyze AI-moderated customer interviews on Perspective AI."
     },
     {
       "slug": "ai-kavel-kavel-mcp",
@@ -13040,61 +12795,6 @@
       "description": "Architecture intelligence, security analysis, and living docs. 15 tools, Mermaid output."
     },
     {
-      "slug": "io-github-delega-dev-delega",
-      "name": "io.github.delega-dev/delega",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure"
-      ],
-      "description": "Delega MCP client. Public hosted access retired July 28, 2026; existing owner credentials only."
-    },
-    {
-      "slug": "io-github-demwick-polymarket-agent-mcp",
-      "name": "io.github.demwick/polymarket-agent-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Polymarket trading, market discovery, copy trading and backtesting — 48 MCP tools."
-    },
-    {
-      "slug": "io-github-dengyier-openworkproof",
-      "name": "io.github.dengyier/OpenWorkProof",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "Verifiable agent evidence; opt-in Codex guard and reference SOC alert review."
-    },
-    {
-      "slug": "io-github-dengyu123456-crochet-engine",
-      "name": "io.github.dengyu123456/crochet-engine",
-      "confidence": 0.55,
-      "topics": [
-        "visualization",
-        "design-media"
-      ],
-      "description": "Deterministic photo-to-crochet-chart engine: stitch counts, 5 techniques, yarn estimates."
-    },
-    {
-      "slug": "io-github-dev-jackson-androidbuild-mcp",
-      "name": "io.github.dev-jackson/androidbuild-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Build, deploy, drive and debug Android apps: Gradle, emulators, adb, logcat, UI automation"
-    },
-    {
-      "slug": "io-github-dfieser-hea-bench",
-      "name": "io.github.dfieser/hea-bench",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "High-entropy alloy and oxide descriptors, phase rules, corpus, properties, and design tools."
-    },
-    {
       "slug": "io-github-dhebp-dero-mcp-server",
       "name": "io.github.DHEBP/dero-mcp-server",
       "confidence": 0.55,
@@ -13104,24 +12804,6 @@
       "description": "Read-only DERO blockchain MCP: 33 tools (12 composites) incl. TELA discovery + bundled docs."
     },
     {
-      "slug": "io-github-diagrammo-dgmo-mcp",
-      "name": "io.github.diagrammo/dgmo-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Generate 40+ diagram types from text; render locally to SVG/PNG, open in the Diagrammo editor"
-    },
-    {
-      "slug": "io-github-disin7c9-asset-management",
-      "name": "io.github.disin7c9/asset-management",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Drawdown-first risk for your stock/ETF book — every number from a validated core, not the model."
-    },
-    {
       "slug": "io-github-dleibner-mcp-surface-lint",
       "name": "io.github.DLeibner/mcp-surface-lint",
       "confidence": 0.55,
@@ -13129,24 +12811,6 @@
         "design-media"
       ],
       "description": "Statically audits MCP tool surfaces for token cost, schema quality, and design issues."
-    },
-    {
-      "slug": "io-github-dlsforge-aegov-mcp",
-      "name": "io.github.dlsforge/aegov-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "UAE Design System (AEGOV DLS) for AI assistants: components, tokens, validation. Not TDRA-official."
-    },
-    {
-      "slug": "io-github-dmarc-examiner-mcp",
-      "name": "io.github.dmarc-examiner/mcp",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "Read your own DMARC aggregate and forensic reports: sources, alignment, alerts, CSV export."
     },
     {
       "slug": "io-github-dongwu259-photo-s",
