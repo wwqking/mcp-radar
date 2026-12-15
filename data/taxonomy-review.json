@@ -1,100 +1,92 @@
 {
-  "generatedAt": "2026-12-14T09:53:16.269Z",
-  "total": 2843,
+  "generatedAt": "2026-12-15T15:57:56.944Z",
+  "total": 2766,
   "summary": {
-    "needsReview": 1807,
-    "needsReviewRatePct": 63.6,
-    "uncategorized": 1265,
-    "uncategorizedRatePct": 44.5,
+    "needsReview": 1757,
+    "needsReviewRatePct": 63.5,
+    "uncategorized": 1248,
+    "uncategorizedRatePct": 45.1,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 28.8
+    "largestCategoryRatePct": 27.5
   },
   "alerts": [
-    "待归类占比 44.5%，超过 5% 审核线",
-    "低置信度/待审核占比 63.6%，超过 10%"
+    "待归类占比 45.1%，超过 5% 审核线",
+    "低置信度/待审核占比 63.5%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1265,
-    "dev": 818,
-    "search": 454,
-    "files": 136,
-    "ai": 120,
-    "comms": 104,
-    "database": 100,
+    "misc": 1248,
+    "dev": 762,
+    "search": 431,
+    "files": 133,
+    "ai": 119,
+    "comms": 103,
+    "database": 99,
     "commerce": 96,
-    "browser": 68,
+    "browser": 67,
     "cloud": 65,
     "marketing": 60
   },
   "topicCounts": {
-    "design-media": 156,
-    "automation": 106,
-    "finance": 103,
-    "observability": 62,
+    "design-media": 154,
+    "automation": 104,
+    "finance": 100,
+    "observability": 61,
     "mcp-infrastructure": 42,
     "legal": 34,
-    "visualization": 31,
+    "visualization": 29,
     "game-development": 17,
     "data-analysis": 16,
-    "science-health": 15,
-    "security": 11,
-    "iot-robotics": 10
+    "science-health": 13,
+    "iot-robotics": 10,
+    "security": 10
   },
   "emergingTerms": [
     {
       "term": "free",
-      "count": 67
+      "count": 65
     },
     {
       "term": "memory",
-      "count": 61
+      "count": 60
     },
     {
       "term": "coding",
-      "count": 55
+      "count": 54
     },
     {
       "term": "manage",
-      "count": 55
+      "count": 54
     },
     {
       "term": "read",
-      "count": 49
+      "count": 46
     },
     {
       "term": "live",
-      "count": 46
+      "count": 44
     },
     {
       "term": "local",
-      "count": 46
+      "count": 44
     },
     {
       "term": "code",
-      "count": 44
+      "count": 43
     },
     {
       "term": "read-only",
-      "count": 44
-    },
-    {
-      "term": "over",
-      "count": 39
+      "count": 43
     },
     {
       "term": "create",
       "count": 38
     },
     {
-      "term": "x402",
-      "count": 38
-    },
-    {
-      "term": "across",
+      "term": "over",
       "count": 37
     },
     {
-      "term": "query",
+      "term": "x402",
       "count": 37
     },
     {
@@ -102,20 +94,24 @@
       "count": 36
     },
     {
-      "term": "analysis",
-      "count": 31
+      "term": "across",
+      "count": 35
     },
     {
       "term": "chrischall",
       "count": 30
     },
     {
-      "term": "find",
+      "term": "query",
       "count": 30
     },
     {
       "term": "every",
       "count": 29
+    },
+    {
+      "term": "analysis",
+      "count": 28
     },
     {
       "term": "before",
@@ -126,23 +122,15 @@
       "count": 28
     },
     {
-      "term": "cyanheads",
-      "count": 28
-    },
-    {
       "term": "evidence",
       "count": 28
     },
     {
-      "term": "plus",
+      "term": "find",
       "count": 28
     },
     {
-      "term": "analytics",
-      "count": 27
-    },
-    {
-      "term": "company",
+      "term": "plus",
       "count": 27
     },
     {
@@ -154,15 +142,7 @@
       "count": 27
     },
     {
-      "term": "work",
-      "count": 27
-    },
-    {
-      "term": "apps",
-      "count": 26
-    },
-    {
-      "term": "local-first",
+      "term": "company",
       "count": 26
     },
     {
@@ -170,11 +150,27 @@
       "count": 26
     },
     {
+      "term": "work",
+      "count": 26
+    },
+    {
+      "term": "analytics",
+      "count": 25
+    },
+    {
+      "term": "apps",
+      "count": 25
+    },
+    {
       "term": "deterministic",
       "count": 24
     },
     {
       "term": "intelligence",
+      "count": 24
+    },
+    {
+      "term": "local-first",
       "count": 24
     },
     {
@@ -210,14 +206,6 @@
       "count": 22
     },
     {
-      "term": "apis",
-      "count": 21
-    },
-    {
-      "term": "control",
-      "count": 21
-    },
-    {
       "term": "review",
       "count": 21
     },
@@ -230,16 +218,28 @@
       "count": 21
     },
     {
+      "term": "apis",
+      "count": 20
+    },
+    {
       "term": "governed",
       "count": 20
     },
     {
-      "term": "offline",
+      "term": "verified",
       "count": 20
     },
     {
+      "term": "files",
+      "count": 19
+    },
+    {
+      "term": "product",
+      "count": 19
+    },
+    {
       "term": "shared",
-      "count": 20
+      "count": 19
     }
   ],
   "reviewQueue": [
@@ -340,13 +340,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Hire AI workers that run on schedule, report back and act with your OK. Or deploy private models."
-    },
-    {
-      "slug": "ai-bareun-bareun",
-      "name": "ai.bareun/bareun",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Korean NLP MCP server: morphological analysis, tokenization, spell & grammar checking (Bareun)"
     },
     {
       "slug": "ai-basethread-basethread",
@@ -1712,13 +1705,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Drive an open 3DStreet scene tab from Claude Desktop or Claude Code via MCP tool calls."
-    },
-    {
-      "slug": "app-apick-business",
-      "name": "app.apick/business",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Korean business, bid and real-estate analytics, parcel, building register and simple-auth data"
     },
     {
       "slug": "app-businys-mcp-server",
@@ -5711,34 +5697,6 @@
       "description": "Verify timestamp proofs offline, anchor hashes through ProofLedger, keep agent run receipts."
     },
     {
-      "slug": "io-github-cyberlife-coder-velesdb-memory",
-      "name": "io.github.cyberlife-coder/velesdb-memory",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Offline agentic memory: remember/recall/relate/forget/why over a fused vector+graph+columnar engine"
-    },
-    {
-      "slug": "io-github-cytoscape-cytoscape-desktop-mcp-bridge",
-      "name": "io.github.cytoscape/cytoscape-desktop-mcp-bridge",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Drive a running Cytoscape Desktop to load, lay out, and style biological networks."
-    },
-    {
-      "slug": "io-github-cyyprezz-codex-serverops-mcp",
-      "name": "io.github.cyyprezz/codex-serverops-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Stateful Windows OpenSSH server operations for Codex with local credential handling."
-    },
-    {
-      "slug": "io-github-cyyprezz-krita-codex-mcp",
-      "name": "io.github.cyyprezz/krita-codex-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Control Krita through a secure local MCP server and authenticated Windows bridge."
-    },
-    {
       "slug": "io-github-damianotobasco-sync-socials-agent",
       "name": "io.github.DamianoTobasco/sync-socials-agent",
       "confidence": 0.35,
@@ -5751,62 +5709,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Scaffold modern npm packages, CLIs, services and apps as a native tool for AI agents."
-    },
-    {
-      "slug": "io-github-darshjoshi-pitwall",
-      "name": "io.github.darshjoshi/pitwall",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "F1 race engineer for Claude — 79 tools for live timing, telemetry, strategy, and 75 years of history"
-    },
-    {
-      "slug": "io-github-darshjoshi-skyglance",
-      "name": "io.github.darshjoshi/skyglance",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "What's flying above you: live aircraft, identity, routes, and your own sighting history."
-    },
-    {
-      "slug": "io-github-datacharter-datacharter",
-      "name": "io.github.datacharter/datacharter",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Local-first, contract-governed data explorer with read-only, PII-masked query tools for AI agents."
-    },
-    {
-      "slug": "io-github-datenoio-iterabledata",
-      "name": "io.github.datenoio/iterabledata",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Streaming read, convert, and inspect 100+ formats. Install iterabledata[mcp] and run iterable-mcp."
-    },
-    {
-      "slug": "io-github-datris-datris",
-      "name": "io.github.datris/datris",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "The data control plane for AI agents — acquire, validate, land, and query data over MCP."
-    },
-    {
-      "slug": "io-github-dave1362-rca-mcp-connector",
-      "name": "io.github.dave1362/rca-mcp-connector",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Causal root-cause analysis MCP server -- 76 tools: graphs, RCA models, manufacturing, AEC, delay."
-    },
-    {
-      "slug": "io-github-davet47-hashloom",
-      "name": "io.github.davet47/hashloom",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Content-addressed contracts and a verification cache that cut agent context by skipping proven code."
-    },
-    {
-      "slug": "io-github-davidmosiah-delx-mcp-server",
-      "name": "io.github.davidmosiah/delx-mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Free stdio bridge to Delx Protocol: resume after compaction, warm handoff, recover. No API key."
     },
     {
       "slug": "io-github-davidpivert-ara-rgaa-mcp",
@@ -5835,20 +5737,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Self-healing web access for AI agents — recovers through bot blocks, captchas and JS pages."
-    },
-    {
-      "slug": "io-github-devdizzle-gammarips",
-      "name": "io.github.DevDizzle/gammarips",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Nightly Combo A options dataset, 10-min liquidity snapshots, and 3-day excursion history for agents."
-    },
-    {
-      "slug": "io-github-dkosarevsky-albu-mcp",
-      "name": "io.github.dKosarevsky/albu-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "AlbumentationsX MCP for batch previews, compare preview runs, segmentation masks, and exports."
     },
     {
       "slug": "io-github-dollhousemcp-mcp-server",
@@ -7647,7 +7535,7 @@
       "name": "io.github.antonpogrebenko-public/rftools",
       "confidence": 0.45,
       "topics": [],
-      "description": "257 RF & electronics calculators + 15 simulation tools for AI agents."
+      "description": "259 RF & electronics calculators + 15 simulation tools for AI agents."
     },
     {
       "slug": "io-github-anup-khanal-aidimag",
@@ -8805,200 +8693,11 @@
       "description": "Query IMF SDMX 3.0 macroeconomic dataflows — WEO, BOP, CPI, exchange rates, 190 countries."
     },
     {
-      "slug": "io-github-cyanheads-nonprofit-explorer-mcp-server",
-      "name": "io.github.cyanheads/nonprofit-explorer-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for nonprofit financials via ProPublica: IRS Form 990 data for 1.8M+ nonprofits."
-    },
-    {
-      "slug": "io-github-cyanheads-ntfy-mcp-server",
-      "name": "io.github.cyanheads/ntfy-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Send, manage, and replay ntfy push notifications via MCP."
-    },
-    {
-      "slug": "io-github-cyanheads-open-meteo-mcp-server",
-      "name": "io.github.cyanheads/open-meteo-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Global weather via Open-Meteo: forecast, historical, marine, air quality, geocoding, elevation."
-    },
-    {
-      "slug": "io-github-cyanheads-openaq-mcp-server",
-      "name": "io.github.cyanheads/openaq-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Find air-quality stations and read pollutant observations from government monitors via OpenAQ v3."
-    },
-    {
-      "slug": "io-github-cyanheads-openchargemap-mcp-server",
-      "name": "io.github.cyanheads/openchargemap-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Find EV charging stations, detail, and reliability check-ins via the global Open Charge Map."
-    },
-    {
-      "slug": "io-github-cyanheads-openfda-mcp-server",
-      "name": "io.github.cyanheads/openfda-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query FDA data on drugs, food, devices, and recalls via openFDA. STDIO or Streamable HTTP."
-    },
-    {
-      "slug": "io-github-cyanheads-openstreetmap-mcp-server",
-      "name": "io.github.cyanheads/openstreetmap-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Geocode, reverse geocode, and run Overpass spatial queries on OpenStreetMap data."
-    },
-    {
-      "slug": "io-github-cyanheads-orcid-mcp-server",
-      "name": "io.github.cyanheads/orcid-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Researcher profiles, works, affiliations, funding, and peer reviews from the ORCID registry."
-    },
-    {
-      "slug": "io-github-cyanheads-ourairports-mcp-server",
-      "name": "io.github.cyanheads/ourairports-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Offline global aviation reference: airports, runways, navaids, frequencies from OurAirports."
-    },
-    {
-      "slug": "io-github-cyanheads-sanctions-screening-mcp-server",
-      "name": "io.github.cyanheads/sanctions-screening-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Screen eleven sanctions/export-control lists; resolve GLEIF entities offline. Screening aid."
-    },
-    {
-      "slug": "io-github-cyanheads-secedgar-mcp-server",
-      "name": "io.github.cyanheads/secedgar-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query SEC EDGAR filings, XBRL financials, and company data via MCP. STDIO or Streamable HTTP."
-    },
-    {
-      "slug": "io-github-cyanheads-toolkit-mcp-server",
-      "name": "io.github.cyanheads/toolkit-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Generate IDs, QR codes, and hashes, encode values, geolocate IPs, plus gated host diagnostics."
-    },
-    {
-      "slug": "io-github-cyanheads-treasury-fiscaldata-mcp-server",
-      "name": "io.github.cyanheads/treasury-fiscaldata-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query US Treasury national debt, interest rates, exchange rates, and fiscal datasets via MCP."
-    },
-    {
-      "slug": "io-github-cyanheads-usaspending-mcp-server",
-      "name": "io.github.cyanheads/usaspending-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Access US federal award, recipient, agency, and spending analytics data from USAspending.gov."
-    },
-    {
-      "slug": "io-github-cyanheads-usgs-water-mcp-server",
-      "name": "io.github.cyanheads/usgs-water-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query real-time and historical USGS water data from ~8,000 stream gages and groundwater wells."
-    },
-    {
-      "slug": "io-github-cyanheads-who-gho-mcp-server",
-      "name": "io.github.cyanheads/who-gho-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "WHO Global Health Observatory — 3,102 indicators across 194 member states."
-    },
-    {
-      "slug": "io-github-cyanheads-worldbank-mcp-server",
-      "name": "io.github.cyanheads/worldbank-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query 29,500+ World Bank development indicators for 200+ countries across 60+ years."
-    },
-    {
-      "slug": "io-github-cyanheads-wsdot-mcp-server",
-      "name": "io.github.cyanheads/wsdot-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "WA highway conditions, ferry schedules and fares, vessel locations, tolls, and border waits via MCP."
-    },
-    {
-      "slug": "io-github-cygnussystems-cygnus-ssh-mcp",
-      "name": "io.github.cygnussystems/cygnus-ssh-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "SSH-based MCP control of remote Linux, macOS, and Windows servers -- 46 purpose-built tools."
-    },
-    {
-      "slug": "io-github-dacode-dev-agent-context-api",
-      "name": "io.github.dacode-dev/agent-context-api",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Agent-work MCP: free context preflight and page-read previews, paid x402 HTTP upgrades."
-    },
-    {
-      "slug": "io-github-dan-fetch-studio-tidyports",
-      "name": "io.github.dan-fetch-studio/tidyports",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "See and kill the dev servers your coding agents leave running, and get collision-free ports."
-    },
-    {
       "slug": "io-github-danieltomaro13-sportsdata-mcp",
       "name": "io.github.DanielTomaro13/sportsdata-mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Live sports data and cross-book betting odds — 801 tools, 63 providers, 43 needing no key."
-    },
-    {
-      "slug": "io-github-danioni-servicialo",
-      "name": "io.github.danioni/servicialo",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Open protocol for professional service delivery via AI agents"
-    },
-    {
-      "slug": "io-github-darrenjrobinson-graph-atlas-mcp",
-      "name": "io.github.darrenjrobinson/graph-atlas-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Tracks documented and undocumented Microsoft Graph API schema changes, with an MCP Apps visualiser"
-    },
-    {
-      "slug": "io-github-darrenjrobinson-untappd",
-      "name": "io.github.darrenjrobinson/untappd",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server exposing Untappd API tools for AI agents — full v4 read API coverage"
-    },
-    {
-      "slug": "io-github-darylmcd-roslyn-mcp",
-      "name": "io.github.darylmcd/roslyn-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Local-first MCP server for semantic C# analysis & refactoring via Roslyn & MSBuildWorkspace."
-    },
-    {
-      "slug": "io-github-datoushiwo-wechat-writer-mcp",
-      "name": "io.github.datoushiwo/wechat-writer-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "面向技术博主的 AI 内容加工流水线 MCP —— 从原始素材到公众号草稿箱"
-    },
-    {
-      "slug": "io-github-davesheffer-hunch",
-      "name": "io.github.davesheffer/hunch",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Shared records for AI agents: engineering decisions, bug history, rules, and work state through MCP."
     },
     {
       "slug": "io-github-dealmachine-dealmachine",
@@ -10111,7 +9810,7 @@
       "name": "io.github.WaterTian/wechat-devtools-mcp",
       "confidence": 0.45,
       "topics": [],
-      "description": "MCP Server for WeChat DevTools CLI - Automate development & testing with 7 aggregated APIs."
+      "description": "AI agents compile, screenshot, debug and automate WeChat Mini Programs (微信小程序) via WeChat DevTools."
     },
     {
       "slug": "io-github-wenyveo-escrow",
@@ -10390,6 +10089,15 @@
         "design-media"
       ],
       "description": "Generate game assets with AI: sprites, animations, 3D models with rigging, video, music, SFX, voices"
+    },
+    {
+      "slug": "ai-markettrace-agent-feed",
+      "name": "ai.markettrace/agent-feed",
+      "confidence": 0.55,
+      "topics": [
+        "observability"
+      ],
+      "description": "Crypto perps for AI agents: funding, OI, liquidations, book, CVD, volume profile, footprint, alerts."
     },
     {
       "slug": "ai-modelrunner-mcp",
@@ -11488,6 +11196,15 @@
         "design-media"
       ],
       "description": "Create voice-agent scenarios, pull session analytics, place SIP calls, schedule meeting bots."
+    },
+    {
+      "slug": "com-transcriptfetch-youtube-transcripts",
+      "name": "com.transcriptfetch/youtube-transcripts",
+      "confidence": 0.55,
+      "topics": [
+        "design-media"
+      ],
+      "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels."
     },
     {
       "slug": "com-truss-security-truss-mcp",
@@ -12696,51 +12413,6 @@
       "description": "EuroRWA analyst: tokenized money-market fund signals, snapshots, analytics and alerts."
     },
     {
-      "slug": "io-github-cyanheads-mcp-ts-core",
-      "name": "io.github.cyanheads/mcp-ts-core",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Agent-native TypeScript framework for building MCP servers."
-    },
-    {
-      "slug": "io-github-cyanheads-medical-codes-mcp-server",
-      "name": "io.github.cyanheads/medical-codes-mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "science-health"
-      ],
-      "description": "Offline US medical code lookup and crosswalk — ICD-10-CM/PCS, HCPCS Level II, RxNorm. Keyless."
-    },
-    {
-      "slug": "io-github-cyanheads-nws-weather-mcp-server",
-      "name": "io.github.cyanheads/nws-weather-mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "Get US weather forecasts, active and recent alerts, and current observations."
-    },
-    {
-      "slug": "io-github-cyanheads-openalex-mcp-server",
-      "name": "io.github.cyanheads/openalex-mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "science-health"
-      ],
-      "description": "Access the OpenAlex academic research catalog — 270M+ publications."
-    },
-    {
-      "slug": "io-github-cyanheads-openfec-mcp-server",
-      "name": "io.github.cyanheads/openfec-mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Access FEC campaign finance data. Query data about candidates, money trails, and election filings."
-    },
-    {
       "slug": "io-github-dahliyaal-justicelibre",
       "name": "io.github.Dahliyaal/justicelibre",
       "confidence": 0.55,
@@ -12750,49 +12422,13 @@
       "description": "MCP juridique : jurisprudence et lois françaises, 3,9 M+ décisions, 19 outils, accès libre"
     },
     {
-      "slug": "io-github-daniel3303-equibles",
-      "name": "io.github.daniel3303/equibles",
+      "slug": "io-github-devdizzle-gammarips",
+      "name": "io.github.DevDizzle/gammarips",
       "confidence": 0.55,
       "topics": [
         "finance"
       ],
-      "description": "SEC filings, company financials, holdings, earnings calls, stock prices, options and macro data."
-    },
-    {
-      "slug": "io-github-danishashko-yahoo-finance-mcp",
-      "name": "io.github.danishashko/yahoo-finance-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Yahoo Finance data: quotes, financials, earnings, screeners, funds, sectors, options, and news."
-    },
-    {
-      "slug": "io-github-darrenjrobinson-entrapulse-polyarchy",
-      "name": "io.github.darrenjrobinson/entrapulse-polyarchy",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Interactive Entra ID identity relationship visualization — the 2003 polyarchy, live as an MCP App"
-    },
-    {
-      "slug": "io-github-dasasian-firebase-mcp-server",
-      "name": "io.github.dasasian/firebase-mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "MCP server for Firebase — Firestore, Storage, Auth, and Cloud Logging, with schema validation."
-    },
-    {
-      "slug": "io-github-dave1362-umlforge",
-      "name": "io.github.dave1362/umlforge",
-      "confidence": 0.55,
-      "topics": [
-        "visualization"
-      ],
-      "description": "Architecture intelligence, security analysis, and living docs. 15 tools, Mermaid output."
+      "description": "Nightly US market & options-flow data for AI trading agents: stocks, 2x/inverse ETFs, and options."
     },
     {
       "slug": "io-github-dhebp-dero-mcp-server",
