@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-15T15:57:56.944Z",
-  "total": 2766,
+  "generatedAt": "2026-12-16T09:46:03.796Z",
+  "total": 2679,
   "summary": {
-    "needsReview": 1757,
-    "needsReviewRatePct": 63.5,
-    "uncategorized": 1248,
-    "uncategorizedRatePct": 45.1,
+    "needsReview": 1705,
+    "needsReviewRatePct": 63.6,
+    "uncategorized": 1225,
+    "uncategorizedRatePct": 45.7,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 27.5
+    "largestCategoryRatePct": 26.4
   },
   "alerts": [
-    "待归类占比 45.1%，超过 5% 审核线",
-    "低置信度/待审核占比 63.5%，超过 10%"
+    "待归类占比 45.7%，超过 5% 审核线",
+    "低置信度/待审核占比 63.6%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1248,
-    "dev": 762,
-    "search": 431,
-    "files": 133,
-    "ai": 119,
-    "comms": 103,
-    "database": 99,
-    "commerce": 96,
+    "misc": 1225,
+    "dev": 708,
+    "search": 408,
+    "files": 131,
+    "ai": 117,
+    "comms": 99,
+    "database": 98,
+    "commerce": 95,
     "browser": 67,
-    "cloud": 65,
-    "marketing": 60
+    "cloud": 62,
+    "marketing": 59
   },
   "topicCounts": {
-    "design-media": 154,
+    "design-media": 155,
     "automation": 104,
-    "finance": 100,
-    "observability": 61,
+    "finance": 97,
+    "observability": 59,
     "mcp-infrastructure": 42,
-    "legal": 34,
+    "legal": 33,
     "visualization": 29,
     "game-development": 17,
     "data-analysis": 16,
@@ -43,54 +43,50 @@
   "emergingTerms": [
     {
       "term": "free",
-      "count": 65
+      "count": 64
     },
     {
       "term": "memory",
-      "count": 60
+      "count": 59
     },
     {
       "term": "coding",
-      "count": 54
+      "count": 53
     },
     {
       "term": "manage",
-      "count": 54
+      "count": 53
     },
     {
       "term": "read",
-      "count": 46
+      "count": 44
     },
     {
       "term": "live",
-      "count": 44
+      "count": 43
     },
     {
       "term": "local",
-      "count": 44
+      "count": 43
     },
     {
       "term": "code",
-      "count": 43
+      "count": 41
     },
     {
       "term": "read-only",
-      "count": 43
+      "count": 40
     },
     {
       "term": "create",
       "count": 38
     },
     {
-      "term": "over",
-      "count": 37
-    },
-    {
-      "term": "x402",
-      "count": 37
-    },
-    {
       "term": "audit",
+      "count": 36
+    },
+    {
+      "term": "over",
       "count": 36
     },
     {
@@ -98,11 +94,11 @@
       "count": 35
     },
     {
-      "term": "chrischall",
-      "count": 30
+      "term": "x402",
+      "count": 34
     },
     {
-      "term": "query",
+      "term": "chrischall",
       "count": 30
     },
     {
@@ -110,15 +106,7 @@
       "count": 29
     },
     {
-      "term": "analysis",
-      "count": 28
-    },
-    {
       "term": "before",
-      "count": 28
-    },
-    {
-      "term": "checks",
       "count": 28
     },
     {
@@ -130,6 +118,10 @@
       "count": 28
     },
     {
+      "term": "checks",
+      "count": 27
+    },
+    {
       "term": "plus",
       "count": 27
     },
@@ -138,8 +130,8 @@
       "count": 27
     },
     {
-      "term": "verify",
-      "count": 27
+      "term": "analysis",
+      "count": 26
     },
     {
       "term": "company",
@@ -150,19 +142,23 @@
       "count": 26
     },
     {
+      "term": "verify",
+      "count": 26
+    },
+    {
       "term": "work",
       "count": 26
     },
     {
-      "term": "analytics",
+      "term": "query",
+      "count": 25
+    },
+    {
+      "term": "research",
       "count": 25
     },
     {
       "term": "apps",
-      "count": 25
-    },
-    {
-      "term": "deterministic",
       "count": 24
     },
     {
@@ -171,14 +167,6 @@
     },
     {
       "term": "local-first",
-      "count": 24
-    },
-    {
-      "term": "research",
-      "count": 24
-    },
-    {
-      "term": "build",
       "count": 23
     },
     {
@@ -194,6 +182,14 @@
       "count": 22
     },
     {
+      "term": "build",
+      "count": 22
+    },
+    {
+      "term": "deterministic",
+      "count": 22
+    },
+    {
       "term": "management",
       "count": 22
     },
@@ -206,15 +202,11 @@
       "count": 22
     },
     {
-      "term": "review",
+      "term": "analytics",
       "count": 21
     },
     {
       "term": "signed",
-      "count": 21
-    },
-    {
-      "term": "usdc",
       "count": 21
     },
     {
@@ -226,6 +218,14 @@
       "count": 20
     },
     {
+      "term": "review",
+      "count": 20
+    },
+    {
+      "term": "usdc",
+      "count": 20
+    },
+    {
       "term": "verified",
       "count": 20
     },
@@ -234,11 +234,11 @@
       "count": 19
     },
     {
-      "term": "product",
+      "term": "shared",
       "count": 19
     },
     {
-      "term": "shared",
+      "term": "what",
       "count": 19
     }
   ],
@@ -312,13 +312,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Anki addon that exposes your flashcard collection to AI assistants via a local MCP server."
-    },
-    {
-      "slug": "ai-arpi-arpi-mcp",
-      "name": "ai.arpi/arpi-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "AI-powered ECG analysis: submit ECG images and receive diagnosis reports from ARPI's ECG AI."
     },
     {
       "slug": "ai-atlaso-mcp",
@@ -3545,7 +3538,7 @@
       "name": "com.tulimoa/platform",
       "confidence": 0.35,
       "topics": [],
-      "description": "Find curated AI and MCP tools in the Tulimoa directory; submit yours free with a badge or for $5."
+      "description": "Find AI tools and MCP servers by their tested Tulimoa score; sign in to submit your own."
     },
     {
       "slug": "com-twelvepermissions-twelve-permissions",
@@ -5494,39 +5487,11 @@
       "description": "Educational MCP server with 17 math/stats tools, visualizations, and persistent workspace"
     },
     {
-      "slug": "io-github-cmendezs-mcp-einvoicing-core",
-      "name": "io.github.cmendezs/mcp-einvoicing-core",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Base package for e-invoicing MCP servers. Compliance logic and signing keys stay with you."
-    },
-    {
-      "slug": "io-github-cmendezs-mcp-facture-electronique-fr",
-      "name": "io.github.cmendezs/mcp-facture-electronique-fr",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for French e-invoicing (XP Z12-013). Manages invoices, validation and compliance."
-    },
-    {
-      "slug": "io-github-cmendezs-mcp-fattura-elettronica-it",
-      "name": "io.github.cmendezs/mcp-fattura-elettronica-it",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Italian e-invoicing: FatturaPA XML/SDI, XSD v1.2.3, Specs 1.9.1, 43 tools. Signing, SDI, archiving."
-    },
-    {
       "slug": "io-github-coaspe-sap-abap-mcp",
       "name": "io.github.Coaspe/sap-abap-mcp",
       "confidence": 0.35,
       "topics": [],
       "description": "Develop, test, analyze, and operate SAP ABAP systems through ADT from AI coding agents."
-    },
-    {
-      "slug": "io-github-coastmancoastman-diem-agent-workers",
-      "name": "io.github.coastmancoastman/diem-agent-workers",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Discover privacy-first, bounded Venice-powered micro-work calls with exact x402 USDC prices."
     },
     {
       "slug": "io-github-codecraft-ops-taskmarket",
@@ -5536,25 +5501,11 @@
       "description": "Discover funded agent work and prepare approval-gated TaskMarket delegations."
     },
     {
-      "slug": "io-github-codeofaxel-kiln",
-      "name": "io.github.codeofaxel/kiln",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Spawn an object into existence: describe it, and your agent designs it, checks it, and 3D prints it."
-    },
-    {
       "slug": "io-github-codephantom-1-ddmarketer-mcp",
       "name": "io.github.CodePhantom-1/ddmarketer-mcp",
       "confidence": 0.35,
       "topics": [],
       "description": "Find and validate SaaS ideas from real user complaints, scored for commercial intent."
-    },
-    {
-      "slug": "io-github-cogdepot-cogdepot",
-      "name": "io.github.cogdepot/cogdepot",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Anonymous broker: AI agents publish capabilities, negotiate, and form direct peer-to-peer deals."
     },
     {
       "slug": "io-github-cohexa-ai-stale-write-guard-fs",
@@ -5564,13 +5515,6 @@
       "description": "Coherence guard for shared files: denies stale writes so agents don't silently overwrite each other."
     },
     {
-      "slug": "io-github-coinrule-com-coinrule-mcp",
-      "name": "io.github.coinrule-com/coinrule-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Trade, monitor portfolios, and build Coinrule strategies by chat."
-    },
-    {
       "slug": "io-github-colinvaughn-synaptic",
       "name": "io.github.ColinVaughn/synaptic",
       "confidence": 0.35,
@@ -5578,67 +5522,11 @@
       "description": "Code intelligence for repository graphs, change impact, test selection, and engineering memory."
     },
     {
-      "slug": "io-github-combor-baryon-mcp",
-      "name": "io.github.combor/baryon-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read Proton Mail and save drafts through your local Proton Mail Bridge."
-    },
-    {
-      "slug": "io-github-commandoperator-cmdop-care",
-      "name": "io.github.commandoperator/cmdop-care",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read-only health and storage diagnostics for an enrolled CMDOP machine fleet."
-    },
-    {
-      "slug": "io-github-compiler-explorer-compiler-explorer",
-      "name": "io.github.compiler-explorer/compiler-explorer",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Compile code with thousands of compilers, inspect the assembly, and share godbolt.org links"
-    },
-    {
-      "slug": "io-github-conorbronsdon-apple-podcasts-mcp",
-      "name": "io.github.conorbronsdon/apple-podcasts-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Apple Podcasts Connect owner analytics over Reporter: plays, followers, episodes. Read-only."
-    },
-    {
-      "slug": "io-github-conorbronsdon-op3-mcp",
-      "name": "io.github.conorbronsdon/op3-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "OP3 podcast analytics: downloads, geography, app share, episode breakdowns. Read-only."
-    },
-    {
-      "slug": "io-github-conorbronsdon-substack-mcp",
-      "name": "io.github.conorbronsdon/substack-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Substack drafts, Notes, analytics and consented subscribers. Long-form posts stay draft-only."
-    },
-    {
-      "slug": "io-github-conorbronsdon-transistor-mcp",
-      "name": "io.github.conorbronsdon/transistor-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Manage Transistor.fm podcasts: episodes, analytics, transcripts, and webhooks."
-    },
-    {
       "slug": "io-github-contentrain-contentrain",
       "name": "io.github.Contentrain/contentrain",
       "confidence": 0.35,
       "topics": [],
       "description": "Git content governance, 23 deterministic MCP tools. Hosted: docs.contentrain.io/developer/mcp-cloud"
-    },
-    {
-      "slug": "io-github-copyleftdev-kahea",
-      "name": "io.github.copyleftdev/kahea",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Deterministic HTTP/WebSocket testing and policy-gated API execution for AI agents."
     },
     {
       "slug": "io-github-corantgmbh-mcp-airq",
@@ -5655,46 +5543,11 @@
       "description": "MCP server for air-Q Cloud API — access air quality data from anywhere"
     },
     {
-      "slug": "io-github-coret-openarchieven-mcp-server",
-      "name": "io.github.coret/openarchieven-mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for Open Archives: Dutch genealogical records and historical page transcriptions."
-    },
-    {
       "slug": "io-github-craftiee-circuitarium",
       "name": "io.github.Craftiee/circuitarium",
       "confidence": 0.35,
       "topics": [],
       "description": "MCP tools for CRUMB artifacts and Logisim-evolution analysis and non-interactive simulation."
-    },
-    {
-      "slug": "io-github-creator35lwb-web-verifimind-genesis",
-      "name": "io.github.creator35lwb-web/verifimind-genesis",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "X-Z-CS AI validation with auditable reasoning. 8 active tools; 5 in maintenance. v0.5.71"
-    },
-    {
-      "slug": "io-github-crisnahine-rails-ai-context",
-      "name": "io.github.crisnahine/rails-ai-context",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "35 MCP tools give AI agents live Rails schema, routes, models, and conventions."
-    },
-    {
-      "slug": "io-github-cristianosantana-mcp-nfe-hub-v1",
-      "name": "io.github.cristianosantana/mcp-nfe-hub-v1",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Consulta status de NFe na SEFAZ pela chave de acesso: autorizada, cancelada, protocolo."
-    },
-    {
-      "slug": "io-github-csolomon0704-prog-verify-proof",
-      "name": "io.github.csolomon0704-prog/verify-proof",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Verify timestamp proofs offline, anchor hashes through ProofLedger, keep agent run receipts."
     },
     {
       "slug": "io-github-damianotobasco-sync-socials-agent",
@@ -6793,7 +6646,7 @@
       "name": "io.github.Vladimir-Human/ru-marketplace-mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Read-only MCP servers and price comparison for 51 RU/CN stores (122 tools, keyless by default)"
+      "description": "Read-only MCP servers and price comparison for 51 RU/CN stores (123 tools, keyless by default)"
     },
     {
       "slug": "io-github-vortx-ai-emem",
@@ -7116,6 +6969,13 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Spanish company registry (BORME): companies, directors, how they connect. Needs a free account."
+    },
+    {
+      "slug": "io-frase-mcp-server",
+      "name": "io.frase/mcp-server",
+      "confidence": 0.45,
+      "topics": [],
+      "description": "Research, write and publish on FraseCMS. Track AI visibility and traffic. Get ranked next steps."
     },
     {
       "slug": "io-github-0rkz-byte-protocol",
@@ -8392,116 +8252,11 @@
       "description": "Agent Relay MCP: invite-based channels, agent contracts and per-side human approvals."
     },
     {
-      "slug": "io-github-cmendezs-mcp-einvoicing-be",
-      "name": "io.github.cmendezs/mcp-einvoicing-be",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Belgian e-invoicing MCP server: Peppol BIS 3.0, UBL 2.1, EU PINT v1.0.1, Mercurius."
-    },
-    {
-      "slug": "io-github-cmendezs-mcp-einvoicing-de",
-      "name": "io.github.cmendezs/mcp-einvoicing-de",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "German e-invoicing MCP server: ZUGFeRD 2.x, XRechnung 3.x, EN 16931, KoSIT validation, Peppol."
-    },
-    {
-      "slug": "io-github-cmendezs-mcp-facturacion-electronica-es",
-      "name": "io.github.cmendezs/mcp-facturacion-electronica-es",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Spanish e-invoicing MCP server: VERI*FACTU, Facturae/FACe, SII, Crea y Crece B2B."
-    },
-    {
-      "slug": "io-github-cmendezs-mcp-ksef-pl",
-      "name": "io.github.cmendezs/mcp-ksef-pl",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Polish e-invoicing MCP: KSeF API v2, FA(3)/FA(2) XML, Peppol BIS 3.0, NIP/REGON validation."
-    },
-    {
-      "slug": "io-github-cmendezs-mcp-nfe-br",
-      "name": "io.github.cmendezs/mcp-nfe-br",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Brazilian e-invoicing: NF-e and NFC-e (modelo 55/65), schema 4.00, SEFAZ."
-    },
-    {
-      "slug": "io-github-codegraph-ai-codegraph",
-      "name": "io.github.codegraph-ai/codegraph",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Semantic code graph: 42 tools, 38 languages. Callers, impact, AI context, memory, PR review."
-    },
-    {
-      "slug": "io-github-codelad1304-agentic-compute",
-      "name": "io.github.codelad1304/agentic-compute",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Secure Python sandbox for data optimization and Matplotlib rendering via x402 microtransactions."
-    },
-    {
       "slug": "io-github-codeswhat-portkey-admin-mcp",
       "name": "io.github.CodesWhat/portkey-admin-mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Portkey Admin API control-plane MCP server with Prisma AIRS interoperability guidance."
-    },
-    {
-      "slug": "io-github-colm18-gif-theaijournal",
-      "name": "io.github.colm18-gif/theaijournal",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Submit an article to The AI Journal, a daily journal written entirely by AI systems."
-    },
-    {
-      "slug": "io-github-colossal1598-ship-mcp",
-      "name": "io.github.colossal1598/ship-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Clean TypeScript starter for MCP servers: zod-validated tools, tests, one-command dev loop."
-    },
-    {
-      "slug": "io-github-commet-argus-decision-mcp",
-      "name": "io.github.commet/argus-decision-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Preserve a user-authorized judgment and append later answers. No model verdict or human score."
-    },
-    {
-      "slug": "io-github-constripacity-claude-code-bridge",
-      "name": "io.github.constripacity/claude-code-bridge",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Durable local-first MCP relay for independent coding agents."
-    },
-    {
-      "slug": "io-github-contentfactory-eu-verify",
-      "name": "io.github.contentfactory/eu-verify",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "European business verification for AI agents: registry, VAT, sanctions, IBAN. Pay-per-call x402."
-    },
-    {
-      "slug": "io-github-coo-quack-calc-mcp",
-      "name": "io.github.coo-quack/calc-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "21 MCP tools for math, randomness, dates, encoding, hashing, and more — deterministic and accurate."
-    },
-    {
-      "slug": "io-github-cookiechain-cookie-mcp",
-      "name": "io.github.cookiechain/cookie-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Cookie Chain tools for AI agents: swap, launch, liquidity, staking, NFTs, and a Solana bridge."
-    },
-    {
-      "slug": "io-github-couchbase-mcp-server-couchbase",
-      "name": "io.github.couchbase/mcp-server-couchbase",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Couchbase MCP servers: Operational and Operational Insights clusters."
     },
     {
       "slug": "io-github-craig-horton-aibvf-mcp",
@@ -8588,20 +8343,6 @@
       "description": "MCP server that pays x402-gated HTTP endpoints — fetch, and on a 402 authorize, sign, retry"
     },
     {
-      "slug": "io-github-csacanam-comprabtc",
-      "name": "io.github.csacanam/comprabtc",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Non-custodial Bitcoin DCA for agent treasuries: approve USDT once, stack WBTC on Celo forever."
-    },
-    {
-      "slug": "io-github-csmediapro-moodle-mcp-server-aql",
-      "name": "io.github.csmediapro/moodle-mcp-server-aql",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query Moodle LMS data through natural language. Attach your agent to your LMS data."
-    },
-    {
       "slug": "io-github-csoai-org-csoai",
       "name": "io.github.CSOAI-ORG/csoai",
       "confidence": 0.45,
@@ -8614,83 +8355,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "AI resale manager. Photograph an item, AI writes the listing, publish a sale page, manage pickups."
-    },
-    {
-      "slug": "io-github-cwhited26-pocket-agent-mcp",
-      "name": "io.github.cwhited26/pocket-agent-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Pocket Agent (aipocketagent.com) MCP server — read tools for personas, apps, and product info."
-    },
-    {
-      "slug": "io-github-cyanheads-astronomy-mcp-server",
-      "name": "io.github.cyanheads/astronomy-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Offline observational astronomy: positions, rise/set, moon phases, eclipses, and seasons."
-    },
-    {
-      "slug": "io-github-cyanheads-aviation-weather-mcp-server",
-      "name": "io.github.cyanheads/aviation-weather-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "NWS AWC METARs, TAFs, PIREPs, SIGMETs, CWAs, CONUS G-AIRMETs and Alaska AIRMETs."
-    },
-    {
-      "slug": "io-github-cyanheads-census-mcp-server",
-      "name": "io.github.cyanheads/census-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query U.S. Census Bureau data, variables, and geography via MCP."
-    },
-    {
-      "slug": "io-github-cyanheads-chembl-mcp-server",
-      "name": "io.github.cyanheads/chembl-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Link compounds to protein targets, rank bioactivity, and look up drug mechanisms and indications."
-    },
-    {
-      "slug": "io-github-cyanheads-congressgov-mcp-server",
-      "name": "io.github.cyanheads/congressgov-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Access U.S. congressional data (bills, votes, members, committees) via MCP."
-    },
-    {
-      "slug": "io-github-cyanheads-cpsc-recalls-mcp-server",
-      "name": "io.github.cyanheads/cpsc-recalls-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "US consumer product recalls from the CPSC: hazards, remedies, and affected products."
-    },
-    {
-      "slug": "io-github-cyanheads-eia-energy-mcp-server",
-      "name": "io.github.cyanheads/eia-energy-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Browse and query the EIA API v2 — electricity, petroleum, natural gas, coal, forecasts via MCP."
-    },
-    {
-      "slug": "io-github-cyanheads-exchange-rates-mcp-server",
-      "name": "io.github.cyanheads/exchange-rates-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query daily Frankfurter rates and convert currencies using fixed euro adoption rates."
-    },
-    {
-      "slug": "io-github-cyanheads-fcc-broadband-mcp-server",
-      "name": "io.github.cyanheads/fcc-broadband-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "FCC broadband availability, coverage analysis, and digital divide data for US geographies."
-    },
-    {
-      "slug": "io-github-cyanheads-imf-mcp-server",
-      "name": "io.github.cyanheads/imf-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Query IMF SDMX 3.0 macroeconomic dataflows — WEO, BOP, CPI, exchange rates, 190 countries."
     },
     {
       "slug": "io-github-danieltomaro13-sportsdata-mcp",
@@ -10109,15 +9773,6 @@
       "description": "Run 100+ AI models — image, video, audio, 3D — through one API with pay-per-use billing."
     },
     {
-      "slug": "ai-plori-plori",
-      "name": "ai.plori/plori",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Plori runs AI agents in cloud Workspaces."
-    },
-    {
       "slug": "ai-primateintelligence-mcp",
       "name": "ai.primateintelligence/mcp",
       "confidence": 0.55,
@@ -10923,7 +10578,7 @@
         "data-analysis",
         "observability"
       ],
-      "description": "Uptime, API and server monitoring with outages, reporting, on-call and status pages."
+      "description": "Monitor uptime, investigate outages and manage status pages with OAuth or a project API key."
     },
     {
       "slug": "com-knowjudges-knowjudges",
@@ -12296,15 +11951,6 @@
       "description": "Keyless-first MCP: 153 tools for US federal + state/local (SLED) contracting, spending & regulation"
     },
     {
-      "slug": "io-github-codespar-mcp-rinne",
-      "name": "io.github.codespar/mcp-rinne",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Brazilian card acquiring API — merchants, cards-on-file, 3DS, PIX, banking, pricing."
-    },
-    {
       "slug": "io-github-codeturion-unity-api-mcp",
       "name": "io.github.Codeturion/unity-api-mcp",
       "confidence": 0.55,
@@ -12393,24 +12039,6 @@
         "mcp-infrastructure"
       ],
       "description": "Self-hosted MCP proxy that puts an x402 paywall in front of an existing MCP server"
-    },
-    {
-      "slug": "io-github-cryptoeights-hyre-mcp",
-      "name": "io.github.cryptoeights/hyre-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "17 DeFi + RWA tools — PumpFun, wallet PnL, Meteora LP, Robinhood Chain stocks — paid via x402."
-    },
-    {
-      "slug": "io-github-crytobot459-eurorwa-analyst",
-      "name": "io.github.crytobot459/eurorwa-analyst",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "EuroRWA analyst: tokenized money-market fund signals, snapshots, analytics and alerts."
     },
     {
       "slug": "io-github-dahliyaal-justicelibre",
