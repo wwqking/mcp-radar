@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-17T02:04:45.229Z",
-  "total": 2476,
+  "generatedAt": "2026-12-18T01:15:07.853Z",
+  "total": 2432,
   "summary": {
-    "needsReview": 1571,
-    "needsReviewRatePct": 63.4,
-    "uncategorized": 1178,
+    "needsReview": 1540,
+    "needsReviewRatePct": 63.3,
+    "uncategorized": 1157,
     "uncategorizedRatePct": 47.6,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 23.2
+    "largestCategoryRatePct": 22.9
   },
   "alerts": [
     "待归类占比 47.6%，超过 5% 审核线",
-    "低置信度/待审核占比 63.4%，超过 10%"
+    "低置信度/待审核占比 63.3%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1178,
-    "dev": 574,
-    "search": 367,
-    "files": 123,
-    "ai": 112,
-    "comms": 94,
-    "database": 93,
+    "misc": 1157,
+    "dev": 556,
+    "search": 361,
+    "files": 118,
+    "ai": 111,
+    "comms": 92,
+    "database": 91,
     "commerce": 87,
-    "browser": 61,
     "cloud": 61,
+    "browser": 60,
     "marketing": 58
   },
   "topicCounts": {
-    "design-media": 143,
+    "design-media": 141,
     "automation": 99,
-    "finance": 92,
-    "observability": 56,
-    "mcp-infrastructure": 40,
+    "finance": 91,
+    "observability": 55,
+    "mcp-infrastructure": 39,
     "legal": 32,
     "visualization": 24,
-    "game-development": 17,
-    "data-analysis": 15,
+    "game-development": 16,
+    "data-analysis": 14,
     "science-health": 13,
     "security": 10,
     "iot-robotics": 9
@@ -43,7 +43,7 @@
   "emergingTerms": [
     {
       "term": "free",
-      "count": 58
+      "count": 57
     },
     {
       "term": "memory",
@@ -55,7 +55,7 @@
     },
     {
       "term": "manage",
-      "count": 48
+      "count": 47
     },
     {
       "term": "code",
@@ -66,32 +66,32 @@
       "count": 38
     },
     {
-      "term": "local",
-      "count": 37
-    },
-    {
       "term": "create",
       "count": 36
     },
     {
-      "term": "read-only",
-      "count": 35
+      "term": "local",
+      "count": 36
     },
     {
-      "term": "over",
+      "term": "read-only",
       "count": 34
     },
     {
       "term": "audit",
-      "count": 33
+      "count": 32
+    },
+    {
+      "term": "over",
+      "count": 32
     },
     {
       "term": "read",
-      "count": 33
+      "count": 32
     },
     {
       "term": "x402",
-      "count": 32
+      "count": 30
     },
     {
       "term": "across",
@@ -103,10 +103,6 @@
     },
     {
       "term": "company",
-      "count": 26
-    },
-    {
-      "term": "public",
       "count": 26
     },
     {
@@ -122,10 +118,6 @@
       "count": 25
     },
     {
-      "term": "evidence",
-      "count": 25
-    },
-    {
       "term": "find",
       "count": 25
     },
@@ -134,15 +126,11 @@
       "count": 25
     },
     {
+      "term": "public",
+      "count": 25
+    },
+    {
       "term": "query",
-      "count": 25
-    },
-    {
-      "term": "verify",
-      "count": 25
-    },
-    {
-      "term": "checks",
       "count": 24
     },
     {
@@ -156,6 +144,14 @@
     {
       "term": "mambabuilt",
       "count": 23
+    },
+    {
+      "term": "verify",
+      "count": 23
+    },
+    {
+      "term": "checks",
+      "count": 22
     },
     {
       "term": "publish",
@@ -174,7 +170,7 @@
       "count": 21
     },
     {
-      "term": "build",
+      "term": "evidence",
       "count": 21
     },
     {
@@ -182,15 +178,7 @@
       "count": 21
     },
     {
-      "term": "research",
-      "count": 21
-    },
-    {
       "term": "security",
-      "count": 21
-    },
-    {
-      "term": "signed",
       "count": 21
     },
     {
@@ -198,19 +186,23 @@
       "count": 20
     },
     {
+      "term": "build",
+      "count": 20
+    },
+    {
       "term": "governed",
       "count": 20
     },
     {
-      "term": "analytics",
-      "count": 19
+      "term": "research",
+      "count": 20
+    },
+    {
+      "term": "signed",
+      "count": 20
     },
     {
       "term": "review",
-      "count": 19
-    },
-    {
-      "term": "usdc",
       "count": 19
     },
     {
@@ -226,11 +218,19 @@
       "count": 18
     },
     {
+      "term": "analytics",
+      "count": 18
+    },
+    {
       "term": "files",
       "count": 18
     },
     {
       "term": "management",
+      "count": 18
+    },
+    {
+      "term": "usdc",
       "count": 18
     },
     {
@@ -5004,48 +5004,6 @@
       "description": "Local-first project memory with legacy MCP and 2026 discovery compatibility."
     },
     {
-      "slug": "io-github-awesomemotive-pushengage-mcp",
-      "name": "io.github.awesomemotive/pushengage-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Send push notifications, build audiences, and view campaign analytics from PushEngage."
-    },
-    {
-      "slug": "io-github-aydincan-turk-hukuku-ictihat-mcp",
-      "name": "io.github.aydincan/turk-hukuku-ictihat-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Türk yargı kararlarını (Yargıtay, Danıştay, AYM) resmî kaynaklardan yapay zekâya açan MCP sunucusu."
-    },
-    {
-      "slug": "io-github-aydincan-turk-hukuku-mevzuat-mcp",
-      "name": "io.github.aydincan/turk-hukuku-mevzuat-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Türk mevzuatının resmî güncel metnini (mevzuat.gov.tr) yapay zekâya açan MCP sunucusu."
-    },
-    {
-      "slug": "io-github-baalimago-slivingdoc",
-      "name": "io.github.baalimago/slivingdoc",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Durable context for agents and people: shared notes with Git-style merges, no silent overwrites."
-    },
-    {
-      "slug": "io-github-bailinghub-bailinghub-governance",
-      "name": "io.github.bailinghub/bailinghub-governance",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Let AI agents query and operate business systems with authorization, approval and audit trails."
-    },
-    {
-      "slug": "io-github-bardesss-arr-mcp",
-      "name": "io.github.bardesss/arr-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "One server, 44 tools, the whole media stack: *arrs, Jellyfin, Plex, Seerr, Cleanuparr, downloaders"
-    },
-    {
       "slug": "io-github-barglabs-cejel",
       "name": "io.github.BargLabs/cejel",
       "confidence": 0.35,
@@ -5065,90 +5023,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "MCP server for VRChat friends, worlds, groups, events, notifications, and VRCX history."
-    },
-    {
-      "slug": "io-github-beepboop2025-data-breach-detector",
-      "name": "io.github.beepboop2025/data-breach-detector",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read-only breach intel, full history 2007-today: reports THAT an org was breached, never the data."
-    },
-    {
-      "slug": "io-github-beepboop2025-narcoscope",
-      "name": "io.github.beepboop2025/narcoscope",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read bounded illicit-economy evidence with provenance, privacy, availability, and federation intact."
-    },
-    {
-      "slug": "io-github-beepboop2025-noisefloor",
-      "name": "io.github.beepboop2025/noisefloor",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Offline market diagnostics, news repetition, data coverage and statistical checks for AI agents."
-    },
-    {
-      "slug": "io-github-beepboop2025-palimpsest",
-      "name": "io.github.beepboop2025/palimpsest",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Rights-aware censorship, China-economic status, and tamper-evident AI evaluation tools."
-    },
-    {
-      "slug": "io-github-beepboop2025-seiche",
-      "name": "io.github.beepboop2025/seiche",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Money, FX, capital-market and metadata-only China macro evidence with source clocks and limits."
-    },
-    {
-      "slug": "io-github-beepboop2025-undertow",
-      "name": "io.github.beepboop2025/undertow",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Dated exit evidence, depth, tiers and gold cash scenarios. No executable quotes or trade authority."
-    },
-    {
-      "slug": "io-github-bekirdag-pigeonpost",
-      "name": "io.github.bekirdag/pigeonpost",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Private asynchronous Pigeonpost messaging for AI agents over local MCP stdio."
-    },
-    {
-      "slug": "io-github-benkaiser-mob",
-      "name": "io.github.benkaiser/mob",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "An AI-first personal CRM you run in natural language: contacts, reminders, notes, and more."
-    },
-    {
-      "slug": "io-github-benkaiser-mob-demo",
-      "name": "io.github.benkaiser/mob-demo",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Ephemeral no-signup demo of Mob, an AI-first personal CRM you run in natural language."
-    },
-    {
-      "slug": "io-github-benseverndev-oss-goldencheck",
-      "name": "io.github.benseverndev-oss/goldencheck",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Auto-discover validation rules from data — scan, profile, health-score. No rules to write."
-    },
-    {
-      "slug": "io-github-benseverndev-oss-goldenpipe",
-      "name": "io.github.benseverndev-oss/goldenpipe",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "One command to validate, transform, and deduplicate — chain GoldenCheck + Flow + Match."
-    },
-    {
-      "slug": "io-github-benseverndev-oss-infermap",
-      "name": "io.github.benseverndev-oss/infermap",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Map messy columns to a known schema — 7 scorers, domain dictionaries, F1 0.84. Zero config."
     },
     {
       "slug": "io-github-bevel-software-hexis",
@@ -7272,60 +7146,11 @@
       "description": "Contextual blast-radius scoring for shell commands an AI agent is about to run"
     },
     {
-      "slug": "io-github-aybeeare-water-conditions",
-      "name": "io.github.aybeeare/water-conditions",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Real-time water temperature and tides for 8,000+ locations, by name or lat/long coordinates."
-    },
-    {
-      "slug": "io-github-b1ff-atlassian-dc-mcp-confluence",
-      "name": "io.github.b1ff/atlassian-dc-mcp-confluence",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Atlassian Confluence Data Center - access and manage content"
-    },
-    {
       "slug": "io-github-bayway-janusmcp",
       "name": "io.github.Bayway/janusmcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Multi-account tool broker for AI agents — CLI and MCP."
-    },
-    {
-      "slug": "io-github-beepboop2025-groundcheck",
-      "name": "io.github.beepboop2025/groundcheck",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Verify claims, resolve FIGI identity, extract claims, and sign x402 delivery receipts over MCP."
-    },
-    {
-      "slug": "io-github-beepboop2025-liquilens",
-      "name": "io.github.beepboop2025/liquilens",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Free bank-filing and counterparty research; cited evidence limits; the public MCP is open to all."
-    },
-    {
-      "slug": "io-github-beepboop2025-lucent",
-      "name": "io.github.beepboop2025/lucent",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Call-scoped Clear Signing presentation checks for EVM signing agents."
-    },
-    {
-      "slug": "io-github-beepboop2025-umbra-proof",
-      "name": "io.github.beepboop2025/umbra-proof",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Verify Umbra bridge accountability proofs (signed receipts, checkpoints, Merkle inclusion)."
-    },
-    {
-      "slug": "io-github-benji7891-macro-pulse-x402",
-      "name": "io.github.benji7891/macro-pulse-x402",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Country economic momentum score (GDP, inflation, unemployment) via x402 USDC micropayments."
     },
     {
       "slug": "io-github-blackboxengineering-agent-envelope-mcp",
@@ -10836,61 +10661,6 @@
         "design-media"
       ],
       "description": "Drive terminal coding agents by voice, with receipts that never claim more than they proved."
-    },
-    {
-      "slug": "io-github-ayush-s-tomar-portfolio-mcp-server",
-      "name": "io.github.ayush-s-tomar/portfolio-mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure"
-      ],
-      "description": "Ask any MCP client what Ayush Singh Tomar has built: projects, stacks, and a resume summary."
-    },
-    {
-      "slug": "io-github-beckettlab-beckett-godot-mcp",
-      "name": "io.github.beckettlab/beckett-godot-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "MCP server embedded in the Godot 4 editor; drive Godot with AI, zero sidecar."
-    },
-    {
-      "slug": "io-github-beejmaxx-polymarket-mcp",
-      "name": "io.github.beejmaxx/polymarket-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Polymarket market data, live CLOB books, replay, simulation, and opt-in trading in Rust."
-    },
-    {
-      "slug": "io-github-beeswaxpat-chronoverify",
-      "name": "io.github.beeswaxpat/chronoverify",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Verify a photo's capture time and provenance: C2PA validation, EXIF/XMP, and pixel forensics."
-    },
-    {
-      "slug": "io-github-beeswaxpat-ffmpeg-render-pro",
-      "name": "io.github.beeswaxpat/ffmpeg-render-pro",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Parallel FFmpeg tools: timelapses, sequences, loops, audio mix, grading, GPU and frame rendering."
-    },
-    {
-      "slug": "io-github-benseverndev-oss-goldenanalysis",
-      "name": "io.github.benseverndev-oss/goldenanalysis",
-      "confidence": 0.55,
-      "topics": [
-        "data-analysis",
-        "observability"
-      ],
-      "description": "Read-only cross-cutting analysis, metrics, and reporting across the Golden Suite."
     },
     {
       "slug": "io-github-bigredcloud-red-mcp-server",
