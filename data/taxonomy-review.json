@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-18T01:15:07.853Z",
-  "total": 2432,
+  "generatedAt": "2026-12-19T01:03:29.409Z",
+  "total": 2378,
   "summary": {
-    "needsReview": 1540,
+    "needsReview": 1506,
     "needsReviewRatePct": 63.3,
-    "uncategorized": 1157,
-    "uncategorizedRatePct": 47.6,
+    "uncategorized": 1139,
+    "uncategorizedRatePct": 47.9,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 22.9
+    "largestCategoryRatePct": 22.3
   },
   "alerts": [
-    "待归类占比 47.6%，超过 5% 审核线",
+    "待归类占比 47.9%，超过 5% 审核线",
     "低置信度/待审核占比 63.3%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1157,
-    "dev": 556,
-    "search": 361,
-    "files": 118,
-    "ai": 111,
-    "comms": 92,
-    "database": 91,
+    "misc": 1139,
+    "dev": 531,
+    "search": 349,
+    "files": 117,
+    "ai": 110,
+    "comms": 90,
+    "database": 88,
     "commerce": 87,
+    "browser": 61,
     "cloud": 61,
-    "browser": 60,
-    "marketing": 58
+    "marketing": 55
   },
   "topicCounts": {
-    "design-media": 141,
-    "automation": 99,
-    "finance": 91,
-    "observability": 55,
-    "mcp-infrastructure": 39,
+    "design-media": 139,
+    "automation": 93,
+    "finance": 89,
+    "observability": 54,
+    "mcp-infrastructure": 37,
     "legal": 32,
-    "visualization": 24,
+    "visualization": 23,
     "game-development": 16,
     "data-analysis": 14,
     "science-health": 13,
@@ -43,19 +43,19 @@
   "emergingTerms": [
     {
       "term": "free",
-      "count": 57
+      "count": 56
     },
     {
       "term": "memory",
-      "count": 55
+      "count": 53
     },
     {
       "term": "coding",
-      "count": 50
+      "count": 48
     },
     {
       "term": "manage",
-      "count": 47
+      "count": 45
     },
     {
       "term": "code",
@@ -63,7 +63,7 @@
     },
     {
       "term": "live",
-      "count": 38
+      "count": 37
     },
     {
       "term": "create",
@@ -71,14 +71,6 @@
     },
     {
       "term": "local",
-      "count": 36
-    },
-    {
-      "term": "read-only",
-      "count": 34
-    },
-    {
-      "term": "audit",
       "count": 32
     },
     {
@@ -88,6 +80,14 @@
     {
       "term": "read",
       "count": 32
+    },
+    {
+      "term": "read-only",
+      "count": 32
+    },
+    {
+      "term": "audit",
+      "count": 31
     },
     {
       "term": "x402",
@@ -106,14 +106,6 @@
       "count": 26
     },
     {
-      "term": "real",
-      "count": 26
-    },
-    {
-      "term": "work",
-      "count": 26
-    },
-    {
       "term": "every",
       "count": 25
     },
@@ -122,12 +114,20 @@
       "count": 25
     },
     {
-      "term": "plus",
+      "term": "public",
       "count": 25
     },
     {
-      "term": "public",
+      "term": "real",
       "count": 25
+    },
+    {
+      "term": "work",
+      "count": 25
+    },
+    {
+      "term": "plus",
+      "count": 24
     },
     {
       "term": "query",
@@ -138,19 +138,15 @@
       "count": 23
     },
     {
-      "term": "local-first",
-      "count": 23
-    },
-    {
       "term": "mambabuilt",
       "count": 23
     },
     {
-      "term": "verify",
-      "count": 23
+      "term": "checks",
+      "count": 22
     },
     {
-      "term": "checks",
+      "term": "local-first",
       "count": 22
     },
     {
@@ -166,20 +162,16 @@
       "count": 21
     },
     {
-      "term": "analysis",
-      "count": 21
-    },
-    {
-      "term": "evidence",
-      "count": 21
-    },
-    {
       "term": "intelligence",
       "count": 21
     },
     {
-      "term": "security",
+      "term": "verify",
       "count": 21
+    },
+    {
+      "term": "analysis",
+      "count": 20
     },
     {
       "term": "apis",
@@ -190,7 +182,7 @@
       "count": 20
     },
     {
-      "term": "governed",
+      "term": "evidence",
       "count": 20
     },
     {
@@ -198,19 +190,23 @@
       "count": 20
     },
     {
-      "term": "signed",
-      "count": 20
+      "term": "governed",
+      "count": 19
     },
     {
       "term": "review",
       "count": 19
     },
     {
-      "term": "verified",
+      "term": "security",
       "count": 19
     },
     {
-      "term": "what",
+      "term": "signed",
+      "count": 19
+    },
+    {
+      "term": "verified",
       "count": 19
     },
     {
@@ -234,11 +230,15 @@
       "count": 18
     },
     {
+      "term": "what",
+      "count": 18
+    },
+    {
       "term": "assistant",
       "count": 17
     },
     {
-      "term": "deterministic",
+      "term": "persistent",
       "count": 17
     }
   ],
@@ -4885,109 +4885,11 @@
       "description": "301 real-time data wires. Paid per call via x402, no API key, no free tier."
     },
     {
-      "slug": "io-github-arc-mcp-arc-1",
-      "name": "io.github.arc-mcp/arc-1",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for SAP ABAP systems"
-    },
-    {
       "slug": "io-github-arthurzxy-vivado-mcp-native",
       "name": "io.github.Arthurzxy/vivado-mcp-native",
       "confidence": 0.35,
       "topics": [],
       "description": "Native MCP server for controlling AMD/Xilinx Vivado on Windows and Linux via persistent Tcl."
-    },
-    {
-      "slug": "io-github-aryawidjaja-marrow",
-      "name": "io.github.aryawidjaja/marrow",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Shared memory for parallel AI coding agents. Local, free, with rooms and file claims."
-    },
-    {
-      "slug": "io-github-asafichaki-renology-cost-data",
-      "name": "io.github.asafichaki/renology-cost-data",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read-only 2026 city renovation cost ranges with sources, limitations, and citation guidance."
-    },
-    {
-      "slug": "io-github-asdecided-core",
-      "name": "io.github.asdecided/core",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read-only access to deterministic engineering decisions stored in a local repository."
-    },
-    {
-      "slug": "io-github-askads-mcp-vk-ads",
-      "name": "io.github.askads/mcp-vk-ads",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for VK Ads (VK Реклама) API: manage ad plans, ad groups, banners, and statistics."
-    },
-    {
-      "slug": "io-github-askads-mcp-yandex-direct",
-      "name": "io.github.askads/mcp-yandex-direct",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for Yandex Direct API v5: manage PPC campaigns, ads, keywords, and statistics."
-    },
-    {
-      "slug": "io-github-askads-mcp-yandex-metrica",
-      "name": "io.github.askads/mcp-yandex-metrica",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for Yandex Metrica API: list counters, goals and pull web-analytics statistics."
-    },
-    {
-      "slug": "io-github-askads-mcp-yandex-wordstat",
-      "name": "io.github.askads/mcp-yandex-wordstat",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for Yandex Wordstat API: top & related queries, demand dynamics and regions."
-    },
-    {
-      "slug": "io-github-asqi-carter-ftx-mcp",
-      "name": "io.github.asqi-carter/ftx-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for FactoryTalk Optix: author, preview, and verify Studio changes via the emulator."
-    },
-    {
-      "slug": "io-github-astandrik-local-ydb-mcp",
-      "name": "io.github.astandrik/local-ydb-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Operate local-ydb deployments through local or SSH-backed MCP tools."
-    },
-    {
-      "slug": "io-github-attestari-attestari",
-      "name": "io.github.attestari/attestari",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Auditable memory for AI agents: provable deletion, tamper-evident audit, time-travel recall."
-    },
-    {
-      "slug": "io-github-attestifyagent-attestify-mcp",
-      "name": "io.github.attestifyagent/attestify-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP stdio server for Attestify OS — governed agent execution and Attestify Trust signed evidence."
-    },
-    {
-      "slug": "io-github-aurumflux20-effectfence",
-      "name": "io.github.aurumflux20/effectfence",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Stops agents double-firing side effects: 1,000 racing duplicates, exactly one execution."
-    },
-    {
-      "slug": "io-github-aurumflux20-once-kernel",
-      "name": "io.github.aurumflux20/once-kernel",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Run a side effect exactly once under retries, redelivery, and concurrent workers."
     },
     {
       "slug": "io-github-automationsquados-mcp-samsara",
@@ -6065,7 +5967,7 @@
       "name": "io.github.SoapyRED/freightutils",
       "confidence": 0.35,
       "topics": [],
-      "description": "Neutral freight reference + validation layer for AI agents: ADR, HS, UN/LOCODE, freight math"
+      "description": "Neutral freight reference layer for AI agents: ADR, HS, customs duty, tariff, ICS2, UN/LOCODE, math"
     },
     {
       "slug": "io-github-socialpranker-agentburn",
@@ -7013,74 +6915,11 @@
       "description": "Compile your own business capabilities from declarative YAML and serve them as MCP tools."
     },
     {
-      "slug": "io-github-arikusi-deepseek",
-      "name": "io.github.arikusi/deepseek",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for DeepSeek AI with chat, reasoning, sessions, function calling, and cost tracking"
-    },
-    {
-      "slug": "io-github-arose26-bank-of-canada-mcp",
-      "name": "io.github.arose26/bank-of-canada-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Bank of Canada economic data: exchange rates, policy rate, CPI, bond yields. No API key."
-    },
-    {
-      "slug": "io-github-arose26-gguf-mcp",
-      "name": "io.github.arose26/gguf-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Inspect local GGUF/safetensors models: quantization, params, VRAM fit — headers only."
-    },
-    {
-      "slug": "io-github-arose26-statcan-mcp",
-      "name": "io.github.arose26/statcan-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Statistics Canada's 8,200+ data tables: CPI, GDP, labour force, housing. No API key."
-    },
-    {
-      "slug": "io-github-artgas1-xmlriver-mcp",
-      "name": "io.github.artgas1/xmlriver-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Google/Yandex SERP parsing and Yandex Wordstat keyword frequency via XMLRiver XML API"
-    },
-    {
-      "slug": "io-github-arthurpanhku-dvalincode",
-      "name": "io.github.arthurpanhku/dvalincode",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Deterministic security scanning, no model or API key, plus offline-verifiable proof a fix worked."
-    },
-    {
       "slug": "io-github-arturlys-listonic-mcp",
       "name": "io.github.ArturLys/listonic-mcp",
       "confidence": 0.45,
       "topics": [],
       "description": "Let your AI manage your real grocery list — unofficial Listonic MCP server"
-    },
-    {
-      "slug": "io-github-arturogarrido-claudinho",
-      "name": "io.github.arturogarrido/claudinho",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Live football scores and fixtures for 16 supported competitions. Unofficial fan project."
-    },
-    {
-      "slug": "io-github-aryamthecodebreaker-fixmap",
-      "name": "io.github.aryamthecodebreaker/fixmap",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Deterministic local-first context and impact maps for coding agents from tasks, issues, and diffs."
-    },
-    {
-      "slug": "io-github-aryanspv-har-forensics-mcp",
-      "name": "io.github.aryanspv/har-forensics-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Tells you what leaked in a .har capture, who's on the page, and what to strip. No network calls."
     },
     {
       "slug": "io-github-ashmet-vibemap-mcp",
@@ -7104,20 +6943,6 @@
       "description": "Local-first version control for AI work. Savepoint and resume your project state across chats."
     },
     {
-      "slug": "io-github-asokore-statcite",
-      "name": "io.github.asokore/statcite",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Cited economic statistics: World Bank, IMF, BIS, ECB, Caribbean central banks. Verify any figure."
-    },
-    {
-      "slug": "io-github-asselwan-twothumbs",
-      "name": "io.github.asselwan/twothumbs",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Verifies AI agent work end to end: real artifacts and outcomes checked, not self-reported success."
-    },
-    {
       "slug": "io-github-astrix-labs-genesys-memory",
       "name": "io.github.Astrix-Labs/genesys-memory",
       "confidence": 0.45,
@@ -7130,13 +6955,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Entity-level code intelligence: semantic diff, impact analysis, blame, and context for AI agents"
-    },
-    {
-      "slug": "io-github-atef-ataya-depwire",
-      "name": "io.github.atef-ataya/depwire",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Dependency graph + 24 MCP tools. Impact analysis, simulation, security, agent coordination"
     },
     {
       "slug": "io-github-atharva-jayappa-blast-scope",
@@ -10579,79 +10397,6 @@
         "finance"
       ],
       "description": "CLI + MCP server for SEC 13F institutional holdings, insider trading, and smart money convergence."
-    },
-    {
-      "slug": "io-github-arcadia-finance-mcp-server",
-      "name": "io.github.arcadia-finance/mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Concentrated liquidity on Uniswap/Aero (rebalance, compound, leverage) or single-sided lending."
-    },
-    {
-      "slug": "io-github-arose26-make-audit-mcp",
-      "name": "io.github.arose26/make-audit-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Audit Make.com blueprints before importing: hardcoded secrets, dangling refs, risky settings."
-    },
-    {
-      "slug": "io-github-arose26-zapier-dev-mcp",
-      "name": "io.github.arose26/zapier-dev-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "For Zapier integration developers: inspect, lint, and validate zapier-platform-cli projects."
-    },
-    {
-      "slug": "io-github-arslan2012-qpost-mcp",
-      "name": "io.github.arslan2012/qpost-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "MCP server for QPost — lets AI agents publish video and image posts to YouTube, TikTok, Instagram."
-    },
-    {
-      "slug": "io-github-artokun-comfyui-mcp",
-      "name": "io.github.artokun/comfyui-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "MCP server + Claude Code plugin for ComfyUI: run workflows, generate images, manage models & VRAM."
-    },
-    {
-      "slug": "io-github-asfbay-bit-opchain-skills",
-      "name": "io.github.asfbay-bit/opchain-skills",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Claude Code / MCP skills for the dev pipeline: discover, spec, design, build, ship, operate."
-    },
-    {
-      "slug": "io-github-askuma-workflow-generator",
-      "name": "io.github.askuma/workflow-generator",
-      "confidence": 0.55,
-      "topics": [
-        "visualization",
-        "automation"
-      ],
-      "description": "Architecture diagram with concurrency capacity and bottleneck estimates from any codebase."
-    },
-    {
-      "slug": "io-github-austin-starks-nexustrade-mcp",
-      "name": "io.github.austin-starks/nexustrade-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Quant research, backtesting, marketplace subscriptions, editable forks, copy trading, and execution."
     },
     {
       "slug": "io-github-aytuncyildizli-yapitalism",
