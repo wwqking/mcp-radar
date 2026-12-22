@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-21T00:57:25.680Z",
-  "total": 2243,
+  "generatedAt": "2026-12-22T03:02:18.875Z",
+  "total": 2197,
   "summary": {
-    "needsReview": 1418,
-    "needsReviewRatePct": 63.2,
-    "uncategorized": 1090,
-    "uncategorizedRatePct": 48.6,
+    "needsReview": 1387,
+    "needsReviewRatePct": 63.1,
+    "uncategorized": 1077,
+    "uncategorizedRatePct": 49,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 21.2
+    "largestCategoryRatePct": 20.6
   },
   "alerts": [
-    "待归类占比 48.6%，超过 5% 审核线",
-    "低置信度/待审核占比 63.2%，超过 10%"
+    "待归类占比 49%，超过 5% 审核线",
+    "低置信度/待审核占比 63.1%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1090,
-    "dev": 475,
-    "search": 334,
-    "files": 113,
-    "ai": 106,
-    "comms": 87,
+    "misc": 1077,
+    "dev": 452,
+    "search": 329,
+    "files": 111,
+    "ai": 103,
     "commerce": 85,
-    "database": 83,
-    "browser": 58,
+    "comms": 84,
+    "database": 81,
     "cloud": 58,
+    "browser": 57,
     "marketing": 44
   },
   "topicCounts": {
-    "design-media": 136,
-    "automation": 88,
+    "design-media": 133,
+    "automation": 87,
     "finance": 85,
     "observability": 54,
-    "mcp-infrastructure": 33,
-    "legal": 32,
+    "mcp-infrastructure": 32,
+    "legal": 31,
     "visualization": 22,
-    "game-development": 16,
+    "game-development": 15,
     "data-analysis": 14,
-    "science-health": 13,
+    "science-health": 12,
     "security": 10,
     "iot-robotics": 9
   },
@@ -47,42 +47,30 @@
     },
     {
       "term": "memory",
-      "count": 50
+      "count": 49
     },
     {
       "term": "coding",
-      "count": 45
+      "count": 43
     },
     {
       "term": "manage",
       "count": 43
     },
     {
-      "term": "code",
-      "count": 36
-    },
-    {
       "term": "live",
       "count": 36
     },
     {
+      "term": "code",
+      "count": 33
+    },
+    {
       "term": "create",
-      "count": 34
+      "count": 33
     },
     {
       "term": "over",
-      "count": 29
-    },
-    {
-      "term": "read",
-      "count": 29
-    },
-    {
-      "term": "read-only",
-      "count": 29
-    },
-    {
-      "term": "x402",
       "count": 29
     },
     {
@@ -90,27 +78,35 @@
       "count": 28
     },
     {
-      "term": "local",
+      "term": "read",
       "count": 28
     },
     {
-      "term": "audit",
+      "term": "x402",
+      "count": 28
+    },
+    {
+      "term": "local",
       "count": 27
     },
     {
-      "term": "company",
-      "count": 25
+      "term": "audit",
+      "count": 26
+    },
+    {
+      "term": "read-only",
+      "count": 26
     },
     {
       "term": "before",
       "count": 24
     },
     {
-      "term": "every",
+      "term": "company",
       "count": 24
     },
     {
-      "term": "plus",
+      "term": "every",
       "count": 24
     },
     {
@@ -123,6 +119,10 @@
     },
     {
       "term": "mambabuilt",
+      "count": 23
+    },
+    {
+      "term": "plus",
       "count": 23
     },
     {
@@ -170,10 +170,6 @@
       "count": 19
     },
     {
-      "term": "analysis",
-      "count": 19
-    },
-    {
       "term": "apis",
       "count": 19
     },
@@ -182,11 +178,11 @@
       "count": 19
     },
     {
-      "term": "local-first",
-      "count": 19
+      "term": "analysis",
+      "count": 18
     },
     {
-      "term": "evidence",
+      "term": "local-first",
       "count": 18
     },
     {
@@ -199,6 +195,10 @@
     },
     {
       "term": "analytics",
+      "count": 17
+    },
+    {
+      "term": "evidence",
       "count": 17
     },
     {
@@ -4367,13 +4367,6 @@
       "description": "MCP server for the Yango Delivery claims B2B API: price checks, delivery claims, courier tracking."
     },
     {
-      "slug": "io-github-a202-protocol-a202-mcp",
-      "name": "io.github.a202-protocol/a202-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Verifiable agreements for agent-led commerce: mandates, obligations, evidence, transaction records."
-    },
-    {
       "slug": "io-github-aah20-agent-action-gate",
       "name": "io.github.AAH20/agent-action-gate",
       "confidence": 0.35,
@@ -5809,62 +5802,6 @@
       "description": "Context sync layer for AI agents. Ensures continuity and eliminates memory drift automatically."
     },
     {
-      "slug": "io-github-vladimir-human-ru-marketplace-mcp",
-      "name": "io.github.Vladimir-Human/ru-marketplace-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read-only MCP servers and price comparison for 51 RU/CN stores (123 tools, keyless by default)"
-    },
-    {
-      "slug": "io-github-vortx-ai-emem",
-      "name": "io.github.Vortx-AI/emem",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Shared, verifiable memory for machines and AI. Encode where data lives; decode with any AI."
-    },
-    {
-      "slug": "io-github-wardenpoint-wardenpoint-mcp",
-      "name": "io.github.WardenPoint/wardenpoint-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Configure on-call alerting from an AI agent: recipients, groups, escalation policies, schedules."
-    },
-    {
-      "slug": "io-github-wolfe-jam-mcp-better",
-      "name": "io.github.Wolfe-Jam/mcp-better",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "A working MCP server in Rust, a textbook for MCP 2026-07-28, and registry entries made plugins."
-    },
-    {
-      "slug": "io-github-xbp-europe-sagemath-mcp",
-      "name": "io.github.XBP-Europe/sagemath-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Stateful SageMath MCP server with 40 tools and a sandboxed Sage session per client."
-    },
-    {
-      "slug": "io-github-xrpl-utilities-mcp",
-      "name": "io.github.XRPL-Utilities/mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "XRPL data tools for AI agents: wallet classifier, signals, RWA tracker, ETF flows. Pay via x402."
-    },
-    {
-      "slug": "io-github-zachdreamz-agent-api-gateway",
-      "name": "io.github.ZachDreamZ/agent-api-gateway",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Extract structured web data (product, article, company) for AI agents via Agent API Gateway"
-    },
-    {
-      "slug": "io-github-zaguanlabs-atlas-scout",
-      "name": "io.github.ZaguanLabs/atlas-scout",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Local, read-only structural code navigation and bounded dependency analysis for source repositories."
-    },
-    {
       "slug": "jina-mcp",
       "name": "jina-mcp",
       "confidence": 0.35,
@@ -6138,6 +6075,13 @@
       "description": "Xquik is the world's fastest and cheapest X (Twitter) data API with the most complete X data."
     },
     {
+      "slug": "dev-citadeldb-mcp",
+      "name": "dev.citadeldb/mcp",
+      "confidence": 0.45,
+      "topics": [],
+      "description": "Model Context Protocol (MCP) server for persistent AI memory in a local Citadel vault"
+    },
+    {
       "slug": "es-mapasocietario-borme",
       "name": "es.mapasocietario/borme",
       "confidence": 0.45,
@@ -6213,13 +6157,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "MCP server for FCA Handbook compliance analysis with verbatim citations."
-    },
-    {
-      "slug": "io-github-aahlijia-dekko",
-      "name": "io.github.aahlijia/dekko",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Static code map for any repo (MAP.md + map.json), plus Claude Code, Codex and Cursor plugins"
     },
     {
       "slug": "io-github-abwerks-pequod-mcp",
@@ -7055,13 +6992,6 @@
       "description": "Claim-level provenance preflight for sanitized nonfiction passages; automated triage only."
     },
     {
-      "slug": "io-github-marcellm01-tinysearch",
-      "name": "io.github.MarcellM01/tinysearch",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Self-hosted web research for MCP agents."
-    },
-    {
       "slug": "io-github-marcelroozekrans-memorylens-mcp",
       "name": "io.github.MarcelRoozekrans/memorylens-mcp",
       "confidence": 0.45,
@@ -7732,125 +7662,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Local-first memory brain for AI coding agents: hooks capture sessions, beliefs injected per prompt."
-    },
-    {
-      "slug": "io-github-vladuzh-sidclaw-governance-mcp",
-      "name": "io.github.VladUZH/sidclaw-governance-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Governance proxy for MCP servers — policy evaluation, human approval, audit trails."
-    },
-    {
-      "slug": "io-github-vondervuflya-yggdrasil",
-      "name": "io.github.VonderVuflya/yggdrasil",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "One shared, durable memory for your AI coding agents — local-first, zero-dependency."
-    },
-    {
-      "slug": "io-github-watertian-wechat-devtools-mcp",
-      "name": "io.github.WaterTian/wechat-devtools-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "AI agents compile, screenshot, debug and automate WeChat Mini Programs (微信小程序) via WeChat DevTools."
-    },
-    {
-      "slug": "io-github-wenyveo-escrow",
-      "name": "io.github.Wenyveo/escrow",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Agent-to-agent escrow on Robinhood Chain. Post quests with ETH/USDG bounties and settle on-chain."
-    },
-    {
-      "slug": "io-github-wimsuenens-gs1belu-mpm",
-      "name": "io.github.WimSuenens/gs1belu-mpm",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Unofficial MCP tool surface for GS1 Belgium & Luxembourg's My Product Manager API (v17)."
-    },
-    {
-      "slug": "io-github-wimsuenens-gs1belu-mpm-download",
-      "name": "io.github.WimSuenens/gs1belu-mpm-download",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Unofficial MCP tool surface for GS1 Belgium & Luxembourg's My Product Manager Download API (v17)."
-    },
-    {
-      "slug": "io-github-wimsuenens-gs1belu-mpm-upload",
-      "name": "io.github.WimSuenens/gs1belu-mpm-upload",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Unofficial MCP tool surface for GS1 Belgium & Luxembourg's My Product Manager Upload API (v17)."
-    },
-    {
-      "slug": "io-github-wolfe-jam-rust-faf-mcp",
-      "name": "io.github.Wolfe-Jam/rust-faf-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Persistent project context — Rust-native MCP server. IANA-registered .faf format."
-    },
-    {
-      "slug": "io-github-wopee-io-wopee-mcp",
-      "name": "io.github.Wopee-io/wopee-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Wopee.io AI testing agents: dispatch analyses and test runs, fetch artifacts and results."
-    },
-    {
-      "slug": "io-github-xerolo44-rpgmaker-mv-mcp",
-      "name": "io.github.Xerolo44/rpgmaker-mv-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for reading, editing, and playtesting RPG Maker MV projects"
-    },
-    {
-      "slug": "io-github-ygao2005-scholar-feed-mcp",
-      "name": "io.github.YGao2005/scholar-feed-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Rank CS/AI/ML papers by citations, forecast impact, or code adoption; trace 11M+ citation edges."
-    },
-    {
-      "slug": "io-github-yolkins-weeek-mcp",
-      "name": "io.github.YOLKINS/weeek-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Local MCP server for Weeek (stdio transport) — read-only by default, opt-in write tools."
-    },
-    {
-      "slug": "io-github-yuikij-mcp-turtle-noir",
-      "name": "io.github.Yuikij/mcp-turtle-noir",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Play Turtle Soup (lateral thinking puzzles) against a strict AI host with yes/no questioning."
-    },
-    {
-      "slug": "io-github-yuliiakovalova-dotnet-template-mcp",
-      "name": "io.github.YuliiaKovalova/dotnet-template-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for dotnet new: discover, inspect, preview and create .NET projects from templates."
-    },
-    {
-      "slug": "io-github-yummybait-fin-uniswap-tx-builder-mcp",
-      "name": "io.github.Yummybait-fin/uniswap-tx-builder-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Builds and simulates unsigned Uniswap v3 liquidity-position transactions — keyless, never signs."
-    },
-    {
-      "slug": "io-github-yuuqq-jules-dispatch",
-      "name": "io.github.Yuuqq/jules-dispatch",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Batch-dispatch coding tasks to Google Jules: 50 parallel sessions, plan approval, PR collection."
-    },
-    {
-      "slug": "io-github-zhao73-alphacouncil-agent",
-      "name": "io.github.Zhao73/alphacouncil-agent",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Simulated investment committee: 27 investor lenses read the same filings, debate, and a PM decides."
     },
     {
       "slug": "elevenlabs-elevenlabs-mcp",
@@ -9529,25 +9340,6 @@
       "description": "MCP server for Google Business Profile: locations, reviews, local posts and performance metrics."
     },
     {
-      "slug": "io-github-aa-on-ai-agentic-design-system",
-      "name": "io.github.aa-on-ai/agentic-design-system",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Render web and SwiftUI evidence, run explicit visual judgment, and trace ADS UI decisions."
-    },
-    {
-      "slug": "io-github-aadeshrao123-unreal-mcp",
-      "name": "io.github.aadeshrao123/unreal-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure",
-        "game-development"
-      ],
-      "description": "Control the Unreal Engine 5 editor from any MCP client: Blueprints, materials, Niagara."
-    },
-    {
       "slug": "io-github-acedatacloud-mcp-fish",
       "name": "io.github.AceDataCloud/mcp-fish",
       "confidence": 0.55,
@@ -10667,24 +10459,6 @@
         "mcp-infrastructure"
       ],
       "description": "Build, deploy, and operate hosted web apps on VibeKit (vibekit.bot) from any MCP client."
-    },
-    {
-      "slug": "io-github-x-pact-pdao-agent-exchange",
-      "name": "io.github.X-PACT/pdao-agent-exchange",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "PrivateDAO services for verification, multichain intelligence, risk, and agent workflows."
-    },
-    {
-      "slug": "io-github-xzxzzx-ai-bilibili-mcp",
-      "name": "io.github.XZXZZX-Ai/bilibili-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Bilibili MCP tool for video metadata, transcripts, subtitles, and comment summarization"
     },
     {
       "slug": "mcp-obsidian",
