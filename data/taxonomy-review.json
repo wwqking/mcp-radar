@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-22T03:02:18.875Z",
-  "total": 2197,
+  "generatedAt": "2026-12-23T02:00:10.997Z",
+  "total": 2135,
   "summary": {
-    "needsReview": 1387,
-    "needsReviewRatePct": 63.1,
-    "uncategorized": 1077,
-    "uncategorizedRatePct": 49,
+    "needsReview": 1350,
+    "needsReviewRatePct": 63.2,
+    "uncategorized": 1057,
+    "uncategorizedRatePct": 49.5,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 20.6
+    "largestCategoryRatePct": 20
   },
   "alerts": [
-    "待归类占比 49%，超过 5% 审核线",
-    "低置信度/待审核占比 63.1%，超过 10%"
+    "待归类占比 49.5%，超过 5% 审核线",
+    "低置信度/待审核占比 63.2%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1077,
-    "dev": 452,
-    "search": 329,
-    "files": 111,
-    "ai": 103,
-    "commerce": 85,
-    "comms": 84,
-    "database": 81,
-    "cloud": 58,
-    "browser": 57,
+    "misc": 1057,
+    "dev": 428,
+    "search": 317,
+    "files": 104,
+    "ai": 102,
+    "commerce": 83,
+    "comms": 81,
+    "database": 79,
+    "cloud": 57,
+    "browser": 54,
     "marketing": 44
   },
   "topicCounts": {
-    "design-media": 133,
+    "design-media": 129,
     "automation": 87,
-    "finance": 85,
-    "observability": 54,
-    "mcp-infrastructure": 32,
-    "legal": 31,
-    "visualization": 22,
-    "game-development": 15,
+    "finance": 83,
+    "observability": 52,
+    "mcp-infrastructure": 30,
+    "legal": 30,
+    "visualization": 21,
     "data-analysis": 14,
+    "game-development": 13,
     "science-health": 12,
     "security": 10,
     "iot-robotics": 9
@@ -47,27 +47,27 @@
     },
     {
       "term": "memory",
-      "count": 49
-    },
-    {
-      "term": "coding",
-      "count": 43
+      "count": 45
     },
     {
       "term": "manage",
       "count": 43
     },
     {
-      "term": "live",
-      "count": 36
+      "term": "coding",
+      "count": 39
     },
     {
-      "term": "code",
-      "count": 33
+      "term": "live",
+      "count": 35
     },
     {
       "term": "create",
       "count": 33
+    },
+    {
+      "term": "code",
+      "count": 30
     },
     {
       "term": "over",
@@ -86,20 +86,16 @@
       "count": 28
     },
     {
-      "term": "local",
-      "count": 27
+      "term": "audit",
+      "count": 26
     },
     {
-      "term": "audit",
+      "term": "local",
       "count": 26
     },
     {
       "term": "read-only",
       "count": 26
-    },
-    {
-      "term": "before",
-      "count": 24
     },
     {
       "term": "company",
@@ -110,8 +106,8 @@
       "count": 24
     },
     {
-      "term": "query",
-      "count": 24
+      "term": "before",
+      "count": 23
     },
     {
       "term": "find",
@@ -126,11 +122,7 @@
       "count": 23
     },
     {
-      "term": "real",
-      "count": 23
-    },
-    {
-      "term": "work",
+      "term": "query",
       "count": 23
     },
     {
@@ -139,6 +131,10 @@
     },
     {
       "term": "publish",
+      "count": 22
+    },
+    {
+      "term": "real",
       "count": 22
     },
     {
@@ -154,16 +150,8 @@
       "count": 21
     },
     {
-      "term": "intelligence",
+      "term": "work",
       "count": 21
-    },
-    {
-      "term": "verify",
-      "count": 21
-    },
-    {
-      "term": "build",
-      "count": 20
     },
     {
       "term": "account",
@@ -174,24 +162,20 @@
       "count": 19
     },
     {
+      "term": "build",
+      "count": 19
+    },
+    {
       "term": "governed",
       "count": 19
     },
     {
-      "term": "analysis",
-      "count": 18
+      "term": "intelligence",
+      "count": 19
     },
     {
-      "term": "local-first",
-      "count": 18
-    },
-    {
-      "term": "review",
-      "count": 18
-    },
-    {
-      "term": "signed",
-      "count": 18
+      "term": "verify",
+      "count": 19
     },
     {
       "term": "analytics",
@@ -214,16 +198,20 @@
       "count": 17
     },
     {
-      "term": "usdc",
+      "term": "signed",
       "count": 17
     },
     {
-      "term": "verified",
+      "term": "usdc",
       "count": 17
     },
     {
       "term": "what",
       "count": 17
+    },
+    {
+      "term": "analysis",
+      "count": 16
     },
     {
       "term": "assistant",
@@ -234,12 +222,24 @@
       "count": 16
     },
     {
-      "term": "persistent",
+      "term": "local-first",
       "count": 16
     },
     {
       "term": "platform",
       "count": 16
+    },
+    {
+      "term": "verified",
+      "count": 16
+    },
+    {
+      "term": "persistent",
+      "count": 15
+    },
+    {
+      "term": "review",
+      "count": 15
     }
   ],
   "reviewQueue": [
@@ -983,7 +983,7 @@
       "name": "ai.sleepwalker/sleepwalker",
       "confidence": 0.35,
       "topics": [],
-      "description": "AI Visibility and Content Intelligence tools for Claude and MCP-compatible agents."
+      "description": "Self-hosted AI Visibility and Content Intelligence tools for MCP agents. Runs on your own AI keys."
     },
     {
       "slug": "ai-slideless-mcp",
@@ -3790,7 +3790,7 @@
       "name": "dev.jobspipe/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Live job postings from 30+ ATS feeds and job boards, one schema. Sign in with OAuth, or use a key."
+      "description": "Live and closed job postings from 60+ sources in one schema. Sign in with OAuth, or use a key."
     },
     {
       "slug": "dev-libraryapi-libraryapi-mcp",
@@ -5690,118 +5690,6 @@
       "description": "Local-first MCP security scanner and CLI for AI-generated applications."
     },
     {
-      "slug": "io-github-tadfuji-kirok-mcp",
-      "name": "io.github.TadFuji/kirok-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Persistent memory for AI agents - hybrid semantic + keyword recall with autonomous consolidation"
-    },
-    {
-      "slug": "io-github-tencentcloudbase-cloudbase-mcp",
-      "name": "io.github.TencentCloudBase/cloudbase-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "CloudBase MCP: DB, functions, storage, hosting via @cloudbase/cloudbase-mcp"
-    },
-    {
-      "slug": "io-github-tethral-inc-acr",
-      "name": "io.github.Tethral-Inc/acr",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Interaction profile registry for AI agents. Log interactions, query behavioral lenses."
-    },
-    {
-      "slug": "io-github-thebluehouse75-hermes-action-bridge",
-      "name": "io.github.TheBlueHouse75/hermes-action-bridge",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Delegate real-world actions from Claude Code, Codex, and other agents to Hermes Agent."
-    },
-    {
-      "slug": "io-github-therobomaster123-mcp-fea",
-      "name": "io.github.TheRoboMaster123/mcp-fea",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Real FEA on CAD parts: validated setups, stress, safety factor, natural frequencies"
-    },
-    {
-      "slug": "io-github-thinkode-thinkreview",
-      "name": "io.github.Thinkode/thinkreview",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Live PR/MR code reviews via review_url_code. OAuth or portal Bearer auth."
-    },
-    {
-      "slug": "io-github-thoughtproof-thoughtproof-mcp",
-      "name": "io.github.ThoughtProof/thoughtproof-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Pre-action gate: verify before pay/trade/write/deploy. execute=true only on ALLOW."
-    },
-    {
-      "slug": "io-github-tocharianou-kibana",
-      "name": "io.github.TocharianOU/kibana",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Kibana MCP Server with dynamic API discovery and comprehensive Elastic Stack integration"
-    },
-    {
-      "slug": "io-github-tokdar2410621-publiar",
-      "name": "io.github.TokDar2410621/publiar",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Ecrit des lead magnets LinkedIn qui refusent d'inventer, rend le visuel et publie."
-    },
-    {
-      "slug": "io-github-toloka-tendem-mcp",
-      "name": "io.github.Toloka/tendem-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Delegate tasks to vetted human experts - research, writing, analysis, and data work."
-    },
-    {
-      "slug": "io-github-tonresistor-resistance-tools-mcp",
-      "name": "io.github.TONresistor/resistance-tools-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP tools for TON Sites, TON DNS and TON Storage."
-    },
-    {
-      "slug": "io-github-turtletech-ehf-ookcite-mcp",
-      "name": "io.github.TurtleTech-ehf/ookcite-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Catch fabricated citations: verify DOIs/ISBNs and format them in 2900+ CSL styles."
-    },
-    {
-      "slug": "io-github-ulyssesmodel-kirk-mcp",
-      "name": "io.github.UlyssesModel/kirk-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "The Kalman filter for the non-Gaussian, non-stationary world. Unsupervised structural change."
-    },
-    {
-      "slug": "io-github-vessark-business-days-mcp",
-      "name": "io.github.Vessark/business-days-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Business-day, SLA, cron and recurrence calculations — offline, holiday-aware, no network."
-    },
-    {
-      "slug": "io-github-veyrforge-codehelper",
-      "name": "io.github.VeyrForge/codehelper",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Local-first code intelligence MCP: symbol graph, impact analysis, 60+ tools."
-    },
-    {
-      "slug": "io-github-vikas9793-context-fabric",
-      "name": "io.github.VIKAS9793/context-fabric",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Context sync layer for AI agents. Ensures continuity and eliminates memory drift automatically."
-    },
-    {
       "slug": "jina-mcp",
       "name": "jina-mcp",
       "confidence": 0.35,
@@ -6023,7 +5911,7 @@
       "name": "be.vibedeploy/vibedeploy",
       "confidence": 0.45,
       "topics": [],
-      "description": "Deploy AI-built sites and apps to EU hosting from your AI agent. OAuth sign-in, 14-day free trial."
+      "description": "Deploy AI-built sites and apps to EU hosting from your AI agent. OAuth sign-in, 2-day free trial."
     },
     {
       "slug": "cloud-dchub-mcp-server",
@@ -7559,111 +7447,6 @@
       "description": "Official US data for AI agents: CPI inflation since 1913, famous prices, national debt since 1790."
     },
     {
-      "slug": "io-github-teleai-uagi-telemem",
-      "name": "io.github.TeleAI-UAGI/telemem",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Long-term and multimodal memory for AI agents - character-aware, mem0-compatible, fully-local option"
-    },
-    {
-      "slug": "io-github-teodormcp-universal-connector-mcp",
-      "name": "io.github.TeodorMCP/universal-connector-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Security-first MCP server that connects any OpenAPI, GraphQL, gRPC or SOAP API to AI agents."
-    },
-    {
-      "slug": "io-github-the-openroad-project-openroad-mcp",
-      "name": "io.github.The-OpenROAD-Project/openroad-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "The OpenROAD MCP server - interactive EDA sessions via Model Context Protocol"
-    },
-    {
-      "slug": "io-github-the-pixel-boys-shield-kya",
-      "name": "io.github.The-Pixel-Boys/shield-kya",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Stops your coding agent from deleting, leaking or dropping things. MCP gate: evaluate and ingest."
-    },
-    {
-      "slug": "io-github-thestevenjohnstone-ai-consensus",
-      "name": "io.github.TheStevenJohnstone/ai-consensus",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Standing review layer for coding agents: Claude, GPT and Gemini debate, return consensus + dissent."
-    },
-    {
-      "slug": "io-github-toremlabs-proof",
-      "name": "io.github.ToremLabs/proof",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Govern your AI coding agent: frame the work, review the changes, keep a signed decision record."
-    },
-    {
-      "slug": "io-github-tranqui004-signalint",
-      "name": "io.github.TranQui004/signalint",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Local stdio MCP server for cached, loop-aware JS/TS diagnostics (Oxlint, tsc, Biome, ESLint)."
-    },
-    {
-      "slug": "io-github-treevu-ai-cli-market-world",
-      "name": "io.github.Treevu-ai/cli-market-world",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Commerce for AI agents. 44 MCP tools. 380 retailers (336 verified), 21 countries, 4 platforms."
-    },
-    {
-      "slug": "io-github-tsvetang2-cognigy-ai-mcp-management-server",
-      "name": "io.github.TsvetanG2/cognigy-ai-mcp-management-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Cognigy.AI - 132 tools to build, configure & operate conversational AI agents"
-    },
-    {
-      "slug": "io-github-tvlss-hirejack-mcp",
-      "name": "io.github.TVLSS/hirejack-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Tech job market intelligence: jobs, companies, salaries, skill velocity, hiring trends."
-    },
-    {
-      "slug": "io-github-ui5-mcp-server",
-      "name": "io.github.UI5/mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for SAPUI5/OpenUI5 development"
-    },
-    {
-      "slug": "io-github-ui5-webcomponents-react-mcp-server",
-      "name": "io.github.UI5/webcomponents-react-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for UI5 Web Components for React - Developer documentation and API assistance"
-    },
-    {
-      "slug": "io-github-unitynodes-canton-ccpedia",
-      "name": "io.github.UnityNodes/canton-ccpedia",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Canton Network: CIPs and their on-chain vote outcomes, docs, forum, validator upgrade deadlines."
-    },
-    {
-      "slug": "io-github-victoriametrics-mcp-vmanomaly",
-      "name": "io.github.VictoriaMetrics/mcp-vmanomaly",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP Server for vmanomaly - VictoriaMetrics anomaly detection"
-    },
-    {
-      "slug": "io-github-vineetv2-peon-mem",
-      "name": "io.github.VineetV2/peon-mem",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Local-first memory brain for AI coding agents: hooks capture sessions, beliefs injected per prompt."
-    },
-    {
       "slug": "elevenlabs-elevenlabs-mcp",
       "name": "@elevenlabs/elevenlabs-mcp",
       "confidence": 0.55,
@@ -8993,7 +8776,7 @@
       "topics": [
         "design-media"
       ],
-      "description": "Social media MCP: publish, schedule & analyze posts on TikTok, Instagram, YouTube, LinkedIn & X"
+      "description": "Social media MCP: publish, schedule & analyze posts on TikTok, Instagram, YouTube & 10+ networks"
     },
     {
       "slug": "com-worldku-memory",
@@ -10405,60 +10188,6 @@
         "design-media"
       ],
       "description": "Learns your writing voice from your own prompt history, then makes the model write like that."
-    },
-    {
-      "slug": "io-github-thestreamcode-chutes-media-mcp",
-      "name": "io.github.TheStreamCode/chutes-media-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Generate image, video, music and speech through Chutes and save assets into your project."
-    },
-    {
-      "slug": "io-github-tomaslucasutn-godot-mcp-bridge",
-      "name": "io.github.TomasLucasUTN/godot-mcp-bridge",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "MCP server for Godot game engine integration — control the Godot editor with AI"
-    },
-    {
-      "slug": "io-github-umodeler-picoberry-mcp",
-      "name": "io.github.UModeler/picoberry-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "An AI 3D workspace for games, VR, and beyond. Generate, remesh, texture, and animate 3D assets."
-    },
-    {
-      "slug": "io-github-val7h-dados-b3",
-      "name": "io.github.Val7h/dados-b3",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Brazilian stocks (B3): 36 read-only tools. Fundamentals, dividends, FIIs, ETFs. Most need no key."
-    },
-    {
-      "slug": "io-github-vaquill-ai-vaquill-mcp",
-      "name": "io.github.Vaquill-AI/vaquill-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "legal"
-      ],
-      "description": "US and Indian law as data: statutes, regulations, case law and Indian regulatory filings."
-    },
-    {
-      "slug": "io-github-vibekit-bot-vibekit-mcp",
-      "name": "io.github.VibeKit-Bot/vibekit-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "mcp-infrastructure"
-      ],
-      "description": "Build, deploy, and operate hosted web apps on VibeKit (vibekit.bot) from any MCP client."
     },
     {
       "slug": "mcp-obsidian",
