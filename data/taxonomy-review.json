@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-24T02:15:36.212Z",
-  "total": 1990,
+  "generatedAt": "2026-12-25T02:11:17.352Z",
+  "total": 1946,
   "summary": {
-    "needsReview": 1255,
-    "needsReviewRatePct": 63.1,
-    "uncategorized": 1014,
-    "uncategorizedRatePct": 51,
+    "needsReview": 1225,
+    "needsReviewRatePct": 62.9,
+    "uncategorized": 997,
+    "uncategorizedRatePct": 51.2,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 17.7
+    "largestCategoryRatePct": 17.2
   },
   "alerts": [
-    "待归类占比 51%，超过 5% 审核线",
-    "低置信度/待审核占比 63.1%，超过 10%"
+    "待归类占比 51.2%，超过 5% 审核线",
+    "低置信度/待审核占比 62.9%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 1014,
-    "dev": 353,
-    "search": 298,
-    "files": 101,
-    "ai": 94,
-    "comms": 80,
-    "commerce": 78,
-    "database": 67,
-    "browser": 52,
-    "cloud": 52,
-    "marketing": 41
+    "misc": 997,
+    "dev": 334,
+    "search": 296,
+    "files": 99,
+    "ai": 90,
+    "comms": 78,
+    "commerce": 77,
+    "database": 64,
+    "browser": 51,
+    "cloud": 50,
+    "marketing": 40
   },
   "topicCounts": {
-    "design-media": 122,
-    "automation": 84,
-    "finance": 79,
-    "observability": 50,
+    "design-media": 120,
+    "automation": 80,
+    "finance": 78,
+    "observability": 48,
     "mcp-infrastructure": 29,
     "legal": 29,
-    "visualization": 21,
+    "visualization": 20,
     "data-analysis": 14,
     "game-development": 13,
     "science-health": 11,
@@ -46,11 +46,11 @@
       "count": 52
     },
     {
-      "term": "memory",
-      "count": 41
+      "term": "manage",
+      "count": 38
     },
     {
-      "term": "manage",
+      "term": "memory",
       "count": 38
     },
     {
@@ -59,27 +59,31 @@
     },
     {
       "term": "live",
-      "count": 35
+      "count": 34
     },
     {
       "term": "create",
       "count": 33
     },
     {
+      "term": "across",
+      "count": 28
+    },
+    {
       "term": "code",
-      "count": 29
+      "count": 28
     },
     {
       "term": "over",
       "count": 28
     },
     {
-      "term": "across",
+      "term": "x402",
       "count": 27
     },
     {
-      "term": "x402",
-      "count": 27
+      "term": "local",
+      "count": 26
     },
     {
       "term": "read",
@@ -87,18 +91,10 @@
     },
     {
       "term": "audit",
-      "count": 24
+      "count": 23
     },
     {
       "term": "company",
-      "count": 24
-    },
-    {
-      "term": "local",
-      "count": 24
-    },
-    {
-      "term": "find",
       "count": 23
     },
     {
@@ -110,6 +106,10 @@
       "count": 23
     },
     {
+      "term": "find",
+      "count": 22
+    },
+    {
       "term": "publish",
       "count": 22
     },
@@ -118,27 +118,19 @@
       "count": 22
     },
     {
-      "term": "real",
-      "count": 22
-    },
-    {
       "term": "before",
       "count": 21
     },
     {
-      "term": "public",
+      "term": "real",
       "count": 21
     },
     {
-      "term": "apps",
+      "term": "public",
       "count": 20
     },
     {
       "term": "account",
-      "count": 19
-    },
-    {
-      "term": "build",
       "count": 19
     },
     {
@@ -150,15 +142,19 @@
       "count": 19
     },
     {
-      "term": "verify",
-      "count": 19
+      "term": "apps",
+      "count": 18
     },
     {
       "term": "work",
-      "count": 19
+      "count": 18
     },
     {
       "term": "apis",
+      "count": 17
+    },
+    {
+      "term": "build",
       "count": 17
     },
     {
@@ -170,7 +166,7 @@
       "count": 17
     },
     {
-      "term": "what",
+      "term": "verify",
       "count": 17
     },
     {
@@ -182,7 +178,7 @@
       "count": 16
     },
     {
-      "term": "platform",
+      "term": "files",
       "count": 16
     },
     {
@@ -190,7 +186,7 @@
       "count": 16
     },
     {
-      "term": "signed",
+      "term": "what",
       "count": 16
     },
     {
@@ -198,15 +194,7 @@
       "count": 15
     },
     {
-      "term": "call",
-      "count": 15
-    },
-    {
-      "term": "files",
-      "count": 15
-    },
-    {
-      "term": "persistent",
+      "term": "platform",
       "count": 15
     },
     {
@@ -215,6 +203,10 @@
     },
     {
       "term": "security",
+      "count": 15
+    },
+    {
+      "term": "signed",
       "count": 15
     },
     {
@@ -230,16 +222,24 @@
       "count": 14
     },
     {
-      "term": "checks",
+      "term": "call",
       "count": 14
     },
     {
-      "term": "control",
+      "term": "checks",
       "count": 14
     },
     {
       "term": "name",
       "count": 14
+    },
+    {
+      "term": "against",
+      "count": 13
+    },
+    {
+      "term": "discover",
+      "count": 13
     }
   ],
   "reviewQueue": [
@@ -1851,7 +1851,7 @@
       "name": "app.toolsnap/toolsnap-mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Deterministic AI agent microtools, no accounts/API keys. fetch_extract: 98% token cut. 47 tools."
+      "description": "Deterministic microtools for AI agents. 50 tools, 36 free. Local files: npx -y toolsnap"
     },
     {
       "slug": "app-traderspy-traderspy",
@@ -2306,7 +2306,7 @@
       "name": "com.babyblueviper/invinoveritas",
       "confidence": 0.35,
       "topics": [],
-      "description": "Second opinion before an irreversible agent action; signed proofs, free verify, public ledger."
+      "description": "Second opinion before irreversible agent actions, committed before the outcome it's graded against."
     },
     {
       "slug": "com-backtest360-backtest360",
@@ -3720,7 +3720,7 @@
       "name": "dev.ctxfile/ctxfile",
       "confidence": 0.35,
       "topics": [],
-      "description": "Local-first MCP server that snapshots your project's working state into one context object."
+      "description": "Save and resume coding sessions across Claude Code, Codex and Cursor with a local MCP server."
     },
     {
       "slug": "dev-cz-agents-dd",
@@ -5347,90 +5347,6 @@
       "description": "Solo journaling RPG — Claude runs The Fortuneteller's Hand, reading cards and casting Omens."
     },
     {
-      "slug": "io-github-proagentstore-platform",
-      "name": "io.github.ProAgentStore/platform",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP-first control plane for ProAgentStore agents and private instances."
-    },
-    {
-      "slug": "io-github-professionalwiki-mediawiki-mcp-server",
-      "name": "io.github.ProfessionalWiki/mediawiki-mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server enabling AI clients to interact with any MediaWiki wiki through standard tools"
-    },
-    {
-      "slug": "io-github-pseudogiant-xr-pseudolife-mcp",
-      "name": "io.github.Pseudogiant-xr/pseudolife-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Persistent memory for MCP-compatible agents: memory bank, fact cortex, dreams, graph."
-    },
-    {
-      "slug": "io-github-pushary-pushary",
-      "name": "io.github.Pushary/pushary",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Human-in-the-loop for AI agents: ask a person and get approvals or answers by push notification."
-    },
-    {
-      "slug": "io-github-q00-ouroboros",
-      "name": "io.github.Q00/ouroboros",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Pins an acceptance spec; the verify command and expected output never enter the success contract."
-    },
-    {
-      "slug": "io-github-rarefied-earth-groundwork",
-      "name": "io.github.Rarefied-Earth/groundwork",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Rarefied Earth Groundwork MCP: company memory for AI agents. 14-day full-access trial, no card."
-    },
-    {
-      "slug": "io-github-rbbtsn0w-awesome-copilot-mcp",
-      "name": "io.github.RbBtSn0w/awesome-copilot-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Model Context Protocol server for awesome-copilot agents and collections"
-    },
-    {
-      "slug": "io-github-regsorm-code-index",
-      "name": "io.github.Regsorm/code-index",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Code index MCP server with general-purpose tools. 1C tools ship in the bsl-indexer build."
-    },
-    {
-      "slug": "io-github-rekklesna-proxmox-mcp-plus",
-      "name": "io.github.RekklesNA/proxmox-mcp-plus",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Proxmox VE MCP server for VMs, LXCs, snapshots, backups, storage, and cluster operations."
-    },
-    {
-      "slug": "io-github-repoassay-repo-test-architect",
-      "name": "io.github.RepoAssay/repo-test-architect",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Audit-first test strategy MCP server for repository-native test planning."
-    },
-    {
-      "slug": "io-github-ric-lavers-electron-dance",
-      "name": "io.github.Ric-Lavers/electron-dance",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "electron.dance MCP server: upcoming gigs, community links, RSVP, and Spotify top tracks."
-    },
-    {
-      "slug": "io-github-richard-ewing-exogram",
-      "name": "io.github.Richard-Ewing/exogram",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Official MCP bridge to Exogram—the Personal AI Agent for your work, people, and life."
-    },
-    {
       "slug": "jina-mcp",
       "name": "jina-mcp",
       "confidence": 0.35,
@@ -6794,83 +6710,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "No-KYC VPS + per-second code sandboxes AI agents run over MCP — 75 tools, SDK, pay BTC/XMR/USDC/USDT"
-    },
-    {
-      "slug": "io-github-prithviseran-hunch",
-      "name": "io.github.PrithviSeran/hunch",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Focus-free macOS control for AI agents: drive your real Mac apps in the background, no stolen focus."
-    },
-    {
-      "slug": "io-github-prohect-bind-alias-mcp",
-      "name": "io.github.Prohect/bind-alias-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP bridge for BindAlias Minecraft mod: game state, screenshots, aliases, and config editing."
-    },
-    {
-      "slug": "io-github-prohect-bind-alias-plus-mcp",
-      "name": "io.github.Prohect/bind-alias-plus-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP bridge for BindAliasPlus Minecraft mod: game state, screenshots, aliases, and config editing."
-    },
-    {
-      "slug": "io-github-prophet-git-one-brain",
-      "name": "io.github.Prophet-git/one-brain",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Shared memory for a team in Claude Code: what one person records, everyone has."
-    },
-    {
-      "slug": "io-github-qverisai-mcp",
-      "name": "io.github.QVerisAI/mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Professional data and tools for AI: find services, review scope, call them, and audit usage."
-    },
-    {
-      "slug": "io-github-reachpad-reachpad-mcp",
-      "name": "io.github.Reachpad/reachpad-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Coding agents build full-stack apps in persistent workspaces and share them by link."
-    },
-    {
-      "slug": "io-github-rererr-amenbo",
-      "name": "io.github.Rererr/amenbo",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Japanese-web-native MCP server for low-impact, token-efficient web collection"
-    },
-    {
-      "slug": "io-github-rinava-pls-touch-grass",
-      "name": "io.github.Rinava/pls-touch-grass",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "An MCP server that knows how long it's been since you touched grass"
-    },
-    {
-      "slug": "io-github-roberton003-mcp-server-decisions",
-      "name": "io.github.Roberton003/mcp-server-decisions",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Decision tracking with prediction validation and outcome gates for AI agents"
-    },
-    {
-      "slug": "io-github-rocniubi-countdowns-online-mcp",
-      "name": "io.github.Rocniubi/countdowns-online-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Live countdown timers for game launches, movie releases, sports and holidays."
-    },
-    {
-      "slug": "io-github-rohityajee8076-backburner",
-      "name": "io.github.RohitYajee8076/backburner",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Run long shell commands as background tasks: start them, keep working, collect the results later"
     },
     {
       "slug": "elevenlabs-elevenlabs-mcp",
@@ -9197,7 +9036,7 @@
       "topics": [
         "design-media"
       ],
-      "description": "Design quality gate for AI-generated UI: score any URL on 45 deterministic checks, A–F grade."
+      "description": "Design quality gate for AI UI: check a URL against its own contract, or read the 18 baseline checks."
     },
     {
       "slug": "io-github-lokmenower-best-cad-mcp",
@@ -9433,69 +9272,6 @@
         "science-health"
       ],
       "description": "Every doctor, your complete record: connect your patient portals or upload records from any doctor."
-    },
-    {
-      "slug": "io-github-productofamerica-mcp-server-kicad",
-      "name": "io.github.ProductOfAmerica/mcp-server-kicad",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Byte-preserving KiCad automation: 100+ tools for schematics, PCB layout, ERC, DRC, exports"
-    },
-    {
-      "slug": "io-github-provartesting-provar",
-      "name": "io.github.ProvarTesting/provar",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Provar MCP: AI-powered Salesforce test automation. Generate, validate, migrate, and run tests."
-    },
-    {
-      "slug": "io-github-psycgod-sage",
-      "name": "io.github.PsYcGoD/sage",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "Command wrapper MCP server for coding agents, compression, workflows, and local automation."
-    },
-    {
-      "slug": "io-github-redhatinsights-insights-mcp",
-      "name": "io.github.RedHatInsights/insights-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Model Context Protocol server for Red Hat Lightspeed - advisor, image builder, inventory, and more"
-    },
-    {
-      "slug": "io-github-rezasoleymanifar-vintage",
-      "name": "io.github.RezaSoleymanifar/vintage",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Free financial data from eleven sources behind six verbs, point-in-time where the source allows."
-    },
-    {
-      "slug": "io-github-riskthinking-cdt-express-mcp",
-      "name": "io.github.RiskThinking/cdt-express-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "observability"
-      ],
-      "description": "Physical climate risk metrics for locations, assets, companies, and market indexes from CDT Express"
-    },
-    {
-      "slug": "io-github-rnvizion-rnv-color-mcp",
-      "name": "io.github.RNVizion/rnv-color-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "automation"
-      ],
-      "description": "A complete color workflow over MCP: mix, convert, harmonize, measure, place, and remember palettes."
     },
     {
       "slug": "mcp-obsidian",
