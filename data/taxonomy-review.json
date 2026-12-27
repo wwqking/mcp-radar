@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-26T02:03:24.245Z",
-  "total": 1886,
+  "generatedAt": "2026-12-27T01:13:00.645Z",
+  "total": 1859,
   "summary": {
-    "needsReview": 1185,
-    "needsReviewRatePct": 62.8,
-    "uncategorized": 973,
-    "uncategorizedRatePct": 51.6,
+    "needsReview": 1173,
+    "needsReviewRatePct": 63.1,
+    "uncategorized": 968,
+    "uncategorizedRatePct": 52.1,
     "largestCategory": "dev",
-    "largestCategoryRatePct": 16.5
+    "largestCategoryRatePct": 16
   },
   "alerts": [
-    "待归类占比 51.6%，超过 5% 审核线",
-    "低置信度/待审核占比 62.8%，超过 10%"
+    "待归类占比 52.1%，超过 5% 审核线",
+    "低置信度/待审核占比 63.1%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 973,
-    "dev": 311,
-    "search": 289,
-    "files": 94,
-    "ai": 90,
-    "comms": 75,
+    "misc": 968,
+    "dev": 298,
+    "search": 282,
+    "files": 92,
+    "ai": 89,
+    "comms": 73,
     "commerce": 72,
-    "database": 61,
+    "database": 60,
     "browser": 49,
-    "cloud": 49,
-    "marketing": 40
+    "cloud": 48,
+    "marketing": 38
   },
   "topicCounts": {
-    "design-media": 119,
-    "automation": 77,
+    "design-media": 116,
+    "automation": 76,
     "finance": 75,
-    "observability": 46,
+    "observability": 45,
     "mcp-infrastructure": 29,
     "legal": 27,
     "visualization": 20,
     "data-analysis": 14,
     "game-development": 12,
     "science-health": 10,
-    "security": 10,
-    "iot-robotics": 9
+    "security": 9,
+    "iot-robotics": 8
   },
   "emergingTerms": [
     {
@@ -46,28 +46,24 @@
       "count": 50
     },
     {
-      "term": "manage",
-      "count": 38
-    },
-    {
       "term": "memory",
       "count": 37
+    },
+    {
+      "term": "manage",
+      "count": 36
     },
     {
       "term": "coding",
       "count": 35
     },
     {
-      "term": "create",
-      "count": 32
-    },
-    {
       "term": "live",
       "count": 32
     },
     {
-      "term": "over",
-      "count": 27
+      "term": "create",
+      "count": 31
     },
     {
       "term": "x402",
@@ -78,8 +74,12 @@
       "count": 26
     },
     {
-      "term": "code",
+      "term": "over",
       "count": 26
+    },
+    {
+      "term": "code",
+      "count": 25
     },
     {
       "term": "read",
@@ -94,16 +94,16 @@
       "count": 23
     },
     {
-      "term": "company",
-      "count": 23
-    },
-    {
       "term": "mambabuilt",
       "count": 23
     },
     {
       "term": "query",
       "count": 23
+    },
+    {
+      "term": "company",
+      "count": 22
     },
     {
       "term": "publish",
@@ -118,10 +118,6 @@
       "count": 21
     },
     {
-      "term": "public",
-      "count": 20
-    },
-    {
       "term": "read-only",
       "count": 20
     },
@@ -131,6 +127,10 @@
     },
     {
       "term": "intelligence",
+      "count": 19
+    },
+    {
+      "term": "public",
       "count": 19
     },
     {
@@ -146,16 +146,16 @@
       "count": 18
     },
     {
-      "term": "apis",
-      "count": 17
-    },
-    {
       "term": "apps",
       "count": 17
     },
     {
       "term": "every",
       "count": 17
+    },
+    {
+      "term": "apis",
+      "count": 16
     },
     {
       "term": "assistant",
@@ -170,7 +170,7 @@
       "count": 16
     },
     {
-      "term": "management",
+      "term": "plus",
       "count": 16
     },
     {
@@ -178,11 +178,11 @@
       "count": 16
     },
     {
-      "term": "analysis",
+      "term": "files",
       "count": 15
     },
     {
-      "term": "files",
+      "term": "management",
       "count": 15
     },
     {
@@ -190,19 +190,7 @@
       "count": 15
     },
     {
-      "term": "plus",
-      "count": 15
-    },
-    {
       "term": "score",
-      "count": 15
-    },
-    {
-      "term": "security",
-      "count": 15
-    },
-    {
-      "term": "signed",
       "count": 15
     },
     {
@@ -214,11 +202,27 @@
       "count": 14
     },
     {
+      "term": "analysis",
+      "count": 14
+    },
+    {
       "term": "call",
       "count": 14
     },
     {
       "term": "name",
+      "count": 14
+    },
+    {
+      "term": "research",
+      "count": 14
+    },
+    {
+      "term": "security",
+      "count": 14
+    },
+    {
+      "term": "signed",
       "count": 14
     },
     {
@@ -228,10 +232,6 @@
     {
       "term": "verified",
       "count": 14
-    },
-    {
-      "term": "against",
-      "count": 13
     },
     {
       "term": "checks",
@@ -962,7 +962,7 @@
       "name": "ai.signal8/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "SEC filings, dilution, insider & institutional ownership, and political-trade data for AI agents."
+      "description": "SEC filings, dilution, insider, 13F and Congress trades for AI agents, plus Ask Octo AI research."
     },
     {
       "slug": "ai-signalnodus-sec-filings",
@@ -1201,13 +1201,6 @@
       "confidence": 0.35,
       "topics": [],
       "description": "Manage your Hostex vacation rentals—properties, reservations, availability, listings, and guest me…"
-    },
-    {
-      "slug": "ai-smithery-kesslerio-attio-mcp-server",
-      "name": "ai.smithery/kesslerio-attio-mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Connect AI to your Attio CRM. Manage contacts, companies, deals, and sales pipelines. Create tasks…"
     },
     {
       "slug": "ai-smithery-kim-soung-won-mcp-smithery-exam",
@@ -3174,7 +3167,7 @@
       "name": "com.offnadir-delta/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "AI-ready OSINT and satellite GEOINT platform: evidence for the next decision."
+      "description": "AI-ready structured event data platform: evidence for the next decision."
     },
     {
       "slug": "com-oksigenia-checker-mcp",
@@ -5221,13 +5214,6 @@
       "description": "Door-to-door travel MCP + CLI: flights, hotels, trains, cars, ferries. No API keys, Go binary."
     },
     {
-      "slug": "io-github-mrgo2-aena-mcp",
-      "name": "io.github.MrGo2/aena-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Flight data for Spain's 50 AENA airports over the public and OAuth2 REST APIs"
-    },
-    {
       "slug": "jina-mcp",
       "name": "jina-mcp",
       "confidence": 0.35,
@@ -6474,48 +6460,6 @@
       "description": "25 calculadoras financieras en español: ratios, WACC, DCF, VAN/TIR, DuPont y tributario Chile"
     },
     {
-      "slug": "io-github-mnymann-nordic-data",
-      "name": "io.github.Mnymann/nordic-data",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Company, KYB, VAT, sanctions, LEI and address data for 15 European countries."
-    },
-    {
-      "slug": "io-github-mohibshaikh-hwcontract",
-      "name": "io.github.MohibShaikh/hwcontract",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Judge hardware timing/serial against a contract: pass/marginal/fail (WS2812, DShot, logs)"
-    },
-    {
-      "slug": "io-github-mrrefactoring-atlassian-dc-mcp-confluence",
-      "name": "io.github.MrRefactoring/atlassian-dc-mcp-confluence",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Atlassian Confluence Data Center - access and manage content"
-    },
-    {
-      "slug": "io-github-nandi-services-nandi-proxmox-mcp",
-      "name": "io.github.NANDI-Services/nandi-proxmox-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for Proxmox VE management (VM, LXC, nodes). Code Mode: 3 tools cover 140+ operations."
-    },
-    {
-      "slug": "io-github-nekzus-npm-sentinel-mcp",
-      "name": "io.github.Nekzus/npm-sentinel-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Advanced NPM analysis: Recursive security scanning, ecosystem awareness, and deep insights."
-    },
-    {
-      "slug": "io-github-northtekdevs-lossless-context-mcp",
-      "name": "io.github.NORTHTEKDevs/lossless-context-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Agent context flight recorder: restore after compaction, fan-out packs, signed git-bound receipts."
-    },
-    {
       "slug": "elevenlabs-elevenlabs-mcp",
       "name": "@elevenlabs/elevenlabs-mcp",
       "confidence": 0.55,
@@ -6594,7 +6538,7 @@
       "topics": [
         "visualization"
       ],
-      "description": "Let Claude, Cursor, or ChatGPT author Mermaid diagrams your team can read and share."
+      "description": "Your AI draws Mermaid diagrams and saves them where your team can open, comment on and share them."
     },
     {
       "slug": "ai-dinglebear-labby",
@@ -7301,7 +7245,7 @@
       "topics": [
         "design-media"
       ],
-      "description": "Media memory for AI agents: books, movies, music, shows, anime, podcasts, games, manga."
+      "description": "A taste catalog your AI can read: books, movies, music, shows, games and more, and lists that play."
     },
     {
       "slug": "com-agentfenster-agentfenster",
@@ -8931,43 +8875,6 @@
         "mcp-infrastructure"
       ],
       "description": "Self-hosted MCP gateway: one endpoint in front of many MCP servers and APIs, fixed context cost"
-    },
-    {
-      "slug": "io-github-misterio070-scanpay",
-      "name": "io.github.Misterio070/scanpay",
-      "confidence": 0.55,
-      "topics": [
-        "security"
-      ],
-      "description": "Deterministic code security scan + tx preflight, paid in USDC via x402."
-    },
-    {
-      "slug": "io-github-modellix-agent-canvas",
-      "name": "io.github.Modellix/agent-canvas",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Local MCP canvas for Modellix image generation, editing, task recovery, and visual project work."
-    },
-    {
-      "slug": "io-github-mora-ai-content-studio-mora",
-      "name": "io.github.Mora-AI-Content-Studio/mora",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Codex guesses your brand voice. Mora AI gives it the real one: your catalogue and performance."
-    },
-    {
-      "slug": "io-github-nvidia-elements",
-      "name": "io.github.NVIDIA/elements",
-      "confidence": 0.55,
-      "topics": [
-        "design-media",
-        "iot-robotics"
-      ],
-      "description": "NVIDIA Elements UI design system and agent tools for AI/ML, robotics, and autonomous vehicles."
     },
     {
       "slug": "mcp-obsidian",
