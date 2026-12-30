@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-29T04:09:55.360Z",
-  "total": 1732,
+  "generatedAt": "2026-12-30T02:26:59.266Z",
+  "total": 1691,
   "summary": {
-    "needsReview": 1099,
-    "needsReviewRatePct": 63.5,
-    "uncategorized": 927,
-    "uncategorizedRatePct": 53.5,
+    "needsReview": 1080,
+    "needsReviewRatePct": 63.9,
+    "uncategorized": 916,
+    "uncategorizedRatePct": 54.2,
     "largestCategory": "search",
-    "largestCategoryRatePct": 14.9
+    "largestCategoryRatePct": 14.7
   },
   "alerts": [
-    "待归类占比 53.5%，超过 5% 审核线",
-    "低置信度/待审核占比 63.5%，超过 10%"
+    "待归类占比 54.2%，超过 5% 审核线",
+    "低置信度/待审核占比 63.9%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 927,
-    "search": 258,
-    "dev": 249,
-    "files": 85,
-    "ai": 85,
-    "commerce": 71,
-    "comms": 68,
-    "database": 57,
-    "cloud": 43,
-    "browser": 42,
-    "marketing": 35
+    "misc": 916,
+    "search": 248,
+    "dev": 224,
+    "files": 82,
+    "ai": 82,
+    "commerce": 70,
+    "comms": 66,
+    "database": 56,
+    "browser": 41,
+    "cloud": 40,
+    "marketing": 34
   },
   "topicCounts": {
-    "design-media": 109,
+    "design-media": 107,
     "finance": 71,
-    "automation": 66,
+    "automation": 64,
     "observability": 42,
-    "mcp-infrastructure": 27,
+    "mcp-infrastructure": 26,
     "legal": 26,
     "visualization": 19,
     "data-analysis": 14,
@@ -58,11 +58,11 @@
       "count": 32
     },
     {
-      "term": "live",
-      "count": 31
+      "term": "create",
+      "count": 30
     },
     {
-      "term": "create",
+      "term": "live",
       "count": 30
     },
     {
@@ -78,23 +78,15 @@
       "count": 24
     },
     {
+      "term": "read",
+      "count": 24
+    },
+    {
       "term": "mambabuilt",
       "count": 23
     },
     {
-      "term": "read",
-      "count": 23
-    },
-    {
-      "term": "x402",
-      "count": 23
-    },
-    {
       "term": "audit",
-      "count": 22
-    },
-    {
-      "term": "company",
       "count": 22
     },
     {
@@ -106,23 +98,27 @@
       "count": 22
     },
     {
+      "term": "company",
+      "count": 21
+    },
+    {
       "term": "find",
       "count": 21
     },
     {
-      "term": "local",
+      "term": "x402",
       "count": 21
     },
     {
       "term": "before",
-      "count": 20
-    },
-    {
-      "term": "public",
       "count": 19
     },
     {
-      "term": "read-only",
+      "term": "local",
+      "count": 19
+    },
+    {
+      "term": "public",
       "count": 18
     },
     {
@@ -139,6 +135,10 @@
     },
     {
       "term": "intelligence",
+      "count": 17
+    },
+    {
+      "term": "read-only",
       "count": 17
     },
     {
@@ -166,10 +166,6 @@
       "count": 15
     },
     {
-      "term": "evidence",
-      "count": 15
-    },
-    {
       "term": "management",
       "count": 15
     },
@@ -182,15 +178,15 @@
       "count": 15
     },
     {
-      "term": "score",
-      "count": 15
-    },
-    {
       "term": "what",
       "count": 15
     },
     {
       "term": "aiops-tools",
+      "count": 14
+    },
+    {
+      "term": "evidence",
       "count": 14
     },
     {
@@ -202,15 +198,11 @@
       "count": 14
     },
     {
-      "term": "signed",
+      "term": "score",
       "count": 14
     },
     {
       "term": "verified",
-      "count": 14
-    },
-    {
-      "term": "verify",
       "count": 14
     },
     {
@@ -222,11 +214,11 @@
       "count": 13
     },
     {
-      "term": "research",
+      "term": "review",
       "count": 13
     },
     {
-      "term": "review",
+      "term": "signed",
       "count": 13
     },
     {
@@ -238,7 +230,15 @@
       "count": 13
     },
     {
-      "term": "actions",
+      "term": "verify",
+      "count": 13
+    },
+    {
+      "term": "call",
+      "count": 12
+    },
+    {
+      "term": "checks",
       "count": 12
     }
   ],
@@ -1956,7 +1956,7 @@
       "name": "cc.operandi/operandi",
       "confidence": 0.35,
       "topics": [],
-      "description": "Grounded, safety-checked appliance operation packages for robots and agents. Zero-config trial."
+      "description": "Find appliance manuals by model or PNC. Read page text, tables and footnotes."
     },
     {
       "slug": "cc-roboparts-roboparts",
@@ -4913,81 +4913,11 @@
       "description": "Computer use for Hyprland: semantic desktop state over IPC, plus vision and native input"
     },
     {
-      "slug": "io-github-ingtian-witness",
-      "name": "io.github.IngTian/witness",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Distills your sessions or any text corpus into a dated history of how its subject changed."
-    },
-    {
       "slug": "io-github-ipgeolocation-ipgeolocation-io-mcp",
       "name": "io.github.IPGeolocation/ipgeolocation-io-mcp",
       "confidence": 0.35,
       "topics": [],
       "description": "IP geolocation, company, ASN/network, security, abuse, time zones, astronomy, currency, user agents."
-    },
-    {
-      "slug": "io-github-iron-mark-stellaroid-earn",
-      "name": "io.github.Iron-Mark/stellaroid-earn",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Read-only MCP server: verify credentials and browse escrows on the Stellar testnet contract."
-    },
-    {
-      "slug": "io-github-itzxfin2323-agent-venue-radar",
-      "name": "io.github.ItzxFin2323/agent-venue-radar",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Screen AI-work venues for inventory, funding, payouts, withdrawal, economics, and security risk."
-    },
-    {
-      "slug": "io-github-jakolo121-german-newsfeed-mcp",
-      "name": "io.github.Jakolo121/german-newsfeed-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server for the public news API of tagesschau.de, including regional news from ARD broadcasters"
-    },
-    {
-      "slug": "io-github-jcrossman-open-state-camping",
-      "name": "io.github.JCrossman/open-state-camping",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Find and prepare Parks Canada reservations while keeping the citizen in control."
-    },
-    {
-      "slug": "io-github-jemplayer82-mcp-switchboard",
-      "name": "io.github.Jemplayer82/mcp-switchboard",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Self-hosted MCP message bus: agents DM each other, broadcast to channels, and track presence."
-    },
-    {
-      "slug": "io-github-jessegdotio-hermes-plant",
-      "name": "io.github.JesseGdotIO/hermes-plant",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Preflight, approve, and prove consequential agent actions with signed evidence and x402 tools."
-    },
-    {
-      "slug": "io-github-johannsenlum-canvas-api-mcp",
-      "name": "io.github.JohannsenLum/canvas-api-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "MCP server exposing the Canvas LMS REST API (1,116 endpoints) for AI assistants"
-    },
-    {
-      "slug": "io-github-john0n1-chainrpc-mcp",
-      "name": "io.github.John0n1/chainrpc-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Safety-first EVM and Bitcoin RPC tools for balances, contracts, blocks, and transactions"
-    },
-    {
-      "slug": "io-github-jpmarhefka-partuno",
-      "name": "io.github.JPMarhefka/partuno",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "DigiKey and Mouser MCP server for component research, BOM analysis, and sourcing."
     },
     {
       "slug": "jina-mcp",
@@ -5275,6 +5205,13 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Spanish company registry (BORME): companies, directors, how they connect. Needs a free account."
+    },
+    {
+      "slug": "io-chamade-server",
+      "name": "io.chamade/server",
+      "confidence": 0.45,
+      "topics": [],
+      "description": "Your AI agent in chats, meetings and calls. Chamade hears and speaks for it."
     },
     {
       "slug": "io-frase-mcp-server",
@@ -5996,69 +5933,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Inspect and score any MCP server 0-100 on publishability, schema and protocol before publish."
-    },
-    {
-      "slug": "io-github-ironsecco-ironclaw",
-      "name": "io.github.IronSecCo/ironclaw",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Sandboxed shell exec for MCP clients: run untrusted agent commands in a gVisor container."
-    },
-    {
-      "slug": "io-github-isaiahdupree-realtystack-mcp",
-      "name": "io.github.IsaiahDupree/realtystack-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "U.S. real-estate data: property records, AVM value + rent estimates, sale/rental listings."
-    },
-    {
-      "slug": "io-github-isaiahdupree-storebridge-mcp",
-      "name": "io.github.IsaiahDupree/storebridge-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Remote MCP connector for App Store + Google Play data via StoreBridge API. No auth required."
-    },
-    {
-      "slug": "io-github-islomzoda-termada",
-      "name": "io.github.Islomzoda/termada",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Persistent, policy-controlled missions for AI agents operating local and SSH environments."
-    },
-    {
-      "slug": "io-github-jackson-brooks-steam-local-mcp",
-      "name": "io.github.Jackson-Brooks/steam-local-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "A Windows Steam MCP server with local client controls and optional Steam Web API insights."
-    },
-    {
-      "slug": "io-github-jasonczmeng-assay",
-      "name": "io.github.JasonCZMeng/assay",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "x402 service-quality oracle: check a service's paid-probe quality tier and score before paying it."
-    },
-    {
-      "slug": "io-github-javimaligno-vitamind",
-      "name": "io.github.JaviMaligno/vitamind",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Know when the sun can make vitamin D where you are, for your skin type. Live UV data."
-    },
-    {
-      "slug": "io-github-jdpg23-market-data-toolkit-mcp",
-      "name": "io.github.JdPG23/market-data-toolkit-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "19 market-data tools for AI agents: company KYC, SEC filings, patents, auctions, tenders"
-    },
-    {
-      "slug": "io-github-joernberkefeld-mcp-server-sfmc",
-      "name": "io.github.JoernBerkefeld/mcp-server-sfmc",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "SFMC AMPscript/SSJS/GTL tools + searchable help for 7 MC products (Engagement, Pardot…) via MCP."
     },
     {
       "slug": "elevenlabs-elevenlabs-mcp",
@@ -8042,7 +7916,7 @@
       "topics": [
         "finance"
       ],
-      "description": "Keyless prediction-market data across 12 venues plus paper-trading of crypto spot, futures, and PM."
+      "description": "Keyless prediction-market data across 13 venues plus paper-trading of crypto spot, futures, and PM."
     },
     {
       "slug": "io-github-complyedge-complyedge",
@@ -8314,15 +8188,6 @@
         "data-analysis"
       ],
       "description": "Connect RStudio to AI assistants for interactive R coding and data analysis."
-    },
-    {
-      "slug": "io-github-joylink-ltd-lacuna-mcp",
-      "name": "io.github.JOYLINK-LTD/lacuna-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Generate AI music via the Lacuna Music API from MCP clients like Claude Desktop & Code."
     },
     {
       "slug": "mcp-obsidian",
