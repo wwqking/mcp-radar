@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-31T02:09:58.466Z",
-  "total": 1635,
+  "generatedAt": "2027-01-01T02:26:01.556Z",
+  "total": 1599,
   "summary": {
-    "needsReview": 1046,
+    "needsReview": 1023,
     "needsReviewRatePct": 64,
-    "uncategorized": 895,
-    "uncategorizedRatePct": 54.7,
+    "uncategorized": 883,
+    "uncategorizedRatePct": 55.2,
     "largestCategory": "search",
-    "largestCategoryRatePct": 14.7
+    "largestCategoryRatePct": 14.9
   },
   "alerts": [
-    "待归类占比 54.7%，超过 5% 审核线",
+    "待归类占比 55.2%，超过 5% 审核线",
     "低置信度/待审核占比 64%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 895,
-    "search": 241,
-    "dev": 200,
-    "files": 80,
-    "ai": 79,
-    "commerce": 70,
-    "comms": 65,
+    "misc": 883,
+    "search": 239,
+    "dev": 179,
+    "files": 78,
+    "ai": 76,
+    "commerce": 68,
+    "comms": 64,
     "database": 52,
-    "browser": 39,
-    "cloud": 38,
+    "browser": 37,
+    "cloud": 37,
     "marketing": 32
   },
   "topicCounts": {
-    "design-media": 102,
+    "design-media": 100,
     "finance": 69,
     "automation": 62,
     "observability": 41,
     "legal": 26,
-    "mcp-infrastructure": 25,
+    "mcp-infrastructure": 24,
     "visualization": 18,
-    "game-development": 12,
-    "data-analysis": 11,
+    "data-analysis": 10,
     "science-health": 10,
+    "game-development": 9,
     "security": 9,
-    "iot-robotics": 7
+    "iot-robotics": 6
   },
   "emergingTerms": [
     {
       "term": "free",
-      "count": 48
+      "count": 47
     },
     {
       "term": "manage",
@@ -51,11 +51,11 @@
     },
     {
       "term": "memory",
-      "count": 33
+      "count": 31
     },
     {
       "term": "coding",
-      "count": 31
+      "count": 30
     },
     {
       "term": "create",
@@ -63,34 +63,22 @@
     },
     {
       "term": "live",
-      "count": 29
-    },
-    {
-      "term": "read",
-      "count": 24
+      "count": 28
     },
     {
       "term": "mambabuilt",
       "count": 23
     },
     {
-      "term": "across",
-      "count": 22
-    },
-    {
-      "term": "code",
-      "count": 22
+      "term": "read",
+      "count": 23
     },
     {
       "term": "query",
       "count": 22
     },
     {
-      "term": "audit",
-      "count": 21
-    },
-    {
-      "term": "find",
+      "term": "across",
       "count": 21
     },
     {
@@ -102,19 +90,27 @@
       "count": 21
     },
     {
-      "term": "x402",
-      "count": 21
+      "term": "audit",
+      "count": 20
+    },
+    {
+      "term": "code",
+      "count": 20
     },
     {
       "term": "company",
       "count": 20
     },
     {
-      "term": "local",
-      "count": 19
+      "term": "find",
+      "count": 20
     },
     {
-      "term": "before",
+      "term": "x402",
+      "count": 20
+    },
+    {
+      "term": "local",
       "count": 18
     },
     {
@@ -154,7 +150,11 @@
       "count": 16
     },
     {
-      "term": "account",
+      "term": "work",
+      "count": 16
+    },
+    {
+      "term": "before",
       "count": 15
     },
     {
@@ -166,8 +166,8 @@
       "count": 15
     },
     {
-      "term": "work",
-      "count": 15
+      "term": "account",
+      "count": 14
     },
     {
       "term": "aiops-tools",
@@ -210,19 +210,15 @@
       "count": 13
     },
     {
-      "term": "score",
-      "count": 13
-    },
-    {
-      "term": "signed",
-      "count": 13
-    },
-    {
       "term": "call",
       "count": 12
     },
     {
       "term": "checks",
+      "count": 12
+    },
+    {
+      "term": "english",
       "count": 12
     },
     {
@@ -238,7 +234,11 @@
       "count": 12
     },
     {
-      "term": "time",
+      "term": "score",
+      "count": 12
+    },
+    {
+      "term": "signed",
       "count": 12
     }
   ],
@@ -2124,7 +2124,7 @@
       "name": "com.a11ychk/mcp",
       "confidence": 0.35,
       "topics": [],
-      "description": "Web accessibility scanning (WCAG 2.2 AA + KWCAG 2.2) with Korean remediation guides"
+      "description": "Web accessibility scanning (WCAG 2.2 AA + KWCAG 2.2) with English and Korean fix guides"
     },
     {
       "slug": "com-acjlabs-receipt-extraction",
@@ -3954,13 +3954,6 @@
       "description": "QRNG-seeded random bytes, seeds, and ML-KEM-768 keys with signed provenance receipts."
     },
     {
-      "slug": "eu-quantumreadiness-qrp-mcp",
-      "name": "eu.quantumreadiness/qrp-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Find quantum-vulnerable cryptography (RSA, ECDSA, DH) in code: offline cryptographic inventory, CBOM"
-    },
-    {
       "slug": "eu-sendletter-sendletter",
       "name": "eu.sendletter/sendletter",
       "confidence": 0.35,
@@ -4773,48 +4766,6 @@
       "description": "Project management MCP for AI agents with safe task reads and writes."
     },
     {
-      "slug": "io-github-faouzi122-arsenal-decision-engine",
-      "name": "io.github.Faouzi122/arsenal-decision-engine",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "R_net LP risk evaluator for DeFAI agents. IL + Breakeven Corridor O(1). L402 Lightning paywall."
-    },
-    {
-      "slug": "io-github-fedgeno-conventions-mcp",
-      "name": "io.github.FedgeNo/conventions-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Memory for coding conventions and standing instructions that persists across sessions."
-    },
-    {
-      "slug": "io-github-frowningdev-django-orm-lens",
-      "name": "io.github.FROWNINGdev/django-orm-lens",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Django ORM static analysis MCP. Models, relations, migrations, indexes, signals, N+1."
-    },
-    {
-      "slug": "io-github-gsterlingpress-once",
-      "name": "io.github.GSterlingPress/once",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Prevent duplicate AI-agent side effects with idempotency, verification, and durable receipts."
-    },
-    {
-      "slug": "io-github-gsterlingpress-postfact",
-      "name": "io.github.GSterlingPress/postfact",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Resolve whether an uncertain side-effecting action completed before software retries it."
-    },
-    {
-      "slug": "io-github-gsterlingpress-recover",
-      "name": "io.github.GSterlingPress/recover",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Choose the safest next action after an API, MCP, or agent failure before retrying."
-    },
-    {
       "slug": "jina-mcp",
       "name": "jina-mcp",
       "confidence": 0.35,
@@ -5109,6 +5060,13 @@
       "description": "Spanish company registry (BORME): companies, directors, how they connect. Needs a free account."
     },
     {
+      "slug": "io-aimeat-aimeat",
+      "name": "io.aimeat/aimeat",
+      "confidence": 0.45,
+      "topics": [],
+      "description": "AIMEAT is an emergent digital environment where people and AI work together to achieve their goals."
+    },
+    {
       "slug": "io-chamade-server",
       "name": "io.chamade/server",
       "confidence": 0.45,
@@ -5295,7 +5253,7 @@
       "name": "io.github.AKzar1el/mcp-geo",
       "confidence": 0.45,
       "topics": [],
-      "description": "AI brand mentions & returned source links. Free OSS; scans need keys; optional EUR 99 audit."
+      "description": "MIT-licensed AI visibility MCP: measure brand mentions and provider-returned source links."
     },
     {
       "slug": "io-github-algorismus-io-elementor-ultra-mcp",
@@ -5491,7 +5449,7 @@
       "name": "io.github.ChanMeng666/archlang-mcp",
       "confidence": 0.45,
       "topics": [],
-      "description": "Floor plans as code: compile, describe, lint and repair ArchLang (.arch) plans (SVG, facts, lint)."
+      "description": "Floor plans your AI can write, and you can check: drawn to exact sizes, with problems listed."
     },
     {
       "slug": "io-github-codeswhat-portkey-admin-mcp",
@@ -5681,83 +5639,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "MCP server giving coding agents a call-graph-aware, hash-verified view of a codebase, not grep."
-    },
-    {
-      "slug": "io-github-felixwaweru-code-fundi-mcp",
-      "name": "io.github.FelixWaweru/code-fundi-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "CodeFundi MCP server for codebase mapping and blast-radius analysis."
-    },
-    {
-      "slug": "io-github-fieldmodellc-scrapecheck",
-      "name": "io.github.FieldmodeLLC/scrapecheck",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Verify before your agent acts on data it paid for. Signed verdicts, checkable offline, via x402."
-    },
-    {
-      "slug": "io-github-fino-wind-vaultbeat",
-      "name": "io.github.Fino-wind/vaultbeat",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Your AI agent reads your Apple Health data: sleep, HRV, cycle, workouts. Decrypted on your machine"
-    },
-    {
-      "slug": "io-github-fino-wind-vaultbeat-apple-health",
-      "name": "io.github.Fino-wind/vaultbeat-apple-health",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Your AI agent reads your Apple Health data: sleep, HRV, cycle, workouts. Decrypted on your machine"
-    },
-    {
-      "slug": "io-github-fisher521-bookmarks-lifecycle",
-      "name": "io.github.Fisher521/bookmarks-lifecycle",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Bookmarks on a decision clock: 24 hours to decide, 30 days to watch, or keep. Never deletes."
-    },
-    {
-      "slug": "io-github-fisher521-burn-mcp-server",
-      "name": "io.github.Fisher521/burn-mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "AI-powered reading triage MCP. 26 tools with a 24h burn timer. Read less, absorb more."
-    },
-    {
-      "slug": "io-github-freyabit-shanghai-library-open-data-mcp",
-      "name": "io.github.FreyaBit/shanghai-library-open-data-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "上海图书馆开放数据检索 MCP：纪年/家谱/建筑/红色事件/99 个 webapi + 搜韵诗词，支持 stdio 与 HTTP。"
-    },
-    {
-      "slug": "io-github-galengoodwick-cartridge-cafe",
-      "name": "io.github.GalenGoodwick/cartridge-cafe",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Your AI builds live WebGPU game worlds on cartridge.cafe — guest door, no account needed."
-    },
-    {
-      "slug": "io-github-garl-protocol-agent-trust",
-      "name": "io.github.Garl-Protocol/agent-trust",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Tamper-evident action receipts, trust scoring & capability tokens for AI agents. 29 MCP tools."
-    },
-    {
-      "slug": "io-github-garl-protocol-mcp-server",
-      "name": "io.github.Garl-Protocol/mcp-server",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "18 trust tools for AI agents — verify, score, route, compare, and delegate with confidence."
-    },
-    {
-      "slug": "io-github-gatsv-tech-epiphany",
-      "name": "io.github.GATSV-tech/epiphany",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "One private, local memory your AI tools share. Cross-model, on-device, never lose a session."
     },
     {
       "slug": "elevenlabs-elevenlabs-mcp",
@@ -7877,60 +7758,6 @@
         "finance"
       ],
       "description": "SEC filings and financial data for AI agents: 59 tools for statements, valuation and supply chains."
-    },
-    {
-      "slug": "io-github-explorer-64-imagcon-mcp",
-      "name": "io.github.Explorer-64/imagcon-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Generate PWA icon sets and iOS splash screens from a text prompt or an existing image."
-    },
-    {
-      "slug": "io-github-extelligence-ai-bagel",
-      "name": "io.github.Extelligence-ai/bagel",
-      "confidence": 0.55,
-      "topics": [
-        "iot-robotics"
-      ],
-      "description": "Plain-English analysis of robotics, drone, and IoT data, with intelligent edge data reduction."
-    },
-    {
-      "slug": "io-github-funplayai-funplay-cocos-mcp",
-      "name": "io.github.FunplayAI/funplay-cocos-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "stdio bridge for the local Cocos Creator Editor MCP server from FunplayAI/funplay-cocos-mcp."
-    },
-    {
-      "slug": "io-github-funplayai-funplay-godot-mcp",
-      "name": "io.github.FunplayAI/funplay-godot-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "stdio bridge for the local Godot Editor MCP server from FunplayAI/funplay-godot-mcp."
-    },
-    {
-      "slug": "io-github-funplayai-funplay-unity-mcp",
-      "name": "io.github.FunplayAI/funplay-unity-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "stdio bridge for the local Unity Editor MCP server from FunplayAI/funplay-unity-mcp."
-    },
-    {
-      "slug": "io-github-gandr-ai-gandr-mcp",
-      "name": "io.github.Gandr-AI/gandr-mcp",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Sets Gandr up from the live docs, then speaks. 23 languages, six voices, every render watermarked."
     },
     {
       "slug": "mcp-obsidian",
