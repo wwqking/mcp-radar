@@ -192,6 +192,7 @@ export const CURATED_SEEDS: CuratedSeed[] = [
   { name: "mcp-ui", repoUrl: "https://github.com/MCP-UI-Org/mcp-ui", npmPackage: null }, // 1300/mo ★5036
   { name: "mcp-feedback-enhanced", repoUrl: "https://github.com/Minidoracat/mcp-feedback-enhanced", npmPackage: null }, // 1300/mo ★3788
   { name: "mcp-handler", repoUrl: "https://github.com/vercel/mcp-handler", npmPackage: "mcp-handler" }, // 720/mo ★628
+  { name: "martllm", repoUrl: "https://github.com/AL-Global-Org/martllm", npmPackage: "martllm" }, // npm 0.2.1 · media models + quote
   { name: "open-mcp-client", repoUrl: "https://github.com/CopilotKit/open-mcp-client", npmPackage: null }, // 2400/mo ★1646
   { name: "Windows-MCP", repoUrl: "https://github.com/CursorTouch/Windows-MCP", npmPackage: null }, // 1300/mo ★6500
 ];
