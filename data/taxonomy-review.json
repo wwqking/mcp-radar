@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2027-01-01T02:26:01.556Z",
-  "total": 1599,
+  "generatedAt": "2027-01-02T02:27:05.078Z",
+  "total": 1561,
   "summary": {
-    "needsReview": 1023,
-    "needsReviewRatePct": 64,
-    "uncategorized": 883,
-    "uncategorizedRatePct": 55.2,
+    "needsReview": 1001,
+    "needsReviewRatePct": 64.1,
+    "uncategorized": 871,
+    "uncategorizedRatePct": 55.8,
     "largestCategory": "search",
-    "largestCategoryRatePct": 14.9
+    "largestCategoryRatePct": 14.8
   },
   "alerts": [
-    "待归类占比 55.2%，超过 5% 审核线",
-    "低置信度/待审核占比 64%，超过 10%"
+    "待归类占比 55.8%，超过 5% 审核线",
+    "低置信度/待审核占比 64.1%，超过 10%"
   ],
   "categoryCounts": {
-    "misc": 883,
-    "search": 239,
-    "dev": 179,
-    "files": 78,
-    "ai": 76,
-    "commerce": 68,
+    "misc": 871,
+    "search": 231,
+    "dev": 163,
+    "files": 73,
+    "ai": 73,
+    "commerce": 65,
     "comms": 64,
-    "database": 52,
-    "browser": 37,
-    "cloud": 37,
+    "database": 50,
+    "browser": 36,
+    "cloud": 36,
     "marketing": 32
   },
   "topicCounts": {
-    "design-media": 100,
-    "finance": 69,
+    "design-media": 97,
+    "finance": 66,
     "automation": 62,
     "observability": 41,
     "legal": 26,
@@ -36,8 +36,8 @@
     "visualization": 18,
     "data-analysis": 10,
     "science-health": 10,
-    "game-development": 9,
-    "security": 9,
+    "game-development": 8,
+    "security": 8,
     "iot-robotics": 6
   },
   "emergingTerms": [
@@ -47,19 +47,19 @@
     },
     {
       "term": "manage",
-      "count": 34
+      "count": 33
     },
     {
       "term": "memory",
       "count": 31
     },
     {
-      "term": "coding",
-      "count": 30
+      "term": "create",
+      "count": 29
     },
     {
-      "term": "create",
-      "count": 30
+      "term": "coding",
+      "count": 28
     },
     {
       "term": "live",
@@ -74,6 +74,10 @@
       "count": 23
     },
     {
+      "term": "over",
+      "count": 22
+    },
+    {
       "term": "query",
       "count": 22
     },
@@ -82,27 +86,11 @@
       "count": 21
     },
     {
-      "term": "over",
-      "count": 21
-    },
-    {
       "term": "publish",
       "count": 21
     },
     {
-      "term": "audit",
-      "count": 20
-    },
-    {
-      "term": "code",
-      "count": 20
-    },
-    {
       "term": "company",
-      "count": 20
-    },
-    {
-      "term": "find",
       "count": 20
     },
     {
@@ -110,15 +98,23 @@
       "count": 20
     },
     {
-      "term": "local",
-      "count": 18
+      "term": "audit",
+      "count": 19
+    },
+    {
+      "term": "code",
+      "count": 19
+    },
+    {
+      "term": "find",
+      "count": 19
     },
     {
       "term": "real",
       "count": 18
     },
     {
-      "term": "governed",
+      "term": "local",
       "count": 17
     },
     {
@@ -130,19 +126,15 @@
       "count": 16
     },
     {
-      "term": "assistant",
-      "count": 16
-    },
-    {
       "term": "every",
       "count": 16
     },
     {
-      "term": "intelligence",
+      "term": "governed",
       "count": 16
     },
     {
-      "term": "public",
+      "term": "intelligence",
       "count": 16
     },
     {
@@ -154,20 +146,16 @@
       "count": 16
     },
     {
+      "term": "assistant",
+      "count": 15
+    },
+    {
       "term": "before",
       "count": 15
     },
     {
-      "term": "platform",
+      "term": "public",
       "count": 15
-    },
-    {
-      "term": "verified",
-      "count": 15
-    },
-    {
-      "term": "account",
-      "count": 14
     },
     {
       "term": "aiops-tools",
@@ -182,12 +170,20 @@
       "count": 14
     },
     {
-      "term": "management",
+      "term": "platform",
+      "count": 14
+    },
+    {
+      "term": "verified",
       "count": 14
     },
     {
       "term": "what",
       "count": 14
+    },
+    {
+      "term": "account",
+      "count": 13
     },
     {
       "term": "against",
@@ -202,11 +198,11 @@
       "count": 13
     },
     {
-      "term": "name",
+      "term": "management",
       "count": 13
     },
     {
-      "term": "review",
+      "term": "name",
       "count": 13
     },
     {
@@ -226,11 +222,11 @@
       "count": 12
     },
     {
-      "term": "plus",
+      "term": "research",
       "count": 12
     },
     {
-      "term": "research",
+      "term": "review",
       "count": 12
     },
     {
@@ -239,6 +235,10 @@
     },
     {
       "term": "signed",
+      "count": 12
+    },
+    {
+      "term": "time",
       "count": 12
     }
   ],
@@ -500,7 +500,7 @@
       "name": "ai.dinglebear/runifi",
       "confidence": 0.35,
       "topics": [],
-      "description": "Rust MCP server and CLI for UniFi Network controller operations."
+      "description": "UniFi Network client, device, WLAN, firewall, and health operations over MCP and CLI."
     },
     {
       "slug": "ai-dinglebear-soma",
@@ -4703,67 +4703,11 @@
       "description": "Evidence-backed architecture-quality analysis for Python agent applications."
     },
     {
-      "slug": "io-github-deepagentlabs-deep-agentic-core-mcp",
-      "name": "io.github.DeepAgentLabs/deep-agentic-core-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Unified MCP server for AgenticLens and Agentic Chaos capabilities."
-    },
-    {
-      "slug": "io-github-dekryptlabs-dlbrowser",
-      "name": "io.github.DekryptLabs/dlbrowser",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Self-healing web access for AI agents — recovers through bot blocks, captchas and JS pages."
-    },
-    {
-      "slug": "io-github-dollhousemcp-mcp-server",
-      "name": "io.github.DollhouseMCP/mcp-server",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "OSS to create Personas, Skills, Templates, Agents, and Memories to customize your AI experience."
-    },
-    {
       "slug": "io-github-dv1-321-scalpstream-mcp",
       "name": "io.github.DV1-321/scalpstream-mcp",
       "confidence": 0.35,
       "topics": [],
       "description": "Pay-per-call recalls, border waits, fuel, air quality, wash-sale checks via x402; your engine too."
-    },
-    {
-      "slug": "io-github-echoqili-ssh-licco",
-      "name": "io.github.Echoqili/ssh-licco",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "SSH Model Context Protocol Server - Enable SSH functionality for AI models"
-    },
-    {
-      "slug": "io-github-edison-watch-sealgate-mcp",
-      "name": "io.github.Edison-Watch/sealgate-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Sealgate gateway proxy: list governed MCP servers and review agent session and audit status."
-    },
-    {
-      "slug": "io-github-enterpilot-gomodel",
-      "name": "io.github.ENTERPILOT/gomodel",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Self-hosted gateway aggregating upstream MCP servers behind one authenticated HTTP endpoint."
-    },
-    {
-      "slug": "io-github-entityadam-comfyui-mcp",
-      "name": "io.github.EntityAdam/comfyui-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Generate and manage ComfyUI media through the Model Context Protocol."
-    },
-    {
-      "slug": "io-github-eshller-ltd-mcp",
-      "name": "io.github.Eshller/ltd-mcp",
-      "confidence": 0.35,
-      "topics": [],
-      "description": "Project management MCP for AI agents with safe task reads and writes."
     },
     {
       "slug": "jina-mcp",
@@ -5564,41 +5508,6 @@
       "description": "Live sports data and cross-book betting odds — 801 tools, 63 providers, 43 needing no key."
     },
     {
-      "slug": "io-github-dealmachine-dealmachine",
-      "name": "io.github.DealMachine/dealmachine",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Find US property owners, including LLCs, plus owner phones and emails. Needs a DealMachine account."
-    },
-    {
-      "slug": "io-github-developyn-laver-mcp",
-      "name": "io.github.Developyn/laver-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Kanban boards, sprints, tickets and a team wiki, with versioned writes for concurrent agents."
-    },
-    {
-      "slug": "io-github-dhi13man-oorep-mcp",
-      "name": "io.github.Dhi13man/oorep-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server and TypeScript SDK for OOREP homeopathic repertory and materia medica reference data."
-    },
-    {
-      "slug": "io-github-digilac-simap-mcp",
-      "name": "io.github.Digilac/simap-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server for simap.ch - Swiss public procurement platform"
-    },
-    {
-      "slug": "io-github-digital-threads-token-pilot",
-      "name": "io.github.Digital-Threads/token-pilot",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Save up to 80% tokens when AI reads code via AST-aware structural reading"
-    },
-    {
       "slug": "io-github-dljrealty-guesty",
       "name": "io.github.DLJRealty/guesty",
       "confidence": 0.45,
@@ -5611,34 +5520,6 @@
       "confidence": 0.45,
       "topics": [],
       "description": "Elixir/OTP runtime where every UI component auto-exposes MCP tools; stdio server: mix mcp.server"
-    },
-    {
-      "slug": "io-github-dustintrap-kvm-pilot",
-      "name": "io.github.DustinTrap/kvm-pilot",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Smart hands for your AI agents - write-capable KVM+BMC+SSH MCP server: gated, verified, audited."
-    },
-    {
-      "slug": "io-github-edonzo-talkthru",
-      "name": "io.github.EdonZo/talkthru",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Talk while using your app — your coding agent gets each sentence aligned to the frame. Fully local."
-    },
-    {
-      "slug": "io-github-edubase-mcp",
-      "name": "io.github.EduBase/MCP",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "Official EduBase MCP server: training, exams, competencies and results from your AI assistant"
-    },
-    {
-      "slug": "io-github-eilodon-calm-mcp",
-      "name": "io.github.Eilodon/calm-mcp",
-      "confidence": 0.45,
-      "topics": [],
-      "description": "MCP server giving coding agents a call-graph-aware, hash-verified view of a codebase, not grep."
     },
     {
       "slug": "elevenlabs-elevenlabs-mcp",
@@ -6180,7 +6061,7 @@
       "topics": [
         "finance"
       ],
-      "description": "Korean bank account checks (holder name, 1 KRW deposit, bank codes) and KRW exchange rates"
+      "description": "Korean bank account checks, KRW exchange rates and financial indicators"
     },
     {
       "slug": "app-apick-vision",
@@ -6734,7 +6615,7 @@
       "topics": [
         "finance"
       ],
-      "description": "Halal stock screening with receipts: every Sharia verdict cites its SEC filing. 5 methodologies."
+      "description": "Halal stock screening with receipts: US and international verdicts cite the filing behind them."
     },
     {
       "slug": "com-offlinecreatorstudio-mcp",
@@ -7697,15 +7578,6 @@
       "description": "MCP juridique : jurisprudence et lois françaises, 3,9 M+ décisions, 19 outils, accès libre"
     },
     {
-      "slug": "io-github-devdizzle-gammarips",
-      "name": "io.github.DevDizzle/gammarips",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "Nightly US market & options-flow data for AI trading agents: stocks, 2x/inverse ETFs, and options."
-    },
-    {
       "slug": "io-github-dhebp-dero-mcp-server",
       "name": "io.github.DHEBP/dero-mcp-server",
       "confidence": 0.55,
@@ -7722,42 +7594,6 @@
         "design-media"
       ],
       "description": "Statically audits MCP tool surfaces for token cost, schema quality, and design issues."
-    },
-    {
-      "slug": "io-github-dongwu259-photo-s",
-      "name": "io.github.Dongwu259/photo-s",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Batch photo processing: compress, convert, EXIF, rename, dedup, cull, galleries"
-    },
-    {
-      "slug": "io-github-engr-faizanali-text-to-speech",
-      "name": "io.github.Engr-FaizanAli/text-to-speech",
-      "confidence": 0.55,
-      "topics": [
-        "design-media"
-      ],
-      "description": "Reads text aloud locally on Windows, macOS, and Linux. No API key, account, or cloud service."
-    },
-    {
-      "slug": "io-github-erodenn-godot-mcp-runtime",
-      "name": "io.github.Erodenn/godot-mcp-runtime",
-      "confidence": 0.55,
-      "topics": [
-        "game-development"
-      ],
-      "description": "Zero-addon MCP server for Godot 4.5 or later: agents edit, run, and play-test the game."
-    },
-    {
-      "slug": "io-github-evidinvest-mcp-server",
-      "name": "io.github.EvidInvest/mcp-server",
-      "confidence": 0.55,
-      "topics": [
-        "finance"
-      ],
-      "description": "SEC filings and financial data for AI agents: 59 tools for statements, valuation and supply chains."
     },
     {
       "slug": "mcp-obsidian",
